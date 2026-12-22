@@ -1,0 +1,162 @@
+{
+  "category": "通识",
+  "topic": "持续意志",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "tenacity",
+      "ipa": "təˈnæsɪti",
+      "zh": "韧劲，抓住目标不轻易松手",
+      "en": "determination to hold on to a goal",
+      "phrase": "intellectual tenacity",
+      "parts": [
+        [
+          "ten",
+          "握住"
+        ],
+        [
+          "acity",
+          "性质"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "weakness of purpose",
+        "意志薄弱"
+      ],
+      "example": [
+        "Her tenacity in pursuing the truth inspired the team.",
+        "她追求真相的坚韧激励了整个团队。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "perseverance",
+      "ipa": "ˌpɝsəˈvɪrəns",
+      "zh": "毅力，遇到挫折依然长期坚持",
+      "en": "continued effort despite obstacles",
+      "phrase": "show perseverance",
+      "parts": [
+        [
+          "per",
+          "一直"
+        ],
+        [
+          "sever",
+          "严肃坚定"
+        ],
+        [
+          "ance",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "giving up",
+        "放弃"
+      ],
+      "example": [
+        "The archive exists thanks to one librarian's perseverance.",
+        "多亏一位图书管理员坚持不懈，这座档案馆才得以建立。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "fortitude",
+      "ipa": "ˈfɔrtɪˌtud",
+      "zh": "坚忍，忍受逆境时表现的勇气",
+      "en": "courage in enduring hardship",
+      "phrase": "mental fortitude",
+      "parts": [
+        [
+          "fort",
+          "强壮"
+        ],
+        [
+          "itude",
+          "性质"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "cowardice",
+        "怯懦"
+      ],
+      "example": [
+        "She endured the loss with remarkable fortitude.",
+        "她以惊人的坚韧承受了失去的痛苦。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "resolve",
+      "ipa": "riˈzɑlv",
+      "zh": "决心，决定后不受动摇的意志",
+      "en": "firm determination to act",
+      "phrase": "strengthen one's resolve",
+      "parts": [
+        [
+          "re",
+          "解开"
+        ],
+        [
+          "solve",
+          "松开"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "indecision",
+        "犹豫不决"
+      ],
+      "example": [
+        "The setback only strengthened her resolve.",
+        "挫折反而使她的决心更加坚定。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "grit",
+      "ipa": "ˈɡrɪt",
+      "zh": "毅力，口语强调吃苦和韧性",
+      "en": "courage and persistence under pressure",
+      "phrase": "sheer grit",
+      "parts": [
+        [
+          "grit",
+          "砂砾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "timidity",
+        "胆怯"
+      ],
+      "example": [
+        "Finishing the project took grit as well as talent.",
+        "做完这个项目既需要天分，也需要毅力。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "tenacity",
+  "distinction": "tenacity 是咬住目标不放，perseverance 强调长期坚持，fortitude 是面对逆境的勇气，resolve 是决心。"
+}

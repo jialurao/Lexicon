@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f8f6">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; img-src 'self' data:; font-src data:; media-src 'self' data: blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Lexicon · 进阶词汇</title>
+<link rel="icon" href="data:image/png;base64,@@ICON@@">
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header><div class="wrap header">
+<button class="brand" data-page="learn" aria-label="Lexicon 首页"><img src="data:image/png;base64,@@ICON@@" width="38" height="38" alt="">Lexicon</button>
+<nav id="nav" aria-label="学习菜单"></nav>
+<div class="tools"><button id="dataBtn" data-act="settings"><i>&#xec16;</i><span id="syncLabel">本机存储</span></button><button class="icon" data-act="settings" aria-label="设置和备份" title="设置和备份"><i>&#xf0e6;</i></button></div>
+</div></header>
+<main class="wrap" id="app"></main>
+<div class="shelf" id="controls"></div>
+<div class="toast" id="toast" role="status"></div>
+<dialog id="modal" aria-labelledby="dialogTitle"><div class="modalhead"><strong id="dialogTitle"></strong><button class="icon" data-act="close" aria-label="关闭"><i>&#xeb99;</i></button></div><div id="modalBody"></div></dialog>
+<input type="file" id="fileInput" accept=".json,application/json" hidden>
+<noscript>请使用允许 JavaScript 的浏览器打开本文件。</noscript>
+<script>@@QR@@</script>
+<script type="application/json" id="payload">@@DATA@@</script>
+<script type="application/json" id="credits">@@LICENSE@@</script>
+<script>@@APP@@</script>
+</body>
+</html>

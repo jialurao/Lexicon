@@ -1,0 +1,190 @@
+{
+  "category": "通识",
+  "topic": "识人断事",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "perspicacious",
+      "ipa": "ˌpɜːrspɪˈkeɪʃəs",
+      "zh": "洞察力强，能看穿复杂表象",
+      "en": "quick to see what others miss",
+      "phrase": "a perspicacious observer",
+      "parts": [
+        [
+          "per",
+          "穿透"
+        ],
+        [
+          "spic",
+          "看"
+        ],
+        [
+          "acious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "拉丁语 perspicax，per-（穿透）+ specere（看），表示看透。",
+      "contrast": [
+        "obtuse",
+        "迟钝的"
+      ],
+      "example": [
+        "Her perspicacious comments revealed a hidden assumption.",
+        "她敏锐的评论揭示了一个隐藏的假设。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "unperceptive",
+          "缺乏洞察力的"
+        ]
+      ]
+    },
+    {
+      "word": "sagacious",
+      "ipa": "səˈɡeɪʃəs",
+      "zh": "睿智，判断中有经验和远见",
+      "en": "showing wisdom and good judgment",
+      "phrase": "sagacious counsel",
+      "parts": [
+        [
+          "sag",
+          "感知敏锐"
+        ],
+        [
+          "acious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "拉丁语 sagax（嗅觉灵敏、敏锐），从善于追踪引申为睿智。",
+      "contrast": [
+        "obtuse",
+        "迟钝的"
+      ],
+      "example": [
+        "Her sagacious advice helped avoid a costly mistake.",
+        "她睿智的建议帮助避免了代价高昂的错误。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "foolish",
+          "愚蠢的"
+        ]
+      ]
+    },
+    {
+      "word": "astute",
+      "ipa": "əˈstut",
+      "zh": "精明，善于判断现实利害",
+      "en": "shrewd in practical affairs",
+      "phrase": "an astute negotiator",
+      "parts": [
+        [
+          "ast",
+          "拉丁语 astus，机智、谋略"
+        ],
+        [
+          "ute",
+          "来自拉丁语形容词结尾 -utus，表示具有"
+        ]
+      ],
+      "note": "从善用谋略引出判断敏锐。形容商业眼光时通常是褒义。",
+      "contrast": [
+        "naive",
+        "天真的"
+      ],
+      "example": [
+        "She made an astute observation about the market trend.",
+        "她对市场趋势做出了敏锐的观察。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "discerning",
+      "ipa": "dɪˈsɝnɪŋ",
+      "zh": "有鉴别力，善辨品质细微差别",
+      "en": "sensitive to fine differences in quality",
+      "phrase": "a discerning reader",
+      "parts": [
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "cern",
+          "辨别"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "undiscriminating",
+        "不加分辨的"
+      ],
+      "example": [
+        "She has a discerning eye for vintage fashion.",
+        "她对古着服饰有独到的眼光。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "perceptive",
+      "ipa": "pɝˈsɛptɪv",
+      "zh": "观察敏锐，能察觉情感和细节",
+      "en": "quick to notice and understand subtleties",
+      "phrase": "a perceptive remark",
+      "parts": [
+        [
+          "per",
+          "彻底"
+        ],
+        [
+          "cept",
+          "接收"
+        ],
+        [
+          "ive",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obtuse",
+        "迟钝的"
+      ],
+      "example": [
+        "She gave a perceptive analysis of the novel’s themes.",
+        "她对小说的主题进行了敏锐的分析。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "perspicacious",
+  "distinction": "perspicacious 能看出别人漏掉的要点，sagacious 善作明智判断，astute 往往擅长看清利害。"
+}

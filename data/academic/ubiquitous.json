@@ -1,0 +1,177 @@
+{
+  "category": "学术",
+  "topic": "范围广泛",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "ubiquitous",
+      "ipa": "juˈbɪkwɪtəs",
+      "zh": "无处不在，几乎随处可见",
+      "en": "seemingly present everywhere",
+      "phrase": "ubiquitous advertising",
+      "parts": [
+        [
+          "ubi",
+          "拉丁语，在哪里"
+        ],
+        [
+          "que",
+          "与 ubi 合成 ubique，意为处处"
+        ],
+        [
+          "ous",
+          "形容词尾，表示具有这种性质"
+        ]
+      ],
+      "note": "ubiquity 表示无处不在，ubiquitous 描写这样的事物。",
+      "contrast": [
+        "scarce",
+        "少见的"
+      ],
+      "example": [
+        "Smartphones have become ubiquitous in modern society.",
+        "智能手机在现代社会中已无处不在。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "pervasive",
+      "ipa": "pɝˈveɪsɪv",
+      "zh": "渗透广，深入生活或制度各层面",
+      "en": "spread throughout many parts of something",
+      "phrase": "pervasive uncertainty",
+      "parts": [
+        [
+          "per",
+          "贯穿"
+        ],
+        [
+          "vas",
+          "走"
+        ],
+        [
+          "ive",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "localized",
+        "局限于一地的"
+      ],
+      "example": [
+        "The pervasive smell of coffee filled the entire office.",
+        "咖啡的香气弥漫了整个办公室。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "prevalent",
+      "ipa": "ˈprɛvələnt",
+      "zh": "盛行，在特定群体中比例很高",
+      "en": "common in a population or period",
+      "phrase": "prevalent among teenagers",
+      "parts": [
+        [
+          "pre",
+          "在前"
+        ],
+        [
+          "val",
+          "强有力"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "rare",
+        "罕见的"
+      ],
+      "example": [
+        "The belief that hard work leads to success is prevalent in many cultures.",
+        "努力工作能带来成功的信念在许多文化中普遍存在。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "endemic",
+      "ipa": "ɛnˈdɛmɪk",
+      "zh": "地方特有或长期存在，常接 to",
+      "en": "regularly found in a particular place or group",
+      "phrase": "endemic corruption",
+      "parts": [
+        [
+          "en",
+          "在内"
+        ],
+        [
+          "dem",
+          "人群或地区"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "imported",
+        "外来传入的"
+      ],
+      "example": [
+        "Malaria is endemic in tropical regions.",
+        "疟疾是热带地区的地方性疾病。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "rampant",
+      "ipa": "ˈræmpənt",
+      "zh": "猖獗，坏事蔓延到失控",
+      "en": "spreading unchecked and causing harm",
+      "phrase": "rampant speculation",
+      "parts": [
+        [
+          "ramp",
+          "攀爬"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "contained",
+        "受控制的"
+      ],
+      "example": [
+        "Corruption was rampant in the government.",
+        "贪污在政府中猖獗盛行。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "ubiquitous",
+  "distinction": "ubiquitous 几乎无处不在，prevalent 是很常见，endemic 特指某地长期存在，rampant 常带失控意味。"
+}

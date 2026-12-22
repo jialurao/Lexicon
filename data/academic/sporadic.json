@@ -1,0 +1,153 @@
+{
+  "category": "学术",
+  "topic": "分布零星",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "sporadic",
+      "ipa": "spɝˈædɪk",
+      "zh": "零星发生，时间地点缺少规律",
+      "en": "occurring in isolated irregular instances",
+      "phrase": "sporadic protests",
+      "parts": [
+        [
+          "spor",
+          "散播"
+        ],
+        [
+          "ad",
+          "希腊词干成分"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "regular",
+        "有规律的"
+      ],
+      "example": [
+        "The region experiences sporadic rainfall during the dry season.",
+        "该地区在旱季偶尔会有零星降雨。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "intermittent",
+      "ipa": "ˌɪntɝˈmɪtənt",
+      "zh": "断断续续，停一阵又重现",
+      "en": "stopping and starting at intervals",
+      "phrase": "intermittent rain",
+      "parts": [
+        [
+          "inter",
+          "之间"
+        ],
+        [
+          "mitt",
+          "放行或中断"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "continuous",
+        "连续的"
+      ],
+      "example": [
+        "The intermittent rain made the hike more challenging.",
+        "间歇的降雨让徒步更加困难。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "episodic",
+      "ipa": "ˌɛpəˈsɑdɪk",
+      "zh": "阶段性，事件以可区分的几段出现",
+      "en": "occurring in distinct episodes",
+      "phrase": "episodic conflict",
+      "parts": [
+        [
+          "epi",
+          "在其上"
+        ],
+        [
+          "eis",
+          "进入"
+        ],
+        [
+          "od",
+          "道路"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "continuous",
+        "连续的"
+      ],
+      "example": [
+        "The novel has an episodic structure, with each chapter telling a nearly independent story.",
+        "这部小说采用分集式结构，每章讲述一个近乎独立的故事。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "occasional",
+      "ipa": "əˈkeɪʒənəl",
+      "zh": "偶尔，次数不多但并非没有",
+      "en": "happening from time to time",
+      "phrase": "an occasional visit",
+      "parts": [
+        [
+          "occas",
+          "时机"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "frequent",
+        "频繁的"
+      ],
+      "example": [
+        "She enjoys an occasional glass of wine with dinner.",
+        "她偶尔喜欢在晚餐时喝一杯葡萄酒。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "sporadic",
+  "distinction": "sporadic 零星且不规则，intermittent 反复中断又恢复，episodic 以一段段相对独立的事件出现。"
+}

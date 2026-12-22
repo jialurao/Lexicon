@@ -1,0 +1,165 @@
+{
+  "category": "学术",
+  "topic": "提出前提",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "posit",
+      "ipa": "ˈpɑzət",
+      "zh": "提出作为理论起点，等待检验",
+      "en": "put forward as a basis for reasoning",
+      "phrase": "posit a mechanism",
+      "parts": [
+        [
+          "posit",
+          "放置"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reject",
+        "否定"
+      ],
+      "example": [
+        "Scientists posit that dark matter constitutes most of the universe's mass.",
+        "科学家假设暗物质构成了宇宙的大部分质量。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "postulate",
+      "ipa": "ˈpɑstʃəˌleɪt",
+      "zh": "假定，为展开推理先接受某项原则",
+      "en": "assume a principle as a starting point",
+      "phrase": "postulate rational behavior",
+      "parts": [
+        [
+          "postul",
+          "要求"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reject",
+        "否定"
+      ],
+      "example": [
+        "Einstein postulated that the speed of light is constant.",
+        "爱因斯坦假设光速是恒定的。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "presuppose",
+      "ipa": "ˌprisəˈpoʊz",
+      "zh": "预设，结论暗中要求前提成立",
+      "en": "require a prior assumption",
+      "phrase": "presuppose equal access",
+      "parts": [
+        [
+          "pre",
+          "事先"
+        ],
+        [
+          "sup",
+          "在下"
+        ],
+        [
+          "pose",
+          "放置"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reject",
+        "否定"
+      ],
+      "example": [
+        "All arguments presuppose a shared definition of terms.",
+        "所有论点都以对术语的共同定义为前提。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "hypothesize",
+      "ipa": "haɪˈpɑθəˌsaɪz",
+      "zh": "提出可供检验的假说",
+      "en": "propose a testable explanation",
+      "phrase": "hypothesize a causal link",
+      "parts": [
+        [
+          "hypo",
+          "在下"
+        ],
+        [
+          "thes",
+          "放置"
+        ],
+        [
+          "ize",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reject",
+        "否定"
+      ],
+      "example": [
+        "Scientists hypothesize that dark matter exists based on gravitational effects.",
+        "科学家根据引力效应假设暗物质存在。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "presume",
+      "ipa": "prɪˈzum",
+      "zh": "推定，未见反证前视为成立",
+      "en": "take as true on reasonable grounds",
+      "phrase": "presume innocence",
+      "parts": [
+        [
+          "pre",
+          "预先"
+        ],
+        [
+          "sume",
+          "拿取"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "question",
+        "质疑"
+      ],
+      "example": [
+        "We must presume innocence until guilt is proven.",
+        "在证明有罪之前，我们必须假定无罪。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "posit",
+  "distinction": "posit 主动提出一个设定，presuppose 指推理已经预设某事，hypothesize 常引出有待检验的解释。"
+}

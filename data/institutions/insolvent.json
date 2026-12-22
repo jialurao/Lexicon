@@ -1,0 +1,117 @@
+{
+  "category": "政经",
+  "topic": "债务困境",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "insolvent",
+      "ipa": "ˌɪnˈsɑlvənt",
+      "zh": "无力偿付，描述财务状态",
+      "en": "unable to meet financial obligations",
+      "phrase": "an insolvent borrower",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "solv",
+          "解开或偿付"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "solvent",
+        "有偿付能力的"
+      ],
+      "example": [
+        "A profitable firm can still become insolvent.",
+        "有利润的公司也可能无力偿债。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "bankrupt",
+      "ipa": "ˈbæŋkrəpt",
+      "zh": "破产，可指法律确认的状态",
+      "en": "declared or effectively unable to pay debts",
+      "phrase": "go bankrupt",
+      "parts": [
+        [
+          "banca",
+          "意大利语·柜台"
+        ],
+        [
+          "rotta",
+          "破坏的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "solvent",
+        "有偿付能力的"
+      ],
+      "example": [
+        "The company went bankrupt after failing to repay its loans.",
+        "该公司因无力偿还贷款而破产。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "delinquent",
+      "ipa": "dɪˈlɪŋkwənt",
+      "zh": "逾期，义务到期尚未履行",
+      "en": "overdue in making a required payment",
+      "phrase": "a delinquent loan",
+      "parts": [
+        [
+          "de",
+          "离开"
+        ],
+        [
+          "linqu",
+          "遗留"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "current",
+        "按时还款的"
+      ],
+      "example": [
+        "The bank reported a rise in delinquent loans.",
+        "银行报告称逾期贷款增加了。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "additional": [
+        [
+          "overdue",
+          "泛指到了期限仍未完成，不限于账款",
+          "an overdue installment"
+        ]
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "insolvent",
+  "distinction": "delinquent 表示已经逾期，insolvent 说无力偿付，bankrupt 在法律语境下可指已进入破产状态。"
+}

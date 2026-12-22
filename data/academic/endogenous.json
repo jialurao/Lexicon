@@ -1,0 +1,144 @@
+{
+  "category": "学术",
+  "topic": "来自内部",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "endogenous",
+      "ipa": "enˈdɑːdʒənəs",
+      "zh": "内生的，由模型或系统内部机制决定",
+      "en": "arising or determined within a system",
+      "phrase": "endogenous growth",
+      "parts": [
+        [
+          "endo",
+          "内部"
+        ],
+        [
+          "gen",
+          "产生"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "与 exogenous 共享 gen 这个“产生”的词根。先确定模型边界，再判断某个量是在模型内决定还是由外部给定。",
+      "contrast": [
+        "exogenous",
+        "外生的"
+      ],
+      "example": [
+        "Household savings are endogenous in the model.",
+        "家庭储蓄在模型中是内生变量。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "additional": [
+        [
+          "internally generated",
+          "直白强调来自系统内部，未必涉及具体模型中的联合决定",
+          "internally generated fluctuations"
+        ]
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "intrinsic",
+      "ipa": "ˌɪnˈtrɪnsɪk",
+      "zh": "内在的，属于事物自身价值或本质",
+      "en": "belonging to the essential nature of something",
+      "phrase": "intrinsic value",
+      "parts": [
+        [
+          "intrin",
+          "内部"
+        ],
+        [
+          "secus",
+          "拉丁语·在某一侧"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "extrinsic",
+        "外在的"
+      ],
+      "example": [
+        "The intrinsic value of a diamond lies in its rarity.",
+        "钻石的内在价值在于其稀有性。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "inherent",
+      "ipa": "ɪnˈhɛrənt",
+      "zh": "固有的，与某种活动或结构难以分开",
+      "en": "present as a natural and inseparable feature",
+      "phrase": "inherent risk",
+      "parts": [
+        [
+          "in",
+          "在内"
+        ],
+        [
+          "her",
+          "黏附"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "extrinsic",
+        "外加的"
+      ],
+      "example": [
+        "The risks are inherent in the experiment.",
+        "这项实验本身存在风险。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "innate",
+      "ipa": "ˌɪˈneɪt",
+      "zh": "天生的，强调出生即有",
+      "en": "present from birth rather than acquired",
+      "phrase": "innate ability",
+      "parts": [
+        [
+          "in",
+          "在内"
+        ],
+        [
+          "nate",
+          "出生"
+        ]
+      ],
+      "note": "来自拉丁语 innatus，指生来就有的特质。注意和表示内在价值的 intrinsic 区分。",
+      "contrast": [
+        "acquired",
+        "后天习得的"
+      ],
+      "example": [
+        "Her innate musical talent amazed the teachers.",
+        "她与生俱来的音乐天赋让老师们惊叹。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "endogenous",
+  "distinction": "模型内部决定用 endogenous，事物本身具有用 intrinsic，人出生就有用 innate。三者都可译成“内在”，不能随意互换。"
+}

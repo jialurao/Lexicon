@@ -1,0 +1,137 @@
+{
+  "category": "通识",
+  "topic": "令人钦佩",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "laudable",
+      "ipa": "ˈlɔdəbəl",
+      "zh": "值得称道，多赞动机或努力",
+      "en": "deserving praise",
+      "phrase": "a laudable aim",
+      "parts": [
+        [
+          "laud",
+          "赞美"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "deplorable",
+        "应受谴责的"
+      ],
+      "example": [
+        "His efforts to protect the environment are truly laudable.",
+        "他保护环境的努力确实值得称赞。"
+      ],
+      "source": "OE/toefl",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "commendable",
+      "ipa": "kəˈmɛndəbəl",
+      "zh": "值得嘉奖，尤其赞具体表现",
+      "en": "worthy of approval",
+      "phrase": "commendable restraint",
+      "parts": [
+        [
+          "com",
+          "托付给"
+        ],
+        [
+          "mend",
+          "委托"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "deplorable",
+        "应受谴责的"
+      ],
+      "example": [
+        "Her restraint during the dispute was commendable.",
+        "她在争执中的克制值得称道。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "exemplary",
+      "ipa": "ɪɡˈzɛmplɝi",
+      "zh": "堪为表率，值得他人仿效",
+      "en": "good enough to serve as a model",
+      "phrase": "exemplary conduct",
+      "parts": [
+        [
+          "exempl",
+          "榜样"
+        ],
+        [
+          "ary",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disgraceful",
+        "可耻的"
+      ],
+      "example": [
+        "Her exemplary leadership inspired the entire team.",
+        "她的典范领导力激励了整个团队。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "meritorious",
+      "ipa": "ˌmɛrəˈtɔriəs",
+      "zh": "有功绩，按贡献应受表彰",
+      "en": "deserving reward for merit",
+      "phrase": "meritorious service",
+      "parts": [
+        [
+          "merit",
+          "功绩"
+        ],
+        [
+          "orious",
+          "具有…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "undeserving",
+        "不值得嘉奖的"
+      ],
+      "example": [
+        "His meritorious service during the crisis earned him a promotion.",
+        "他在危机期间的功绩为他赢得了晋升。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "laudable",
+  "distinction": "目标值得赞扬用 laudable，表现值得肯定用 commendable，值得别人效仿用 exemplary。"
+}

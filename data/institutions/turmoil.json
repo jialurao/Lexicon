@@ -1,0 +1,155 @@
+{
+  "category": "政经",
+  "topic": "动荡失序",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "turmoil",
+      "ipa": "ˈtɝˌmɔɪl",
+      "zh": "动荡，局势或内心极不平静",
+      "en": "a state of confusion or agitation",
+      "phrase": "market turmoil",
+      "parts": [
+        [
+          "turmoil",
+          "来源未定·纷乱"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "stability",
+        "稳定"
+      ],
+      "example": [
+        "The political turmoil lasted for months.",
+        "政治动荡持续了数月。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "upheaval",
+      "ipa": "əpˈhivəl",
+      "zh": "剧变，大幅改变原有秩序",
+      "en": "a major disruptive change",
+      "phrase": "political upheaval",
+      "parts": [
+        [
+          "up",
+          "向上"
+        ],
+        [
+          "heave",
+          "举起"
+        ],
+        [
+          "al",
+          "名词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "continuity",
+        "延续性"
+      ],
+      "example": [
+        "The political upheaval led to widespread protests across the country.",
+        "政治动荡引发了全国范围的抗议活动。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "tumult",
+      "ipa": "ˈtuməlt",
+      "zh": "骚动，常伴人群嘈杂声",
+      "en": "noisy confusion or disorder",
+      "phrase": "a tumult of voices",
+      "parts": [
+        [
+          "tumultus",
+          "拉丁语·喧闹"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "calm",
+        "平静"
+      ],
+      "example": [
+        "The protest escalated into a tumult of shouting and shoving.",
+        "抗议升级为一片喊叫和推搡的骚乱。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "chaos",
+      "ipa": "ˈkeɪɑs",
+      "zh": "混乱，秩序几乎完全消失",
+      "en": "complete disorder",
+      "phrase": "descend into chaos",
+      "parts": [
+        [
+          "khaos",
+          "希腊语·深渊"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "order",
+        "秩序"
+      ],
+      "example": [
+        "The room was in complete chaos after the party.",
+        "派对结束后，房间里一片狼藉。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "turbulence",
+      "ipa": "ˈtɝbjələns",
+      "zh": "动荡，突出反复起伏和难以预测",
+      "en": "unstable and disorderly movement",
+      "phrase": "financial turbulence",
+      "parts": [
+        [
+          "turbul",
+          "骚动，来自turba·混乱"
+        ],
+        [
+          "ence",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "stability",
+        "稳定"
+      ],
+      "example": [
+        "The fund survived a year of market turbulence.",
+        "这只基金挺过了市场动荡的一年。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "turmoil",
+  "distinction": "turmoil 是动荡混乱的状态，upheaval 是剧烈变革，tumult 常带人群喧闹感，turbulence 可用于市场波动。"
+}

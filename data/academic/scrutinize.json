@@ -1,0 +1,161 @@
+{
+  "category": "学术",
+  "topic": "分析研究",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "scrutinize",
+      "ipa": "ˈskrutəˌnaɪz",
+      "zh": "仔细检查，往往为了查错",
+      "en": "examine closely for flaws",
+      "phrase": "scrutinize the data",
+      "parts": [
+        [
+          "scrutin",
+          "仔细搜寻"
+        ],
+        [
+          "ize",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "overlook",
+        "忽略"
+      ],
+      "example": [
+        "The lawyer scrutinized the contract for hidden clauses.",
+        "律师仔细审查合同中的隐藏条款。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "probe",
+      "ipa": "ˈproʊb",
+      "zh": "深入探查隐含机制或疑点",
+      "en": "investigate beneath the surface",
+      "phrase": "probe a discrepancy",
+      "parts": [
+        [
+          "probe",
+          "探针"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "overlook",
+        "忽略"
+      ],
+      "example": [
+        "We used interviews to probe the reasons for attrition.",
+        "我们通过访谈深入探究样本流失的原因。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "peruse",
+      "ipa": "pɝˈuz",
+      "zh": "细读，正式用法强调仔细阅读",
+      "en": "read through with attention",
+      "phrase": "peruse a document",
+      "parts": [
+        [
+          "per",
+          "完全"
+        ],
+        [
+          "use",
+          "使用"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "skim",
+        "略读"
+      ],
+      "example": [
+        "She perused the contract before signing it.",
+        "她在签署前仔细审阅了合同。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "dissect",
+      "ipa": "daɪˈsɛkt",
+      "zh": "剖析，逐个拆看组成部分",
+      "en": "analyze by separating into parts",
+      "phrase": "dissect an argument",
+      "parts": [
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "sect",
+          "切割"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "overlook",
+        "忽略"
+      ],
+      "example": [
+        "The seminar will dissect the argument premise by premise.",
+        "研讨课将从每项前提入手剖析这一论证。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "appraise",
+      "ipa": "əˈpreɪz",
+      "zh": "评估，判断价值或表现",
+      "en": "assess worth or quality",
+      "phrase": "appraise a proposal",
+      "parts": [
+        [
+          "ap",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "praise",
+          "估价"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "overlook",
+        "忽略"
+      ],
+      "example": [
+        "The jeweler will appraise the diamond ring for insurance purposes.",
+        "珠宝商将为钻戒估价以便投保。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "scrutinize",
+  "distinction": "scrutinize 细查是否有问题，probe 深挖原因，dissect 拆开逐项分析，appraise 还要作价值判断。"
+}

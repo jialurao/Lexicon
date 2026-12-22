@@ -1,0 +1,145 @@
+{
+  "category": "政经",
+  "topic": "秘密串联",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "collusion",
+      "ipa": "kəˈluʒən",
+      "zh": "串通，暗中合作以谋取不当优势",
+      "en": "secret cooperation for a dishonest purpose",
+      "phrase": "price collusion",
+      "parts": [
+        [
+          "col",
+          "一起"
+        ],
+        [
+          "lus",
+          "玩"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "independent action",
+        "独立行动"
+      ],
+      "example": [
+        "The companies were accused of collusion to fix prices.",
+        "这些公司被指控合谋操纵价格。"
+      ],
+      "source": "OE/tem",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "complicity",
+      "ipa": "kəmˈplɪsəti",
+      "zh": "共谋或涉入，强调参与他人的不当行为",
+      "en": "involvement in another's wrongdoing",
+      "phrase": "complicity in fraud",
+      "parts": [
+        [
+          "com",
+          "共同"
+        ],
+        [
+          "plic",
+          "折叠或牵连"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "innocence",
+        "无辜"
+      ],
+      "example": [
+        "The evidence suggests his complicity in the fraud.",
+        "证据表明他参与了这起欺诈。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "conspiracy",
+      "ipa": "kənˈspɪrəsi",
+      "zh": "阴谋，强调共同制定秘密计划",
+      "en": "a secret plan to do something unlawful or harmful",
+      "phrase": "a conspiracy to defraud",
+      "parts": [
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "spir",
+          "呼吸"
+        ],
+        [
+          "acy",
+          "状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "openness",
+        "公开透明"
+      ],
+      "example": [
+        "The politicians were accused of a conspiracy to overthrow the government.",
+        "这些政客被指控密谋推翻政府。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "intrigue",
+      "ipa": "ˈɪntriɡ",
+      "zh": "宫廷式密谋，常指复杂权力斗争",
+      "en": "secret scheming for political advantage",
+      "phrase": "court intrigue",
+      "parts": [
+        [
+          "in",
+          "进入"
+        ],
+        [
+          "tricare",
+          "拉丁语·缠绕"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "openness",
+        "公开透明"
+      ],
+      "example": [
+        "The political intrigue behind the scandal shocked the public.",
+        "这起丑闻背后的政治阴谋震惊了公众。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "collusion",
+  "distinction": "collusion 强调暗中串通，complicity 强调参与或默许不当行为，conspiracy 通常包含共同密谋。"
+}

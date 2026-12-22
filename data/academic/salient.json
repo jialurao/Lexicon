@@ -1,0 +1,149 @@
+{
+  "category": "学术",
+  "topic": "引人注意",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "salient",
+      "ipa": "ˈseɪliənt",
+      "zh": "显著的，值得从复杂材料中特别提出",
+      "en": "standing out as especially important",
+      "phrase": "a salient feature",
+      "parts": [
+        [
+          "sal",
+          "跳跃"
+        ],
+        [
+          "ient",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "由跳出、凸出引申出引人注意的意义。统计显著性要用 statistically significant。",
+      "contrast": [
+        "unremarkable",
+        "不显眼的"
+      ],
+      "example": [
+        "The most salient feature is the nonmonotonic response.",
+        "最突出的特征是非单调反应。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "inconspicuous",
+          "不显眼的"
+        ]
+      ]
+    },
+    {
+      "word": "prominent",
+      "ipa": "ˈprɑmənənt",
+      "zh": "突出的，也可指人物地位显赫",
+      "en": "particularly noticeable or influential",
+      "phrase": "a prominent scholar",
+      "parts": [
+        [
+          "pro",
+          "向前"
+        ],
+        [
+          "min",
+          "突出"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obscure",
+        "默默无闻的"
+      ],
+      "example": [
+        "The church tower was the most prominent feature of the skyline.",
+        "教堂的塔楼是天际线上最醒目的特征。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "conspicuous",
+      "ipa": "kənˈspɪkjuəs",
+      "zh": "显眼的，常有刻意展示或引人侧目之意",
+      "en": "easy to notice, often strikingly so",
+      "phrase": "conspicuous consumption",
+      "parts": [
+        [
+          "con",
+          "加强"
+        ],
+        [
+          "spic",
+          "看"
+        ],
+        [
+          "uous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "inconspicuous",
+        "不显眼的"
+      ],
+      "example": [
+        "The bright red flowers were conspicuous against the green leaves.",
+        "鲜艳的红花在绿叶衬托下格外显眼。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "striking",
+      "ipa": "ˈstraɪkɪŋ",
+      "zh": "醒目的，出乎意料而留下印象",
+      "en": "attracting attention by being remarkable",
+      "phrase": "a striking contrast",
+      "parts": [
+        [
+          "strike",
+          "击打"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unremarkable",
+        "平淡无奇的"
+      ],
+      "example": [
+        "The painting has a striking contrast of colors.",
+        "这幅画的色彩对比鲜明。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "salient",
+  "distinction": "salient 是值得注意的关键特点，conspicuous 是很容易被看见，striking 更强调造成强烈印象。"
+}

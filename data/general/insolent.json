@@ -1,0 +1,187 @@
+{
+  "category": "通识",
+  "topic": "无理冒犯",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "insolent",
+      "ipa": "ˈɪnsələnt",
+      "zh": "傲慢无礼，对人明显缺乏尊重",
+      "en": "boldly disrespectful",
+      "phrase": "an insolent reply",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "sol",
+          "习惯"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "courteous",
+        "有礼的"
+      ],
+      "example": [
+        "The insolent student was reprimanded for talking back to the professor.",
+        "那名无礼的学生因与教授顶嘴而受到训斥。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "impertinent",
+      "ipa": "ˌɪmˈpɝtənənt",
+      "zh": "唐突无礼，问题越过分寸",
+      "en": "rude through inappropriate boldness",
+      "phrase": "an impertinent question",
+      "parts": [
+        [
+          "im",
+          "否定"
+        ],
+        [
+          "per",
+          "贯穿"
+        ],
+        [
+          "tin",
+          "联系"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "courteous",
+        "有礼的"
+      ],
+      "example": [
+        "The student was reprimanded for his impertinent interruption.",
+        "这名学生因鲁莽插话被训斥。"
+      ],
+      "source": "OE/tem",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "impudent",
+      "ipa": "ˈɪmpjədənt",
+      "zh": "厚颜，无礼却毫不害臊",
+      "en": "shamelessly bold or rude",
+      "phrase": "an impudent grin",
+      "parts": [
+        [
+          "im",
+          "无"
+        ],
+        [
+          "pud",
+          "羞耻"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "courteous",
+        "有礼的"
+      ],
+      "example": [
+        "The impudent child interrupted the teacher repeatedly.",
+        "这个无礼的孩子屡次打断老师讲话。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "brazen",
+      "ipa": "ˈbreɪzən",
+      "zh": "公开无耻，做坏事毫不遮掩",
+      "en": "openly shameless",
+      "phrase": "a brazen lie",
+      "parts": [
+        [
+          "brass",
+          "黄铜"
+        ],
+        [
+          "en",
+          "由…制成"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "shamefaced",
+        "羞愧的"
+      ],
+      "example": [
+        "She gave him a brazen smile and walked away.",
+        "她厚着脸皮冲他一笑，转身离开了。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "presumptuous",
+      "ipa": "prɪˈzəmptʃəwəs",
+      "zh": "自以为是，擅自越过权限",
+      "en": "taking liberties beyond what is proper",
+      "phrase": "a presumptuous request",
+      "parts": [
+        [
+          "pre",
+          "预先"
+        ],
+        [
+          "sumpt",
+          "拿取"
+        ],
+        [
+          "uous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unassuming",
+        "谦逊的"
+      ],
+      "example": [
+        "It would be presumptuous of me to comment on the work of such a renowned expert.",
+        "由我来评论这样一位著名专家的工作未免太冒昧了。"
+      ],
+      "source": "OE/toefl",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "insolent",
+  "distinction": "insolent 是无礼冒犯，impertinent 常指提问越界，presumptuous 重在擅自假定自己有权。"
+}

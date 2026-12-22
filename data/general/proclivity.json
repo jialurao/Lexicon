@@ -1,0 +1,156 @@
+{
+  "category": "通识",
+  "topic": "个人倾向",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "proclivity",
+      "ipa": "proʊˈklɪvəti",
+      "zh": "天性或习惯上的倾向，多指坏习惯",
+      "en": "a natural inclination, often toward undesirable behavior",
+      "phrase": "a proclivity for gambling",
+      "parts": [
+        [
+          "pro",
+          "向前"
+        ],
+        [
+          "cliv",
+          "斜坡"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "拉丁语 pro-（向前）+ clivus（斜坡），形象地描述向某方向倾斜。",
+      "contrast": [
+        "aversion",
+        "厌恶"
+      ],
+      "example": [
+        "The institution had a proclivity for excessive risk-taking.",
+        "该机构有过度冒险的倾向。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "disinclination",
+          "不愿意"
+        ]
+      ]
+    },
+    {
+      "word": "propensity",
+      "ipa": "prəˈpɛnsɪti",
+      "zh": "行为倾向，可量化或在模型中估计",
+      "en": "a tendency to behave in a particular way",
+      "phrase": "a propensity to save",
+      "parts": [
+        [
+          "pro",
+          "向前"
+        ],
+        [
+          "pens",
+          "悬挂或倾向"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disinclination",
+        "不情愿"
+      ],
+      "example": [
+        "His propensity for taking risks made him a successful entrepreneur.",
+        "他冒险的倾向使他成为成功的企业家。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "penchant",
+      "ipa": "ˈpɛntʃənt",
+      "zh": "偏爱，常指一种品味或嗜好",
+      "en": "a strong liking for something",
+      "phrase": "a penchant for irony",
+      "parts": [
+        [
+          "pencher",
+          "法语·倾斜"
+        ],
+        [
+          "ant",
+          "分词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "aversion",
+        "厌恶"
+      ],
+      "example": [
+        "She has a penchant for collecting vintage postcards.",
+        "她对收藏复古明信片有强烈爱好。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "predilection",
+      "ipa": "ˌprɛdəˈlɛkʃən",
+      "zh": "偏好，强调一贯优先选择某物",
+      "en": "a settled preference for one thing over others",
+      "phrase": "a predilection for symmetry",
+      "parts": [
+        [
+          "pre",
+          "预先"
+        ],
+        [
+          "di",
+          "分开"
+        ],
+        [
+          "lect",
+          "挑选或喜爱"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "aversion",
+        "厌恶"
+      ],
+      "example": [
+        "She has a predilection for spicy food, which she inherited from her grandmother.",
+        "她对辛辣食物有偏爱，这是从祖母那里继承的。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "proclivity",
+  "distinction": "propensity 可指可测的行为倾向，proclivity 常涉及坏习惯，penchant 和 predilection 更接近个人偏好。"
+}

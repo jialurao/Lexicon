@@ -1,0 +1,178 @@
+{
+  "category": "政经",
+  "topic": "节制开支",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "parsimonious",
+      "ipa": "ˌpɑːrsɪˈmoʊniəs",
+      "zh": "吝啬的，形容模型时褒指假设精简",
+      "en": "unwilling to spend money, or economical in the use of assumptions or parameters",
+      "phrase": "a parsimonious model",
+      "parts": [
+        [
+          "parsimoni",
+          "节俭，来自parcere·节省"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "源自拉丁语 parcere（节省）。a parsimonious model 用较少参数解释现象，这里是褒义。",
+      "contrast": [
+        "extravagant",
+        "奢侈浪费的"
+      ],
+      "example": [
+        "A parsimonious model can outperform a more elaborate specification.",
+        "精简的模型可能优于更复杂的设定。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "overparameterized",
+          "参数过多的（模型）"
+        ]
+      ]
+    },
+    {
+      "word": "frugal",
+      "ipa": "ˈfruɡəl",
+      "zh": "俭朴的，善用有限的生活资源",
+      "en": "careful to avoid unnecessary expense",
+      "phrase": "a frugal lifestyle",
+      "parts": [
+        [
+          "frug",
+          "收获、收益或节俭"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "extravagant",
+        "奢侈浪费的"
+      ],
+      "example": [
+        "She leads a frugal life, saving every penny for her children's education.",
+        "她过着节俭的生活，为孩子的教育省下每一分钱。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "thrifty",
+      "ipa": "ˈθrɪfti",
+      "zh": "节俭的，重在精打细算、留有积蓄",
+      "en": "managing money and resources prudently",
+      "phrase": "a thrifty shopper",
+      "parts": [
+        [
+          "thrift",
+          "节俭与兴旺"
+        ],
+        [
+          "y",
+          "表示具有某种特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "profligate",
+        "挥霍的"
+      ],
+      "example": [
+        "Her thrifty habits helped her save enough for a down payment on a house.",
+        "她节俭的习惯帮她攒够了钱支付房子的首付。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "miserly",
+      "ipa": "ˈmaɪzɝli",
+      "zh": "吝啬的，贬指连应给的钱都舍不得给",
+      "en": "unwilling to part with money",
+      "phrase": "a miserly tip",
+      "parts": [
+        [
+          "miser",
+          "守财奴"
+        ],
+        [
+          "ly",
+          "形容词尾，表示有…的特点"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "generous",
+        "慷慨的"
+      ],
+      "example": [
+        "His miserly habits meant he never turned on the heating, even in winter.",
+        "他吝啬的习惯意味着他从不打开暖气，即使在冬天也是如此。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "economical",
+      "ipa": "ˌɛkəˈnɑmɪkəl",
+      "zh": "经济实用的，关注投入与产出",
+      "en": "using no more resources than necessary",
+      "phrase": "an economical solution",
+      "parts": [
+        [
+          "econom",
+          "家政与资源管理"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "wasteful",
+        "浪费的"
+      ],
+      "example": [
+        "She drives an economical car that consumes less fuel.",
+        "她开一辆省油的经济型汽车。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "parsimonious",
+  "distinction": "说人 parsimonious 常嫌他小气，说模型却称赞用少量假设解释现象。frugal 多赞节制，miserly 明显贬义。"
+}

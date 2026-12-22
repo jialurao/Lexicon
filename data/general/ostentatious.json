@@ -1,0 +1,169 @@
+{
+  "category": "通识",
+  "topic": "醒目与华丽",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "ostentatious",
+      "ipa": "ˌɑstənˈteɪʃəs",
+      "zh": "炫耀，刻意展示财富或地位",
+      "en": "designed to impress by conspicuous display",
+      "phrase": "ostentatious wealth",
+      "parts": [
+        [
+          "ostent",
+          "展示"
+        ],
+        [
+          "atious",
+          "有…倾向的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "understated",
+        "低调克制的"
+      ],
+      "example": [
+        "She arrived at the party in an ostentatious gown covered in sequins.",
+        "她穿着一件镶满亮片的华丽礼服来到了派对。"
+      ],
+      "source": "OE/tem",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "pretentious",
+      "ipa": "priˈtɛnʃəs",
+      "zh": "装腔作势，假装比实际更重要",
+      "en": "claiming undeserved importance or refinement",
+      "phrase": "pretentious prose",
+      "parts": [
+        [
+          "pre",
+          "向前"
+        ],
+        [
+          "tent",
+          "伸展或声称"
+        ],
+        [
+          "ious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unpretentious",
+        "不矫饰的"
+      ],
+      "example": [
+        "His pretentious speech about art confused everyone.",
+        "他对艺术矫揉造作的演讲让所有人困惑。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "flamboyant",
+      "ipa": "flæmˈbɔɪənt",
+      "zh": "华丽张扬，鲜艳夺目，未必贬义",
+      "en": "boldly colorful and conspicuous",
+      "phrase": "a flamboyant costume",
+      "parts": [
+        [
+          "flamb",
+          "火焰"
+        ],
+        [
+          "oyant",
+          "法语分词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "understated",
+        "低调克制的"
+      ],
+      "example": [
+        "She wore a flamboyant dress covered in sequins.",
+        "她穿了一条缀满亮片的华丽连衣裙。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "gaudy",
+      "ipa": "ˈɡɔdi",
+      "zh": "俗艳，鲜亮到缺少品位",
+      "en": "showy in a tasteless way",
+      "phrase": "gaudy jewelry",
+      "parts": [
+        [
+          "gaud",
+          "装饰品"
+        ],
+        [
+          "y",
+          "表示具有某种特征"
+        ]
+      ],
+      "note": "可把 gaud 这个曾表示小饰物的词作为记忆线索。更早的词源有争议。",
+      "contrast": [
+        "tasteful",
+        "雅致的"
+      ],
+      "example": [
+        "She wore a gaudy dress covered in sequins.",
+        "她穿了一件镶满亮片的俗气连衣裙。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "ornate",
+      "ipa": "ɔrˈneɪt",
+      "zh": "繁复华丽，强调装饰细节多",
+      "en": "elaborately decorated",
+      "phrase": "an ornate facade",
+      "parts": [
+        [
+          "orn",
+          "装饰"
+        ],
+        [
+          "ate",
+          "形容词尾，表示具有这种性质"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "plain",
+        "朴素的"
+      ],
+      "example": [
+        "The cathedral's ornate ceiling was covered in gold leaf.",
+        "大教堂华丽的穹顶铺满了金箔。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "ostentatious",
+  "distinction": "ostentatious 强调刻意炫耀，pretentious 暗指装腔，gaudy 批评艳俗，ornate 可以只说装饰繁复。"
+}

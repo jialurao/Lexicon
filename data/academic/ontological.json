@@ -1,0 +1,144 @@
+{
+  "category": "学术",
+  "topic": "哲学中的问题层次",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "ontological",
+      "ipa": "ˌɑːntəˈlɑːdʒɪkəl",
+      "zh": "本体论的，追问事物如何存在",
+      "en": "concerning the nature of being",
+      "phrase": "an ontological distinction",
+      "parts": [
+        [
+          "ont",
+          "存在、存在者"
+        ],
+        [
+          "o",
+          "连接音，连接两个希腊语词干"
+        ],
+        [
+          "log",
+          "学说、研究"
+        ],
+        [
+          "ical",
+          "表示属于某研究领域的"
+        ]
+      ],
+      "note": "ontology 研究何物存在及其存在方式。词干相连时通常保留连接元音 o。",
+      "contrast": [
+        "epistemic",
+        "关乎知识依据的"
+      ],
+      "example": [
+        "The debate raises an ontological question about institutions.",
+        "这场辩论提出了关于制度存在的本体论问题。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "kind": "context",
+      "additional": [
+        [
+          "existential",
+          "关乎存在本身或生存处境，常涉及人生意义",
+          "an existential question"
+        ]
+      ]
+    },
+    {
+      "word": "epistemic",
+      "ipa": "ˌepɪˈstiːmɪk",
+      "zh": "认识层面的，关心信念有何依据",
+      "en": "relating to knowledge or justified belief",
+      "phrase": "epistemic uncertainty",
+      "parts": [
+        [
+          "epistem",
+          "知识"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "与希腊语 epistēmē（知识）有关。epistemic uncertainty 指因知识不足产生的不确定性。",
+      "contrast": [
+        "ontological",
+        "关乎存在本身的"
+      ],
+      "example": [
+        "The disagreement reflects different epistemic standards.",
+        "分歧反映了不同的认知标准。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "additional": [
+        [
+          "epistemological",
+          "更常修饰关于知识理论本身的学术讨论",
+          "an epistemological debate"
+        ],
+        [
+          "cognitive",
+          "着眼于感知和推理等心理过程，不直接评价知识依据",
+          "a cognitive bias"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "metaphysical",
+      "ipa": "ˌmɛtəˈfɪzɪkəl",
+      "zh": "形而上学的，讨论实在的根本性质",
+      "en": "concerning fundamental questions about reality",
+      "phrase": "a metaphysical question",
+      "parts": [
+        [
+          "meta",
+          "在…之后"
+        ],
+        [
+          "phys",
+          "自然"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "empirical",
+        "凭经验观察的"
+      ],
+      "example": [
+        "The nature of time is a metaphysical question.",
+        "时间的本质是个形而上学问题。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "additional": [
+        [
+          "philosophical",
+          "哲学层面的总称，范围还包括伦理与逻辑等问题",
+          "a philosophical question"
+        ]
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "ontological",
+  "distinction": "问“它以什么方式存在”用 ontological，问“凭什么知道”用 epistemic。metaphysical 涵盖的哲学问题更广。"
+}

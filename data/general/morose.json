@@ -1,0 +1,199 @@
+{
+  "category": "通识",
+  "topic": "忧伤低落",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "morose",
+      "ipa": "mɝˈoʊs",
+      "zh": "郁郁寡欢，沉默且不易接近",
+      "en": "sullen and ill-tempered",
+      "phrase": "a morose silence",
+      "parts": [
+        [
+          "morose",
+          "脾气乖僻"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "cheerful",
+        "愉快的"
+      ],
+      "example": [
+        "He became increasingly morose after the loss of his job.",
+        "失业后他变得越来越郁郁寡欢。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "sullen",
+      "ipa": "ˈsələn",
+      "zh": "阴沉，生着闷气不愿说话",
+      "en": "silently resentful or gloomy",
+      "phrase": "a sullen teenager",
+      "parts": [
+        [
+          "solus",
+          "拉丁语·独自的"
+        ]
+      ],
+      "note": "早期含独处、远离他人的意思，今天更常表示因生闷气而不说话。",
+      "contrast": [
+        "cheerful",
+        "愉快的"
+      ],
+      "example": [
+        "He gave her a sullen glare and turned away.",
+        "他阴郁地瞪了她一眼，转身离开。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "despondent",
+      "ipa": "dɪˈspɑndənt",
+      "zh": "沮丧，觉得好转无望",
+      "en": "having lost hope or courage",
+      "phrase": "despondent about the future",
+      "parts": [
+        [
+          "de",
+          "离开"
+        ],
+        [
+          "spond",
+          "承诺或希望"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "hopeful",
+        "有希望的"
+      ],
+      "example": [
+        "After losing the competition, he grew increasingly despondent.",
+        "输掉比赛后，他变得越来越消沉。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "melancholy",
+      "ipa": "ˈmɛlənˌkɑli",
+      "zh": "忧郁，常指绵长而若有所思的哀愁",
+      "en": "deeply and pensively sad",
+      "phrase": "a melancholy tune",
+      "parts": [
+        [
+          "melan",
+          "黑色"
+        ],
+        [
+          "chol",
+          "胆汁"
+        ],
+        [
+          "y",
+          "名词起源"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "cheerful",
+        "愉快的"
+      ],
+      "example": [
+        "A melancholy tune drifted through the courtyard.",
+        "一支忧郁的曲子飘过庭院。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "lugubrious",
+      "ipa": "luɡˈjubriəs",
+      "zh": "悲戚，有时暗指过分夸张",
+      "en": "mournful, sometimes excessively so",
+      "phrase": "a lugubrious expression",
+      "parts": [
+        [
+          "lugubr",
+          "哀悼"
+        ],
+        [
+          "ious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "cheerful",
+        "愉快的"
+      ],
+      "example": [
+        "The actor's lugubrious expression made the scene unexpectedly funny.",
+        "演员那副悲戚的表情让这个场面出奇地滑稽。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "forlorn",
+      "ipa": "fɝˈlɔrn",
+      "zh": "孤苦无望，像被遗弃一般",
+      "en": "lonely and without much hope",
+      "phrase": "a forlorn figure",
+      "parts": [
+        [
+          "for",
+          "彻底"
+        ],
+        [
+          "lorn",
+          "失去"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "hopeful",
+        "有希望的"
+      ],
+      "example": [
+        "The forlorn puppy whimpered at the empty food bowl.",
+        "那只被遗弃的小狗对着空碗呜咽。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "morose",
+  "distinction": "morose 闷闷不乐，sullen 沉默中带怒气，despondent 失去希望，lugubrious 有时暗指过分悲戚。"
+}

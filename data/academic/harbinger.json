@@ -1,0 +1,161 @@
+{
+  "category": "学术",
+  "topic": "先兆预示",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "harbinger",
+      "ipa": "ˈhɑrbɪndʒɝ",
+      "zh": "先兆，最早预示某种变化的人或事",
+      "en": "an early sign of what is to come",
+      "phrase": "a harbinger of change",
+      "parts": [
+        [
+          "herberge",
+          "古法语·住所"
+        ],
+        [
+          "er",
+          "先行安排住宿者"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "aftermath",
+        "事后局面"
+      ],
+      "example": [
+        "The robin is a harbinger of spring.",
+        "知更鸟是春天的预兆。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "precursor",
+      "ipa": "priˈkɝsɝ",
+      "zh": "前身或先导，先出现并为后来铺路",
+      "en": "an earlier form or forerunner",
+      "phrase": "a precursor to reform",
+      "parts": [
+        [
+          "pre",
+          "在前"
+        ],
+        [
+          "curs",
+          "奔跑"
+        ],
+        [
+          "or",
+          "行动者"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "successor",
+        "后继者"
+      ],
+      "example": [
+        "The invention was a precursor to modern computers.",
+        "这项发明是现代计算机的先驱。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "additional": [
+        [
+          "forerunner",
+          "常指同类事物较早的版本或先驱",
+          "a forerunner of the internet"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "portent",
+      "ipa": "ˈpɔrtɛnt",
+      "zh": "预兆，常暗示重大或不祥事件",
+      "en": "a sign of a momentous future event",
+      "phrase": "a portent of trouble",
+      "parts": [
+        [
+          "portendere",
+          "拉丁语·预示"
+        ]
+      ],
+      "note": "拉丁语 portendere 表示向前伸展、预示，常见搭配 a portent of things to come。",
+      "contrast": [
+        "aftermath",
+        "事后局面"
+      ],
+      "example": [
+        "Some read the delay as a portent of trouble.",
+        "有些人把延误视为麻烦将至的预兆。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "omen",
+      "ipa": "ˈoʊmən",
+      "zh": "吉凶之兆，含人对征象的解读",
+      "en": "a sign interpreted as predicting good or bad fortune",
+      "phrase": "a good omen",
+      "parts": [
+        [
+          "omen",
+          "拉丁语·征兆"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "aftermath",
+        "事后局面"
+      ],
+      "example": [
+        "They took the clear sky as a good omen.",
+        "他们把晴朗的天空当作吉兆。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "indicator",
+      "ipa": "ˈɪndəˌkeɪtɝ",
+      "zh": "指标，用可观察量反映状态或趋势",
+      "en": "a measure signaling a condition or trend",
+      "phrase": "a leading indicator",
+      "parts": [
+        [
+          "indic",
+          "指出"
+        ],
+        [
+          "ator",
+          "用来…的事物"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "underlying condition",
+        "指标所反映的实际状况"
+      ],
+      "example": [
+        "Vacancies are a useful indicator of labor demand.",
+        "职位空缺数是衡量劳动需求的一个有用指标。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "harbinger",
+  "distinction": "harbinger 与 portent 都预示未来，后者常带不祥意味。precursor 还可以指后来事物的早期形态。"
+}

@@ -1,0 +1,150 @@
+{
+  "category": "学术",
+  "topic": "提供验证",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "substantiate",
+      "ipa": "səbˈstænʃieɪt",
+      "zh": "实证支持，拿出事实使主张站得住",
+      "en": "support a claim with solid evidence",
+      "phrase": "substantiate a claim",
+      "parts": [
+        [
+          "sub",
+          "在下"
+        ],
+        [
+          "stant",
+          "站立"
+        ],
+        [
+          "iate",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "substance（实质）来自拉丁语 substantia：sub-（在下）+ stare（站立），即有实质支撑。",
+      "contrast": [
+        "refute",
+        "驳倒"
+      ],
+      "example": [
+        "The author must substantiate this claim with independent evidence.",
+        "作者必须用独立证据证实该主张。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "corroborate",
+      "ipa": "kəˈrɑːbəreɪt",
+      "zh": "佐证，以另一个来源加固已有证词",
+      "en": "support a statement with additional evidence",
+      "phrase": "corroborate a witness's account",
+      "parts": [
+        [
+          "cor",
+          "con- 的同化形式，表示共同或加强"
+        ],
+        [
+          "robor",
+          "力量或橡木"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "拉丁语 corroborare：cor-（共同、加强）+ robur（坚硬的橡木、力量）。",
+      "contrast": [
+        "contradict",
+        "与…相矛盾"
+      ],
+      "example": [
+        "Independent estimates corroborate the original findings.",
+        "独立估计为最初的发现提供了佐证。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "refute",
+          "驳倒"
+        ]
+      ]
+    },
+    {
+      "word": "verify",
+      "ipa": "ˈvɛrəˌfaɪ",
+      "zh": "核实，查明陈述或数字是否确切",
+      "en": "check that something is true or accurate",
+      "phrase": "verify a figure",
+      "parts": [
+        [
+          "ver",
+          "真实"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disprove",
+        "证伪"
+      ],
+      "example": [
+        "The lab will verify the authenticity of the ancient manuscript.",
+        "实验室将验证这份古代手稿的真伪。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "validate",
+      "ipa": "ˈvælədeɪt",
+      "zh": "验证，确认方法、模型或测量确实有效",
+      "en": "establish the validity of a method or claim",
+      "phrase": "validate a model",
+      "parts": [
+        [
+          "valid",
+          "有效或有力"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "invalidate",
+        "使无效"
+      ],
+      "example": [
+        "The lab will validate the test results through repeated experiments.",
+        "实验室将通过重复实验验证测试结果。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "substantiate",
+  "distinction": "给说法拿出依据用 substantiate，独立证据相互印证用 corroborate，核对事实用 verify，检验方法是否有效用 validate。"
+}

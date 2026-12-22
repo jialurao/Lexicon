@@ -1,0 +1,194 @@
+{
+  "category": "论述",
+  "topic": "赞颂",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "extol",
+      "ipa": "ɪkˈstoʊl",
+      "zh": "盛赞某种美德或优点",
+      "en": "praise enthusiastically",
+      "phrase": "extol the virtues of thrift",
+      "parts": [
+        [
+          "ex",
+          "向上"
+        ],
+        [
+          "tol",
+          "举起"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disparage",
+        "贬低"
+      ],
+      "example": [
+        "Critics extol the film as a masterpiece of modern cinema.",
+        "评论家盛赞这部电影是现代电影的杰作。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "laud",
+      "ipa": "ˈlɔd",
+      "zh": "高度称赞，新闻报道常用",
+      "en": "express high praise for",
+      "phrase": "laud an initiative",
+      "parts": [
+        [
+          "laud",
+          "赞美"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disparage",
+        "贬低"
+      ],
+      "example": [
+        "The critic lauded the film as a masterpiece.",
+        "评论家盛赞这部电影为杰作。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "acclaim",
+      "ipa": "əˈkleɪm",
+      "zh": "公开喝彩，强调广泛赞誉",
+      "en": "greet with public praise",
+      "phrase": "acclaim a performance",
+      "parts": [
+        [
+          "ac",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "claim",
+          "呼喊"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disparage",
+        "贬低"
+      ],
+      "example": [
+        "The audience acclaimed the performer with a standing ovation.",
+        "观众起立鼓掌，向表演者喝彩。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "commend",
+      "ipa": "kəˈmɛnd",
+      "zh": "表扬具体行为，常接 for",
+      "en": "praise someone for a specific act",
+      "phrase": "commend her for honesty",
+      "parts": [
+        [
+          "com",
+          "完全"
+        ],
+        [
+          "mend",
+          "托付"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "criticize",
+        "批评"
+      ],
+      "example": [
+        "The teacher commended her students for their creative projects.",
+        "老师表扬了学生们富有创意的作业。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "eulogize",
+      "ipa": "ˈjuləˌdʒaɪz",
+      "zh": "颂扬生平，尤用于悼词",
+      "en": "praise formally, especially after death",
+      "phrase": "eulogize a friend",
+      "parts": [
+        [
+          "eu",
+          "好"
+        ],
+        [
+          "log",
+          "言说"
+        ],
+        [
+          "ize",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "denounce",
+        "谴责"
+      ],
+      "example": [
+        "The speaker eulogized the philanthropist for her lifelong dedication to education.",
+        "演讲者颂扬了这位慈善家对教育事业的毕生奉献。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "lionize",
+      "ipa": "ˈlaɪəˌnaɪz",
+      "zh": "把某人当作名流追捧",
+      "en": "treat as a celebrity",
+      "phrase": "lionize an author",
+      "parts": [
+        [
+          "lion",
+          "狮子或名人"
+        ],
+        [
+          "ize",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "vilify",
+        "诋毁"
+      ],
+      "example": [
+        "The media quickly began to lionize the humble hero after his brave actions were caught on camera.",
+        "在这位谦逊的英雄的勇敢行为被摄像头拍下后，媒体迅速开始将他奉为名人。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "extol",
+  "distinction": "extol 常接美德或优点，acclaim 多是公众赞赏，eulogize 常见于悼词，lionize 指把人奉为名流。"
+}

@@ -1,0 +1,168 @@
+{
+  "category": "论述",
+  "topic": "解释文本",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "exegesis",
+      "ipa": "ˌeksɪˈdʒiːsɪs",
+      "zh": "释经或注解，对文本作细致阐释",
+      "en": "a detailed critical interpretation of a text",
+      "phrase": "biblical exegesis",
+      "parts": [
+        [
+          "ex",
+          "向外"
+        ],
+        [
+          "heges",
+          "引导"
+        ],
+        [
+          "is",
+          "名词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obfuscation",
+        "刻意混淆"
+      ],
+      "example": [
+        "The essay offers a close exegesis of the opening verses.",
+        "文章细致解读了开篇几行诗。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "commentary",
+      "ipa": "ˈkɑmənˌtɛri",
+      "zh": "评注，解释中加入观点和评价",
+      "en": "explanation accompanied by critical observations",
+      "phrase": "a political commentary",
+      "parts": [
+        [
+          "comment",
+          "评论"
+        ],
+        [
+          "ary",
+          "名词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "primary text",
+        "原始文本"
+      ],
+      "example": [
+        "The book includes a detailed commentary on Shakespeare’s sonnets.",
+        "这本书包含对莎士比亚十四行诗的详细评注。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "annotation",
+      "ipa": "ˌænəˈteɪʃən",
+      "zh": "注释，附在特定字句旁的说明",
+      "en": "a note explaining a specific passage",
+      "phrase": "a marginal annotation",
+      "parts": [
+        [
+          "ad",
+          "向着"
+        ],
+        [
+          "not",
+          "标记"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unannotated text",
+        "未加注的原文"
+      ],
+      "example": [
+        "A handwritten annotation identifies the unnamed visitor.",
+        "一条手写注释点明了那位未具名访客的身份。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "gloss",
+      "ipa": "ˈɡlɔs",
+      "zh": "简注，给难词作简短释义",
+      "en": "a short explanation of an unfamiliar expression",
+      "phrase": "a Latin gloss",
+      "parts": [
+        [
+          "glossa",
+          "希腊语·舌或难词"
+        ]
+      ],
+      "note": "来自希腊语中表示舌头或语言的词。在页边写下难词的解释，就是此处的 gloss。",
+      "contrast": [
+        "full exposition",
+        "详尽阐述"
+      ],
+      "example": [
+        "A short gloss explains each unfamiliar term.",
+        "每个生词旁都有一条简短释义。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "interpretation",
+      "ipa": "ˌɪnˌtɝprɪˈteɪʃən",
+      "zh": "解读，侧重读者赋予的意义",
+      "en": "an account of what something means",
+      "phrase": "a literal interpretation",
+      "parts": [
+        [
+          "inter",
+          "之间"
+        ],
+        [
+          "pret",
+          "解释"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obfuscation",
+        "刻意混淆"
+      ],
+      "example": [
+        "His interpretation of the poem revealed hidden layers of meaning.",
+        "他对这首诗的解读揭示了隐藏的多层含义。"
+      ],
+      "source": "OE/cet4",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "exegesis",
+  "distinction": "exegesis 多指经典的详细诠释，annotation 是加在文本旁的注，gloss 更短，常只解释一个难词。"
+}

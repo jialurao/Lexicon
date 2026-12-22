@@ -1,0 +1,135 @@
+{
+  "category": "学术",
+  "topic": "归因",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "attribute",
+      "ipa": "əˈtrɪbjuːt",
+      "zh": "归因，通常用 A to B 表达因果判断",
+      "en": "regard something as caused by a specified factor",
+      "phrase": "attribute growth to reform",
+      "parts": [
+        [
+          "at",
+          "ad- 在 t 前的同化形式，表示归向"
+        ],
+        [
+          "tribut",
+          "分配、归给"
+        ]
+      ],
+      "note": "把某个结果归到一个来源。动词后接 A to B，重音落在第二音节，名词 attribute 则重读首音节。",
+      "contrast": [
+        "dissociate",
+        "解除关联"
+      ],
+      "example": [
+        "We attribute the difference to sampling error.",
+        "我们把差异归因于抽样误差。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "ascribe",
+      "ipa": "əsˈkraɪb",
+      "zh": "归属于，常谈作者、动机或特质",
+      "en": "assign an origin or quality to something",
+      "phrase": "ascribe a motive to someone",
+      "parts": [
+        [
+          "a",
+          "归向"
+        ],
+        [
+          "scribe",
+          "写"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dissociate",
+        "解除关联"
+      ],
+      "example": [
+        "Historians often ascribe the fall of Rome to internal corruption.",
+        "历史学家常将罗马的衰落归因于内部腐败。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "impute",
+      "ipa": "ˌɪmˈpjut",
+      "zh": "归咎或归算，常用于责任和缺失数据",
+      "en": "assign responsibility or an estimated value",
+      "phrase": "impute blame",
+      "parts": [
+        [
+          "im",
+          "归入"
+        ],
+        [
+          "pute",
+          "计算"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dissociate",
+        "解除关联"
+      ],
+      "example": [
+        "The court refused to impute guilt to the company without concrete evidence.",
+        "在缺乏具体证据的情况下，法院拒绝将罪责归咎于该公司。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "credit",
+      "ipa": "ˈkrɛdət",
+      "zh": "归功，常接 with 后跟成就",
+      "en": "acknowledge as responsible for an achievement",
+      "phrase": "credit a researcher with a discovery",
+      "parts": [
+        [
+          "cred",
+          "相信、信任"
+        ],
+        [
+          "it",
+          "来自拉丁语分词词干 credit- 的结尾"
+        ]
+      ],
+      "note": "拉丁语 credere 有相信和托付之义。credit A with B 表示认可 A 在 B 中的贡献。",
+      "contrast": [
+        "deny credit to",
+        "不承认…的功劳"
+      ],
+      "example": [
+        "Historians credit her with the discovery.",
+        "历史学家把这项发现归功于她。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "attribute",
+  "distinction": "attribute A to B 语气中性。把成绩归功于人常用 credit，把动机或过错归到别人身上常用 impute。"
+}

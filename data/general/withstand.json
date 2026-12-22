@@ -1,0 +1,143 @@
+{
+  "category": "通识",
+  "topic": "坚持抵制",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "withstand",
+      "ipa": "wɪθˈstænd",
+      "zh": "经受住，压力之下没有崩溃",
+      "en": "remain strong under adverse pressure",
+      "phrase": "withstand scrutiny",
+      "parts": [
+        [
+          "with",
+          "对抗"
+        ],
+        [
+          "stand",
+          "站立"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "succumb to",
+        "屈服于"
+      ],
+      "example": [
+        "The bridge was designed to withstand earthquakes.",
+        "这座桥的设计能抵御地震。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "resist",
+      "ipa": "riˈzɪst",
+      "zh": "抵抗，主动阻止影响或克制诱惑",
+      "en": "oppose a force or temptation",
+      "phrase": "resist temptation",
+      "parts": [
+        [
+          "re",
+          "对抗"
+        ],
+        [
+          "sist",
+          "站住"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "yield",
+        "让步"
+      ],
+      "example": [
+        "The material resists heat and corrosion.",
+        "这种材料耐热抗腐蚀。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "defy",
+      "ipa": "dɪˈfaɪ",
+      "zh": "公然违抗，明知禁令仍挑战",
+      "en": "openly refuse to obey",
+      "phrase": "defy an order",
+      "parts": [
+        [
+          "de",
+          "解除"
+        ],
+        [
+          "fy",
+          "信任"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obey",
+        "服从"
+      ],
+      "example": [
+        "She defied her parents and dropped out of college.",
+        "她违抗父母，从大学退学。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "withhold",
+      "ipa": "wɪθˈhoʊld",
+      "zh": "扣住不给，暂不提供信息、同意或款项",
+      "en": "refuse to give or release",
+      "phrase": "withhold consent",
+      "parts": [
+        [
+          "with",
+          "向后"
+        ],
+        [
+          "hold",
+          "握住"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "grant",
+        "给予、批准"
+      ],
+      "example": [
+        "The committee may withhold approval until the data are complete.",
+        "在数据齐备前，委员会可以暂不批准。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite",
+      "additional": [
+        [
+          "retain",
+          "留在自己手里，未必有别人正在等待交付",
+          "retain control"
+        ],
+        [
+          "hold back",
+          "更口语，也可指忍住情绪",
+          "hold back information"
+        ]
+      ]
+    }
+  ],
+  "id": "withstand",
+  "distinction": "withstand pressure 指经受住压力，resist pressure 是抵制压力。withhold approval 则是把批准暂时扣下。"
+}

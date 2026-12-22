@@ -1,0 +1,133 @@
+{
+  "category": "通识",
+  "topic": "敏锐判断",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "acumen",
+      "ipa": "əkˈjumən",
+      "zh": "判断力，擅长迅速权衡现实利害",
+      "en": "sharp practical judgment",
+      "phrase": "business acumen",
+      "parts": [
+        [
+          "acu",
+          "尖锐"
+        ],
+        [
+          "men",
+          "名词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obtuseness",
+        "迟钝"
+      ],
+      "example": [
+        "Her business acumen saved the company from bankruptcy.",
+        "她的商业敏锐力使公司免于破产。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "acuity",
+      "ipa": "əkˈjuəti",
+      "zh": "敏锐度，指感官或思维的分辨力",
+      "en": "sharpness of perception or thought",
+      "phrase": "visual acuity",
+      "parts": [
+        [
+          "acu",
+          "尖锐"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dullness",
+        "迟钝"
+      ],
+      "example": [
+        "Her visual acuity allowed her to spot the tiny details in the painting.",
+        "她敏锐的视力使她能够发现画中的微小细节。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "discernment",
+      "ipa": "dɪˈsɝnmənt",
+      "zh": "鉴别力，分清优劣或细微差异",
+      "en": "the ability to judge subtle differences",
+      "phrase": "a reader's discernment",
+      "parts": [
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "cern",
+          "辨别"
+        ],
+        [
+          "ment",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obtuseness",
+        "迟钝"
+      ],
+      "example": [
+        "It takes discernment to separate a trend from noise.",
+        "区分趋势和噪声需要鉴别力。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "insight",
+      "ipa": "ˈɪnˌsaɪt",
+      "zh": "洞见，抓住表面之下的原因",
+      "en": "a deep understanding of a problem",
+      "phrase": "an insight into behavior",
+      "parts": [
+        [
+          "in",
+          "向内"
+        ],
+        [
+          "sight",
+          "视力"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "blindness",
+        "缺乏认识"
+      ],
+      "example": [
+        "Her research provides new insights into human behavior.",
+        "她的研究为人类行为提供了新的见解。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "acumen",
+  "distinction": "acumen 常说商业判断力，acuity 可以指视听敏锐，insight 可指某个具体洞见。"
+}

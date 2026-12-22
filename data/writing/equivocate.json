@@ -1,0 +1,174 @@
+{
+  "category": "论述",
+  "topic": "含糊回避",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "equivocate",
+      "ipa": "ɪˈkwɪvəˌkeɪt",
+      "zh": "含糊其辞，故意让话有多种理解",
+      "en": "use ambiguity to avoid commitment",
+      "phrase": "equivocate on a question",
+      "parts": [
+        [
+          "equi",
+          "相等或同样"
+        ],
+        [
+          "voc",
+          "言辞"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "speak plainly",
+        "明确表态"
+      ],
+      "example": [
+        "Politicians often equivocate when asked direct questions about controversial policies.",
+        "当被问及有争议政策的直接问题时，政客们常常含糊其辞。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "prevaricate",
+      "ipa": "prəˈvɛrəkeɪt",
+      "zh": "搪塞，绕开事实不说真话",
+      "en": "avoid telling the truth directly",
+      "phrase": "prevaricate under questioning",
+      "parts": [
+        [
+          "pre",
+          "在前"
+        ],
+        [
+          "varic",
+          "叉开双腿"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "tell the truth",
+        "说实话"
+      ],
+      "example": [
+        "When asked about the missing funds, the manager began to prevaricate instead of giving a direct answer.",
+        "当被问及失踪的资金时，经理开始支吾其词，而不是直接回答。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "hedge",
+      "ipa": "ˈhɛdʒ",
+      "zh": "加限定语，为断言留余地",
+      "en": "qualify a statement to reduce commitment",
+      "phrase": "hedge a claim",
+      "parts": [
+        [
+          "hedge",
+          "树篱"
+        ]
+      ],
+      "note": "树篱能划定边界。写作中通过 may、arguably 一类词收窄断言的适用范围。",
+      "contrast": [
+        "assert categorically",
+        "断然宣称"
+      ],
+      "example": [
+        "The authors hedge their claim with the word “may.”",
+        "作者用“可能”一词为论断留出余地。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "additional": [
+        [
+          "qualify",
+          "明确加上条件或例外，通常是为提高精确性",
+          "qualify a statement"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "dodge",
+      "ipa": "ˈdɑdʒ",
+      "zh": "躲开问题或责任，偏口语",
+      "en": "avoid a question or obligation deftly",
+      "phrase": "dodge a question",
+      "parts": [
+        [
+          "dodge",
+          "来源未明·闪避"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "confront",
+        "直面"
+      ],
+      "example": [
+        "He tried to dodge the question of cost.",
+        "他试图回避费用问题。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "sidestep",
+      "ipa": "ˈsaɪdˌstɛp",
+      "zh": "绕过敏感事项，转而处理别的问题",
+      "en": "avoid dealing with an issue",
+      "phrase": "sidestep a difficulty",
+      "parts": [
+        [
+          "side",
+          "侧面"
+        ],
+        [
+          "step",
+          "迈步"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "confront",
+        "直面"
+      ],
+      "example": [
+        "The report sidesteps the issue of enforcement.",
+        "这份报告绕开了执行问题。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "equivocate",
+  "distinction": "equivocate 利用含混措辞回避表态，prevaricate 更有搪塞或欺骗之意。学术写作用 hedge 则可表示审慎限定。"
+}

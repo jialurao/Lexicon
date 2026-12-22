@@ -1,0 +1,113 @@
+{
+  "category": "通识",
+  "topic": "慷慨相助",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "largesse",
+      "ipa": "lɑːrˈdʒes",
+      "zh": "慷慨施予，常指显贵提供的财物",
+      "en": "generous gifts from someone with means",
+      "phrase": "royal largesse",
+      "parts": [
+        [
+          "large",
+          "宽大"
+        ],
+        [
+          "esse",
+          "性质或状态"
+        ]
+      ],
+      "note": "古法语 largesse（慷慨），来自拉丁语 largus（丰富、慷慨）。",
+      "contrast": [
+        "parsimony",
+        "过分吝啬"
+      ],
+      "example": [
+        "The institution depended on the largesse of a few patrons.",
+        "该机构依靠少数赞助人的慷慨资助。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "context",
+      "extraContrasts": [
+        [
+          "stinginess",
+          "小气"
+        ]
+      ]
+    },
+    {
+      "word": "beneficence",
+      "ipa": "bəˈnɛfəsəns",
+      "zh": "仁善，强调主动行善的品德",
+      "en": "the practice of doing good for others",
+      "phrase": "an act of beneficence",
+      "parts": [
+        [
+          "bene",
+          "好"
+        ],
+        [
+          "fic",
+          "做"
+        ],
+        [
+          "ence",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "maleficence",
+        "作恶"
+      ],
+      "example": [
+        "The hospital owed its existence to her beneficence.",
+        "这家医院因她的善举得以建立。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "philanthropy",
+      "ipa": "fɪˈlænθrəpi",
+      "zh": "慈善，常指有组织的公益捐助",
+      "en": "support for human welfare through charitable giving",
+      "phrase": "corporate philanthropy",
+      "parts": [
+        [
+          "phil",
+          "爱"
+        ],
+        [
+          "anthrop",
+          "人类"
+        ],
+        [
+          "y",
+          "名词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "self-interest",
+        "自身利益"
+      ],
+      "example": [
+        "Private philanthropy helped fund the archive.",
+        "私人慈善捐助为档案馆提供了部分经费。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "largesse",
+  "distinction": "largesse 常指慷慨给出的财物，beneficence 强调行善，philanthropy 常指有组织的公益事业。"
+}

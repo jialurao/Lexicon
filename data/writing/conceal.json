@@ -1,0 +1,130 @@
+{
+  "category": "论述",
+  "topic": "掩盖真相",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "conceal",
+      "ipa": "kənˈsil",
+      "zh": "隐瞒事实，强调不让人知道",
+      "en": "keep something from being known",
+      "phrase": "conceal a conflict of interest",
+      "parts": [
+        [
+          "con",
+          "加强"
+        ],
+        [
+          "ceal",
+          "隐藏"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disclose",
+        "披露"
+      ],
+      "example": [
+        "She tried to conceal her disappointment with a smile.",
+        "她试图用微笑掩饰失望。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "dissemble",
+      "ipa": "dɪˈsɛmbəl",
+      "zh": "掩饰真实感情或意图，假装若无其事",
+      "en": "hide one's feelings behind a false appearance",
+      "phrase": "dissemble one's motives",
+      "parts": [
+        [
+          "dis",
+          "分离"
+        ],
+        [
+          "semble",
+          "表现相似"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disclose",
+        "披露"
+      ],
+      "example": [
+        "She dissembled her disappointment with a cheerful smile.",
+        "她用愉快的微笑掩饰了自己的失望。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "mask",
+      "ipa": "ˈmæsk",
+      "zh": "遮盖，表面现象使深层变化不可见",
+      "en": "prevent an underlying feature from being seen",
+      "phrase": "mask a decline",
+      "parts": [
+        [
+          "mask",
+          "面具"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reveal",
+        "显露"
+      ],
+      "example": [
+        "Rising sales can mask falling profits.",
+        "销售额上升可能掩盖利润下滑。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "camouflage",
+      "ipa": "ˈkæməˌflɑʒ",
+      "zh": "伪装，使目标融入背景而不易辨认",
+      "en": "disguise by blending into the surroundings",
+      "phrase": "camouflage a weakness",
+      "parts": [
+        [
+          "camoufler",
+          "法语·伪装"
+        ],
+        [
+          "age",
+          "动作"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "expose",
+        "暴露"
+      ],
+      "example": [
+        "They used technical terms to camouflage a weak argument.",
+        "他们用术语掩饰论证的薄弱。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "conceal",
+  "distinction": "conceal 泛指隐藏，dissemble 常掩饰真实意图或情绪，camouflage 通过伪装使人难以察觉。"
+}

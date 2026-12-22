@@ -1,0 +1,161 @@
+{
+  "category": "论述",
+  "topic": "简短格言",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "aphorism",
+      "ipa": "ˈæfɝˌɪzəm",
+      "zh": "格言，以精炼句子表达普遍道理",
+      "en": "a terse statement of a general truth",
+      "phrase": "a memorable aphorism",
+      "parts": [
+        [
+          "apo",
+          "分开"
+        ],
+        [
+          "hor",
+          "界定"
+        ],
+        [
+          "ism",
+          "制度、思想或做法"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "rambling discourse",
+        "冗长散漫的议论"
+      ],
+      "example": [
+        "Benjamin Franklin's famous aphorism, \"Early to bed and early to rise, makes a man healthy, wealthy, and wise,\" is still quoted today.",
+        "本杰明·富兰克林的著名格言“早睡早起使人健康、富有又聪明”至今仍被引用。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "maxim",
+      "ipa": "ˈmæksəm",
+      "zh": "准则，能指导选择或行为",
+      "en": "a short rule of conduct",
+      "phrase": "a legal maxim",
+      "parts": [
+        [
+          "maxima",
+          "拉丁语，最大的、最重要的"
+        ]
+      ],
+      "note": "常联系 maxima sententia，即分量极重的论断。英语里它是能指导行动的简短准则。",
+      "contrast": [
+        "exception to the rule",
+        "准则的例外"
+      ],
+      "example": [
+        "\"Honesty is the best policy\" is a well-known maxim.",
+        "“诚实为上策”是一句广为人知的格言。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "adage",
+      "ipa": "ˈædədʒ",
+      "zh": "古训，靠长期流传获得权威",
+      "en": "a traditional saying expressing common wisdom",
+      "phrase": "an old adage",
+      "parts": [
+        [
+          "adagium",
+          "拉丁语，谚语、格言"
+        ]
+      ],
+      "note": "习惯整体记忆。the old adage 常引出流传已久的话。",
+      "contrast": [
+        "rambling discourse",
+        "冗长散漫的议论"
+      ],
+      "example": [
+        "\"As the old adage goes, 'Actions speak louder than words.'\"",
+        "正如那句老话所说：“行动胜于雄辩。”"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "epigram",
+      "ipa": "ˈɛpəˌɡræm",
+      "zh": "警句，以巧妙转折或机智取胜",
+      "en": "a brief witty statement",
+      "phrase": "a pointed epigram",
+      "parts": [
+        [
+          "epi",
+          "在…上"
+        ],
+        [
+          "gram",
+          "写下的文字"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "rambling discourse",
+        "冗长散漫的议论"
+      ],
+      "example": [
+        "Oscar Wilde was famous for his witty epigrams.",
+        "奥斯卡·王尔德以其机智的警句闻名。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "proverb",
+      "ipa": "ˈprɑvɝb",
+      "zh": "谚语，民间流传的生活经验",
+      "en": "a familiar saying expressing practical wisdom",
+      "phrase": "a folk proverb",
+      "parts": [
+        [
+          "pro",
+          "公开"
+        ],
+        [
+          "verb",
+          "言辞"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "original remark",
+        "个人原创说法"
+      ],
+      "example": [
+        "She quoted a local proverb about patience.",
+        "她引用了一句有关耐心的当地谚语。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "aphorism",
+  "distinction": "aphorism 以短句点出洞见，maxim 可作处事准则，proverb 是流传的俗谚，epigram 常有机智转折。"
+}

@@ -1,0 +1,174 @@
+{
+  "category": "学术",
+  "topic": "与时间先后有关",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "prior",
+      "ipa": "ˈpraɪɝ",
+      "zh": "先前的，常限定知识、经验或决定",
+      "en": "existing before a specified point",
+      "phrase": "prior knowledge",
+      "parts": [
+        [
+          "prior",
+          "拉丁语·较早的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "subsequent",
+        "后续的"
+      ],
+      "example": [
+        "No prior knowledge of calculus is required.",
+        "本课程不要求先学过微积分。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "preceding",
+      "ipa": "priˈsidɪŋ",
+      "zh": "前面的，常指紧邻的上一段或上一期",
+      "en": "coming before in order or time",
+      "phrase": "the preceding chapter",
+      "parts": [
+        [
+          "pre",
+          "在前"
+        ],
+        [
+          "cede",
+          "走"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "precede 中的词尾 e 在加 -ing 时脱落。preceding 常指前文或前一个时间单位。",
+      "contrast": [
+        "following",
+        "接下来的"
+      ],
+      "example": [
+        "The preceding chapter explains the basic concepts.",
+        "前一章节解释了基本概念。"
+      ],
+      "source": "OE/cet4",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "antecedent",
+      "ipa": "ˌæntɪˈsiːdənt",
+      "zh": "先行的，常指对后续结果有影响的条件",
+      "en": "occurring before another event or state",
+      "phrase": "antecedent conditions",
+      "parts": [
+        [
+          "ante",
+          "在前"
+        ],
+        [
+          "ced",
+          "走"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "subsequent",
+        "后续的"
+      ],
+      "example": [
+        "We examine the antecedent conditions of the crisis.",
+        "我们考察了危机发生前的各种条件。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "preliminary",
+      "ipa": "priˈlɪməˌnɛri",
+      "zh": "初步的，为正式阶段作准备",
+      "en": "coming before and preparing for a main stage",
+      "phrase": "preliminary findings",
+      "parts": [
+        [
+          "pre",
+          "预先"
+        ],
+        [
+          "limin",
+          "门槛"
+        ],
+        [
+          "ary",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "final",
+        "最终的"
+      ],
+      "example": [
+        "The team conducted a preliminary analysis of the data.",
+        "团队对数据进行了初步分析。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "preexisting",
+      "ipa": "ˈpriɪɡˈzɪstɪŋ",
+      "zh": "早已存在的，强调在特定事件前已具备",
+      "en": "already present before a particular event",
+      "phrase": "a preexisting condition",
+      "parts": [
+        [
+          "pre",
+          "预先"
+        ],
+        [
+          "ex",
+          "向外"
+        ],
+        [
+          "sist",
+          "站立"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "newly formed",
+        "新形成的"
+      ],
+      "example": [
+        "The shock exposed a preexisting weakness in the system.",
+        "这次冲击暴露了系统中早已存在的弱点。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "prior",
+  "distinction": "prior to 可作 before 用。preceding 常指紧接在前的部分，preliminary 表示正式工作前的准备阶段。"
+}

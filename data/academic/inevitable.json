@@ -1,0 +1,159 @@
+{
+  "category": "学术",
+  "topic": "必然发生",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "inevitable",
+      "ipa": "ˌɪˈnɛvətəbəl",
+      "zh": "不可避免，泛指结局无法改变",
+      "en": "certain to happen",
+      "phrase": "an inevitable consequence",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "e",
+          "离开"
+        ],
+        [
+          "vit",
+          "躲避"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "avoidable",
+        "可避免的"
+      ],
+      "example": [
+        "The rise of AI seems inevitable in modern society.",
+        "人工智能的崛起在现代社会中似乎不可避免。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "inexorable",
+      "ipa": "ˌɪˈnɛksɝəbəl",
+      "zh": "无法阻挡，强调持续推进的力量",
+      "en": "impossible to halt or persuade",
+      "phrase": "an inexorable decline",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "ex",
+          "向外"
+        ],
+        [
+          "or",
+          "恳求"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "resistible",
+        "可抵挡的"
+      ],
+      "example": [
+        "The march of time is inexorable.",
+        "时间的流逝不可阻挡。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "ineluctable",
+      "ipa": "ˌɪnɪˈlʌktəbəl",
+      "zh": "无可逃避，书面语中像命运般必然",
+      "en": "impossible to escape",
+      "phrase": "an ineluctable fate",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "e",
+          "向外"
+        ],
+        [
+          "luct",
+          "搏斗"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "avoidable",
+        "可避免的"
+      ],
+      "example": [
+        "She felt caught in the ineluctable progress of time.",
+        "她感觉自己被困在了时间不可阻挡的流逝中。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "inescapable",
+      "ipa": "ˌɪnɪˈskeɪpəbəl",
+      "zh": "无法回避，常修饰必须接受的结论",
+      "en": "impossible to avoid or deny",
+      "phrase": "an inescapable conclusion",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "escape",
+          "逃离"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "escapable",
+        "可逃避的"
+      ],
+      "example": [
+        "The consequences of climate change are now inescapable.",
+        "气候变化的后果现已无法避免。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "inevitable",
+  "distinction": "inevitable 说结果必然，inexorable 常写不可阻挡的进程。ineluctable 语体更郑重，多用于书面论述。"
+}

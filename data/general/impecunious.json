@@ -1,0 +1,152 @@
+{
+  "category": "通识",
+  "topic": "经济拮据",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "impecunious",
+      "ipa": "ˌɪmpɪˈkjuːniəs",
+      "zh": "手头拮据，常形容个人暂时缺钱",
+      "en": "having very little money",
+      "phrase": "an impecunious student",
+      "parts": [
+        [
+          "im",
+          "没有"
+        ],
+        [
+          "pecuni",
+          "钱财"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "im-（无）+ 拉丁语 pecunia（金钱），原与 pecus（牲畜）相关。",
+      "contrast": [
+        "affluent",
+        "富裕的"
+      ],
+      "example": [
+        "The impecunious scholar depended on occasional grants.",
+        "这位贫困的学者依靠偶尔获得的资助。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "wealthy",
+          "富有的"
+        ]
+      ]
+    },
+    {
+      "word": "penurious",
+      "ipa": "pəˈnʊriəs",
+      "zh": "贫困，另可指有钱也极度吝啬",
+      "en": "extremely poor or excessively stingy",
+      "phrase": "penurious circumstances",
+      "parts": [
+        [
+          "penur",
+          "匮乏"
+        ],
+        [
+          "ious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "源自拉丁语 penuria（匮乏、缺乏）。",
+      "contrast": [
+        "affluent",
+        "富裕的"
+      ],
+      "example": [
+        "A penurious administration struggled to maintain public services.",
+        "财力窘迫的政府难以维持公共服务。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "indigent",
+      "ipa": "ˈɪndɪdʒənt",
+      "zh": "贫困到需要救助，常见于正式文件",
+      "en": "too poor to meet basic needs",
+      "phrase": "indigent patients",
+      "parts": [
+        [
+          "indigere",
+          "拉丁语·缺乏"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "affluent",
+        "富裕的"
+      ],
+      "example": [
+        "The charity provides free meals for indigent families.",
+        "该慈善机构为贫困家庭提供免费餐食。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "destitute",
+      "ipa": "ˈdɛstəˌtut",
+      "zh": "赤贫，缺乏基本生活资料",
+      "en": "deprived of life's necessities",
+      "phrase": "destitute families",
+      "parts": [
+        [
+          "de",
+          "离开"
+        ],
+        [
+          "stit",
+          "放置"
+        ],
+        [
+          "ute",
+          "分词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "well-off",
+        "富裕的"
+      ],
+      "example": [
+        "After the war, many families were left destitute.",
+        "战争过后，许多家庭一贫如洗。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "impecunious",
+  "distinction": "impecunious 常指手头拮据，indigent 多见于救助或法律语境，destitute 重到缺少基本生活所需。"
+}

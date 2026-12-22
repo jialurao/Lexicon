@@ -1,0 +1,179 @@
+{
+  "category": "通识",
+  "topic": "喜悦振奋",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "elated",
+      "ipa": "ɪˈleɪtəd",
+      "zh": "兴高采烈，常因好消息而起",
+      "en": "extremely happy about a success",
+      "phrase": "elated by the news",
+      "parts": [
+        [
+          "e",
+          "向上"
+        ],
+        [
+          "lat",
+          "带去"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dejected",
+        "沮丧的"
+      ],
+      "example": [
+        "She was elated after winning the championship.",
+        "她赢得冠军后欣喜若狂。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "jubilant",
+      "ipa": "ˈdʒubələnt",
+      "zh": "欢腾，为胜利而公开庆贺",
+      "en": "showing great joy at a victory",
+      "phrase": "a jubilant crowd",
+      "parts": [
+        [
+          "jubil",
+          "欢呼"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dejected",
+        "沮丧的"
+      ],
+      "example": [
+        "The crowd was jubilant after their team won the championship.",
+        "人群在球队夺冠后欢欣鼓舞。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "ebullient",
+      "ipa": "ˌɪˈbəljənt",
+      "zh": "热情洋溢，活力自然外溢",
+      "en": "overflowing with energy and enthusiasm",
+      "phrase": "an ebullient personality",
+      "parts": [
+        [
+          "e",
+          "向外"
+        ],
+        [
+          "bull",
+          "沸腾"
+        ],
+        [
+          "ient",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "subdued",
+        "情绪低落的"
+      ],
+      "example": [
+        "Her ebullient welcome broke the ice.",
+        "她热情洋溢的欢迎打破了僵局。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "euphoric",
+      "ipa": "juˈfɔrɪk",
+      "zh": "欣喜若狂，常指短时强烈的兴奋",
+      "en": "experiencing intense happiness",
+      "phrase": "a euphoric mood",
+      "parts": [
+        [
+          "eu",
+          "好"
+        ],
+        [
+          "phor",
+          "承受或带来"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dejected",
+        "沮丧的"
+      ],
+      "example": [
+        "The team felt euphoric after the final vote.",
+        "最终表决结束后，团队欣喜若狂。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "exuberant",
+      "ipa": "ɪɡˈzubɝənt",
+      "zh": "生气勃勃，情绪或生长极为旺盛",
+      "en": "full of lively energy",
+      "phrase": "exuberant optimism",
+      "parts": [
+        [
+          "ex",
+          "向外"
+        ],
+        [
+          "uber",
+          "丰盛"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "restrained",
+        "克制的"
+      ],
+      "example": [
+        "The garden was filled with exuberant foliage after the rain.",
+        "雨后花园里植被繁茂葱郁。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "elated",
+  "distinction": "elated 多有具体喜讯作原因，jubilant 常有外露的庆祝，ebullient 还可以指长期热情洋溢的性格。"
+}

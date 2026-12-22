@@ -1,0 +1,150 @@
+{
+  "category": "通识",
+  "topic": "流于表面",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "perfunctory",
+      "ipa": "pərˈfʌŋktəri",
+      "zh": "敷衍的，为交差而走过场",
+      "en": "done as a duty with little care",
+      "phrase": "a perfunctory apology",
+      "parts": [
+        [
+          "per",
+          "彻底"
+        ],
+        [
+          "funct",
+          "履行职责"
+        ],
+        [
+          "ory",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "源于拉丁语 perfungi（完成职责）：per-（彻底）+ fungi（履行）。强调完成形式上的职责。",
+      "contrast": [
+        "thorough",
+        "全面细致的"
+      ],
+      "example": [
+        "His response was polite but perfunctory.",
+        "他的回复很礼貌，却明显敷衍。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "conscientious",
+          "认真尽责的"
+        ]
+      ]
+    },
+    {
+      "word": "cursory",
+      "ipa": "ˈkɝsɝi",
+      "zh": "匆匆的，时间短所以容易漏看",
+      "en": "done quickly with little attention to detail",
+      "phrase": "a cursory glance",
+      "parts": [
+        [
+          "curs",
+          "奔跑"
+        ],
+        [
+          "ory",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "thorough",
+        "全面细致的"
+      ],
+      "example": [
+        "He gave the report a cursory glance before signing it.",
+        "他草草扫了一眼报告就签了名。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "superficial",
+      "ipa": "ˌsupɝˈfɪʃəl",
+      "zh": "肤浅的，未触及深层原因",
+      "en": "concerned only with surface features",
+      "phrase": "a superficial analysis",
+      "parts": [
+        [
+          "super",
+          "上方"
+        ],
+        [
+          "fic",
+          "面容或表面"
+        ],
+        [
+          "ial",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "in-depth",
+        "深入的"
+      ],
+      "example": [
+        "His knowledge of the subject is purely superficial.",
+        "他对这门学科的了解非常肤浅。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "slapdash",
+      "ipa": "ˈslæpˌdæʃ",
+      "zh": "草率的，赶工导致做得粗糙",
+      "en": "hastily and carelessly done",
+      "phrase": "slapdash work",
+      "parts": [
+        [
+          "slap",
+          "拍打"
+        ],
+        [
+          "dash",
+          "猛冲"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "meticulous",
+        "一丝不苟的"
+      ],
+      "example": [
+        "His slapdash work led to multiple errors in the report.",
+        "他的马虎工作导致报告中多处错误。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "perfunctory",
+  "distinction": "perfunctory 是敷衍了事，cursory 只是匆匆看过，slapdash 还批评做工草率。"
+}

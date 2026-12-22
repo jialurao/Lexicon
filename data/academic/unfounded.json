@@ -1,0 +1,193 @@
+{
+  "category": "学术",
+  "topic": "证据不足",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "unfounded",
+      "ipa": "ənˈfaʊndɪd",
+      "zh": "毫无根据，常说传闻或担忧",
+      "en": "lacking any basis in fact",
+      "phrase": "unfounded fears",
+      "parts": [
+        [
+          "un",
+          "否定，表示不、无"
+        ],
+        [
+          "found",
+          "奠基"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "well-founded",
+        "有充分根据的"
+      ],
+      "example": [
+        "The rumor was completely unfounded and caused unnecessary panic.",
+        "这个谣言毫无根据，引发了不必要的恐慌。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "unsubstantiated",
+      "ipa": "ˌənsəbˈstænʃiˌeɪtɪd",
+      "zh": "未经证实，强调尚无证据支持",
+      "en": "not supported by adequate evidence",
+      "phrase": "unsubstantiated allegations",
+      "parts": [
+        [
+          "un",
+          "否定，表示不、无"
+        ],
+        [
+          "sub",
+          "在下"
+        ],
+        [
+          "stant",
+          "站立"
+        ],
+        [
+          "iate",
+          "表示“使成为”或“进行某一动作”"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "substantiated",
+        "有证据支持的"
+      ],
+      "example": [
+        "The article made unsubstantiated claims about the politician’s past.",
+        "这篇文章对政客的过往提出了毫无根据的说法。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "speculative",
+      "ipa": "ˈspɛkjələtɪv",
+      "zh": "推测性的，论断超出现有证据",
+      "en": "based on conjecture rather than proof",
+      "phrase": "a speculative explanation",
+      "parts": [
+        [
+          "specul",
+          "观察、思索"
+        ],
+        [
+          "ative",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "well-established",
+        "有充分根据的"
+      ],
+      "example": [
+        "His conclusions were purely speculative, lacking experimental evidence.",
+        "他的结论纯属推测，缺乏实验证据。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "tentative",
+      "ipa": "ˈtɛnətɪv",
+      "zh": "试探性的，因尚待检验而保留余地",
+      "en": "proposed with reservations and open to revision",
+      "phrase": "a tentative conclusion",
+      "parts": [
+        [
+          "tent",
+          "尝试"
+        ],
+        [
+          "ative",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "definitive",
+        "确定的"
+      ],
+      "example": [
+        "They reached a tentative agreement after hours of negotiation.",
+        "经过数小时谈判，他们达成了暂定协议。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "anecdotal",
+      "ipa": "ˌænəkˈdoʊtəl",
+      "zh": "轶事性的，凭个别经历而非系统调查",
+      "en": "based on individual reports or experiences",
+      "phrase": "anecdotal evidence",
+      "parts": [
+        [
+          "an",
+          "未"
+        ],
+        [
+          "ek",
+          "出"
+        ],
+        [
+          "dot",
+          "给予或发表"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "希腊语 anekdota 指未发表的东西。旧闻逸事后来成为 anecdote，相关形容词常指证据仅来自个别经历。",
+      "contrast": [
+        "systematic",
+        "系统收集的"
+      ],
+      "example": [
+        "So far, support for the claim is purely anecdotal.",
+        "目前支持该说法的只有零散的个人经历。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "additional": [
+        [
+          "informal",
+          "说明信息收集未经正式程序，未必只来自个案",
+          "informal reports"
+        ]
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "unfounded",
+  "distinction": "unfounded 认为说法没有根据，unsubstantiated 只说明尚未证实。tentative 还允许根据新证据修改。"
+}

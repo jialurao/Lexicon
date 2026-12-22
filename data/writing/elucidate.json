@@ -1,0 +1,190 @@
+{
+  "category": "论述",
+  "topic": "解释清楚",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "elucidate",
+      "ipa": "ɪˈluːsɪdeɪt",
+      "zh": "阐明，使原本难懂的机制清楚起来",
+      "en": "make a complex matter clear",
+      "phrase": "elucidate a mechanism",
+      "parts": [
+        [
+          "e",
+          "向外"
+        ],
+        [
+          "luc",
+          "光"
+        ],
+        [
+          "id",
+          "形容词尾，表示处于某种状态"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "拉丁语 e-（出、使）+ lucidus（明亮的），与 lucid、lux 同源。",
+      "contrast": [
+        "obfuscate",
+        "使晦涩"
+      ],
+      "example": [
+        "The framework elucidates the mechanism behind the empirical pattern.",
+        "该框架阐明了实证规律背后的机制。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "obscure",
+          "使不清楚"
+        ]
+      ]
+    },
+    {
+      "word": "explicate",
+      "ipa": "ˈeksplɪkeɪt",
+      "zh": "详解，逐层展开文本或理论的含义",
+      "en": "explain an idea or text in detail",
+      "phrase": "explicate a passage",
+      "parts": [
+        [
+          "ex",
+          "向外"
+        ],
+        [
+          "plic",
+          "折叠"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "拉丁语 explicare：ex-（向外）+ plicare（折叠），即把折叠的东西展开。",
+      "contrast": [
+        "obfuscate",
+        "使晦涩"
+      ],
+      "example": [
+        "The next section explicates the assumptions underlying the model.",
+        "下一节详细阐释模型背后的假设。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "expound",
+      "ipa": "ɪkˈspaʊnd",
+      "zh": "系统讲解某套原则或学说",
+      "en": "present and explain systematically",
+      "phrase": "expound a doctrine",
+      "parts": [
+        [
+          "ex",
+          "向外"
+        ],
+        [
+          "ponere",
+          "放置"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obfuscate",
+        "使晦涩"
+      ],
+      "example": [
+        "The professor expounded his theory for three hours without pause.",
+        "教授连续三小时不间断地阐述他的理论。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "clarify",
+      "ipa": "ˈklɛrəˌfaɪ",
+      "zh": "澄清，消除具体歧义或误解",
+      "en": "remove doubt or ambiguity",
+      "phrase": "clarify a point",
+      "parts": [
+        [
+          "clar",
+          "清楚"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obfuscate",
+        "使晦涩"
+      ],
+      "example": [
+        "The professor used diagrams to clarify the complex theory.",
+        "教授用图表阐明了这一复杂理论。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "illuminate",
+      "ipa": "ˌɪˈlumɪnɪt",
+      "zh": "阐明，以新视角让人注意过去忽略之处",
+      "en": "shed new light on a subject",
+      "phrase": "illuminate a puzzle",
+      "parts": [
+        [
+          "il",
+          "in- 的同化形式，表示进入"
+        ],
+        [
+          "lumin",
+          "光"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obscure",
+        "使晦涩"
+      ],
+      "example": [
+        "Two case studies illuminate the mechanism.",
+        "两个案例阐明了这一机制。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "elucidate",
+  "distinction": "clarify 消除疑惑，elucidate 把难点讲清，explicate 常细读文本，expound 系统阐述理论。"
+}

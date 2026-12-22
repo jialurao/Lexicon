@@ -1,0 +1,148 @@
+{
+  "category": "学术",
+  "topic": "分开识别",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "disentangle",
+      "ipa": "ˌdɪsɪnˈtæŋɡəl",
+      "zh": "理清纠缠的关系，将多种力量分开",
+      "en": "separate intertwined factors",
+      "phrase": "disentangle two effects",
+      "parts": [
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "en",
+          "使进入"
+        ],
+        [
+          "tangle",
+          "缠结"
+        ]
+      ],
+      "note": "dis-（解开、分离）+ entangle（缠绕）。",
+      "contrast": [
+        "entangle",
+        "使纠缠"
+      ],
+      "example": [
+        "The identification strategy disentangles supply and demand effects.",
+        "识别策略将供给与需求效应区分开来。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "conflate",
+          "混为一谈"
+        ]
+      ]
+    },
+    {
+      "word": "decouple",
+      "ipa": "diˈkəpəl",
+      "zh": "脱钩，使原来联动的两个变量独立变化",
+      "en": "break a link between two processes",
+      "phrase": "decouple growth from emissions",
+      "parts": [
+        [
+          "de",
+          "脱离"
+        ],
+        [
+          "couple",
+          "配对"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "couple",
+        "使联动"
+      ],
+      "example": [
+        "The reform seeks to decouple benefits from employment.",
+        "改革力图让福利与就业脱钩。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "isolate",
+      "ipa": "ˈaɪsəˌleɪt",
+      "zh": "单独分离，排除其他因素以研究一个效应",
+      "en": "separate a single element for examination",
+      "phrase": "isolate the effect",
+      "parts": [
+        [
+          "isol",
+          "岛屿"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "integrate",
+        "整合"
+      ],
+      "example": [
+        "The scientist isolated the virus for further study.",
+        "科学家分离出病毒以进一步研究。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "disaggregate",
+      "ipa": "dɪsˈæɡrəɡeɪt",
+      "zh": "分解汇总量，按个体或分组分析",
+      "en": "break a total down into its components",
+      "phrase": "disaggregate the data",
+      "parts": [
+        [
+          "dis",
+          "分离"
+        ],
+        [
+          "ag",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "greg",
+          "群体"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "可先按 dis- 和 aggregate 理解。aggregate 把个体聚成总体，加 dis- 后把总体拆回各个部分。",
+      "contrast": [
+        "aggregate",
+        "汇总"
+      ],
+      "example": [
+        "We disaggregate sales by region and product.",
+        "我们按地区和产品拆分销售额。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "disentangle",
+  "distinction": "分清交织的效应用 disentangle，切断两者联系用 decouple，单独考察一个因素用 isolate。"
+}

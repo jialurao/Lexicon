@@ -1,0 +1,166 @@
+{
+  "category": "学术",
+  "topic": "增加扩大",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "augment",
+      "ipa": "ɔɡˈmɛnt",
+      "zh": "增加，给原有资源添一部分",
+      "en": "add to the size or value of",
+      "phrase": "augment income",
+      "parts": [
+        [
+          "aug",
+          "增长"
+        ],
+        [
+          "ment",
+          "结果或动作"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "curtail",
+        "削减"
+      ],
+      "example": [
+        "The company plans to augment its workforce by hiring 50 new employees.",
+        "公司计划通过招聘50名新员工来扩充劳动力。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "amplify",
+      "ipa": "ˈæmpləˌfaɪ",
+      "zh": "放大，强化原有信号或效应",
+      "en": "increase the strength of",
+      "phrase": "amplify a shock",
+      "parts": [
+        [
+          "ampl",
+          "广大"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "attenuate",
+        "减弱"
+      ],
+      "example": [
+        "The microphone can amplify even the faintest sounds.",
+        "这台麦克风能放大最微弱的声音。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "bolster",
+      "ipa": "ˈboʊlstɝ",
+      "zh": "支撑，增强信心或实力",
+      "en": "support and strengthen",
+      "phrase": "bolster confidence",
+      "parts": [
+        [
+          "bolster",
+          "长枕"
+        ]
+      ],
+      "note": "名词 bolster 指支撑身体的长枕。说证据 bolster a claim，就是让主张更站得住脚。",
+      "contrast": [
+        "undermine",
+        "削弱"
+      ],
+      "example": [
+        "The new records bolster her account of events.",
+        "新档案为她对事件的叙述提供了支持。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "reinforce",
+      "ipa": "ˌriɪnˈfɔrs",
+      "zh": "加固，以额外支持强化原作用",
+      "en": "make stronger through added support",
+      "phrase": "reinforce a trend",
+      "parts": [
+        [
+          "re",
+          "再次"
+        ],
+        [
+          "en",
+          "使"
+        ],
+        [
+          "force",
+          "力量"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "weaken",
+        "削弱"
+      ],
+      "example": [
+        "The walls were reinforced with steel beams.",
+        "墙壁用钢梁加固。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "enhance",
+      "ipa": "ɛnˈhæns",
+      "zh": "提升，强调改善品质或价值",
+      "en": "improve the quality or value of",
+      "phrase": "enhance credibility",
+      "parts": [
+        [
+          "en",
+          "使"
+        ],
+        [
+          "hauss",
+          "法语·抬高"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "impair",
+        "损害"
+      ],
+      "example": [
+        "The new software enhances the performance of older computers.",
+        "新软件提升了旧电脑的性能。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "augment",
+  "distinction": "增加资源用 augment，放大信号用 amplify，给论点增添支持用 bolster，提升品质用 enhance。"
+}

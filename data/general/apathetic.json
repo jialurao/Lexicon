@@ -1,0 +1,181 @@
+{
+  "category": "通识",
+  "topic": "漠不关心",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "apathetic",
+      "ipa": "ˌæpəˈθɛtɪk",
+      "zh": "冷漠，缺少兴趣和行动意愿",
+      "en": "lacking interest or motivation",
+      "phrase": "apathetic voters",
+      "parts": [
+        [
+          "a",
+          "没有"
+        ],
+        [
+          "path",
+          "感受"
+        ],
+        [
+          "etic",
+          "形容词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "engaged",
+        "投入的"
+      ],
+      "example": [
+        "The apathetic audience barely reacted to the speaker's passionate plea.",
+        "冷漠的观众对演讲者激昂的呼吁几乎无动于衷。"
+      ],
+      "source": "OE/toefl",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "indifferent",
+      "ipa": "ˌɪnˈdɪfɝənt",
+      "zh": "无所谓，结果怎样都不在意",
+      "en": "showing no particular interest or preference",
+      "phrase": "indifferent to criticism",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "differ",
+          "不同"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "concerned",
+        "关心的"
+      ],
+      "example": [
+        "She was indifferent to his apologies.",
+        "她对她的道歉无动于衷。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "nonchalant",
+      "ipa": "ˌnɑnʃəˈlɑnt",
+      "zh": "漫不经心，外表轻松得仿佛不在意",
+      "en": "casually unconcerned",
+      "phrase": "a nonchalant shrug",
+      "parts": [
+        [
+          "non",
+          "不"
+        ],
+        [
+          "chal",
+          "热或关心"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "anxious",
+        "焦虑的"
+      ],
+      "example": [
+        "She was surprisingly nonchalant about winning the prestigious award.",
+        "她对赢得这个 prestigious 奖项表现出惊人的漠然。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "aloof",
+      "ipa": "əˈluf",
+      "zh": "疏远，主动与他人保持距离",
+      "en": "emotionally or socially distant",
+      "phrase": "remain aloof",
+      "parts": [
+        [
+          "a",
+          "向着"
+        ],
+        [
+          "loof",
+          "航海术语·上风侧"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "approachable",
+        "平易近人的"
+      ],
+      "example": [
+        "She remained aloof during the party, never joining any conversations.",
+        "她在派对上始终疏离，未曾参与任何交谈。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "detached",
+      "ipa": "diˈtætʃt",
+      "zh": "超然，保持距离以免情感卷入",
+      "en": "not personally or emotionally involved",
+      "phrase": "a detached observer",
+      "parts": [
+        [
+          "de",
+          "分开"
+        ],
+        [
+          "tach",
+          "系住"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "involved",
+        "投入的"
+      ],
+      "example": [
+        "She tried to remain a detached observer of the dispute.",
+        "她尽量以超然的旁观者身份看待这场争端。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "apathetic",
+  "distinction": "apathetic 缺乏兴趣或动力，indifferent 可以只是无所谓，detached 在分析时还可指冷静客观。"
+}

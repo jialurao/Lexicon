@@ -1,0 +1,155 @@
+{
+  "category": "学术",
+  "topic": "个体独有",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "idiosyncratic",
+      "ipa": "ˌɪdioʊsɪŋˈkrætɪk",
+      "zh": "个体特有，金融中指可分散的特质风险",
+      "en": "peculiar to a person or entity",
+      "phrase": "idiosyncratic risk",
+      "parts": [
+        [
+          "idio",
+          "个人"
+        ],
+        [
+          "syn",
+          "共同"
+        ],
+        [
+          "cras",
+          "混合"
+        ],
+        [
+          "tic",
+          "形容词尾"
+        ]
+      ],
+      "note": "希腊语 idios（个人的）+ synkrasis（混合、构成），即每个人独特的组合。",
+      "contrast": [
+        "systematic",
+        "系统性的（风险）"
+      ],
+      "example": [
+        "Diversification reduces exposure to idiosyncratic risk.",
+        "分散投资减少对于特质风险的暴露。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "kind": "context",
+      "extraContrasts": [
+        [
+          "common",
+          "共同的、普遍的（特征）"
+        ]
+      ]
+    },
+    {
+      "word": "distinctive",
+      "ipa": "dɪˈstɪŋktɪv",
+      "zh": "有辨识度，区别于其他同类",
+      "en": "characteristic enough to identify something",
+      "phrase": "a distinctive style",
+      "parts": [
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "stinct",
+          "标记"
+        ],
+        [
+          "ive",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "indistinguishable",
+        "难以区别的"
+      ],
+      "example": [
+        "The bird has distinctive black and white stripes on its wings.",
+        "这种鸟的翅膀上有独特的黑白条纹。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "peculiar",
+      "ipa": "pəkˈjuljɝ",
+      "zh": "特有，接 to 表示某群体独有",
+      "en": "belonging especially to one person or group",
+      "phrase": "peculiar to the region",
+      "parts": [
+        [
+          "peculi",
+          "私有财产"
+        ],
+        [
+          "ar",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "ordinary",
+        "寻常的"
+      ],
+      "example": [
+        "This pattern is peculiar to small firms.",
+        "这种现象是小企业特有的。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "sui generis",
+      "ipa": "ˌsuːi ˈdʒenərɪs",
+      "zh": "自成一类，现有类别难以涵盖",
+      "en": "unique in kind",
+      "phrase": "a sui generis arrangement",
+      "parts": [
+        [
+          "sui",
+          "自身的"
+        ],
+        [
+          "generis",
+          "种类的"
+        ]
+      ],
+      "note": "这是完整的拉丁语短语。sui 和 generis 都采用属格形式，合起来指自己就构成一个类别。",
+      "contrast": [
+        "common",
+        "共有的"
+      ],
+      "example": [
+        "The arrangement is arguably sui generis.",
+        "这种安排可以说自成一类。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "typical",
+          "典型的"
+        ]
+      ]
+    }
+  ],
+  "id": "idiosyncratic",
+  "distinction": "idiosyncratic 在金融里常指某个公司特有的风险。distinctive 指有辨识度，sui generis 指自成一类。"
+}

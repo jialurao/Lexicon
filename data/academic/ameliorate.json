@@ -1,0 +1,154 @@
+{
+  "category": "学术",
+  "topic": "减轻不利影响",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "ameliorate",
+      "ipa": "əˈmiːliəreɪt",
+      "zh": "改善原本欠佳的处境，多用于正式文本",
+      "en": "make an unsatisfactory condition better",
+      "phrase": "ameliorate living conditions",
+      "parts": [
+        [
+          "a",
+          "朝向"
+        ],
+        [
+          "melior",
+          "较好"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "melior 本身是“更好”的比较级，所以强调让不理想的状况有所好转。",
+      "contrast": [
+        "exacerbate",
+        "加剧"
+      ],
+      "example": [
+        "The intervention may ameliorate liquidity shortages without eliminating them.",
+        "该干预可能缓解而非彻底消除流动性短缺。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "worsen",
+          "恶化"
+        ]
+      ]
+    },
+    {
+      "word": "mitigate",
+      "ipa": "ˈmɪtəˌɡeɪt",
+      "zh": "缓和损害的严重程度，常搭配风险",
+      "en": "make a harmful effect less severe",
+      "phrase": "mitigate risk",
+      "parts": [
+        [
+          "mit",
+          "温和"
+        ],
+        [
+          "agere",
+          "使动"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "温和加上使动含义，合起来是让不利影响变得温和。常写 mitigate the effects of a shock。",
+      "contrast": [
+        "exacerbate",
+        "加剧"
+      ],
+      "example": [
+        "Planting trees can help mitigate climate change.",
+        "植树有助于缓解气候变化。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "alleviate",
+      "ipa": "əˈliviˌeɪt",
+      "zh": "减轻已经感受到的痛苦或负担",
+      "en": "make suffering or a burden less intense",
+      "phrase": "alleviate poverty",
+      "parts": [
+        [
+          "al",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "lev",
+          "轻"
+        ],
+        [
+          "iate",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "worsen",
+        "使恶化"
+      ],
+      "example": [
+        "The medicine helped to alleviate her chronic pain.",
+        "药物帮助缓解了她的慢性疼痛。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "palliate",
+      "ipa": "ˈpælieɪt",
+      "zh": "暂缓症状，病因或根本问题仍在",
+      "en": "relieve symptoms without curing the cause",
+      "phrase": "palliate symptoms",
+      "parts": [
+        [
+          "palli",
+          "斗篷或遮盖物"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "aggravate",
+        "加重"
+      ],
+      "example": [
+        "The changes palliate the symptoms but leave the cause untouched.",
+        "这些改变缓解了症状，病因却依然存在。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "ameliorate",
+  "distinction": "mitigate 常接 risk、damage 等负面后果，alleviate 常接 pain、poverty 等负担，palliate 有缓解表面症状的意味。"
+}

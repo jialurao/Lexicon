@@ -1,0 +1,145 @@
+{
+  "category": "通识",
+  "topic": "德高名重",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "eminent",
+      "ipa": "ˈɛmənənt",
+      "zh": "杰出的，指领域内德高望重者",
+      "en": "distinguished in a particular field",
+      "phrase": "an eminent historian",
+      "parts": [
+        [
+          "e",
+          "向外"
+        ],
+        [
+          "min",
+          "突出"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obscure",
+        "默默无闻的"
+      ],
+      "example": [
+        "She is an eminent scientist in the field of genetics.",
+        "她是遗传学领域的杰出科学家。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "illustrious",
+      "ipa": "ˌɪˈləstriəs",
+      "zh": "显赫，突出辉煌成就和历史声誉",
+      "en": "famous for remarkable achievements",
+      "phrase": "an illustrious career",
+      "parts": [
+        [
+          "illustr",
+          "照亮"
+        ],
+        [
+          "ious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obscure",
+        "默默无闻的"
+      ],
+      "example": [
+        "Shakespeare is one of the most illustrious playwrights in history.",
+        "莎士比亚是历史上最杰出的剧作家之一。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "venerable",
+      "ipa": "ˈvɛnɝəbəl",
+      "zh": "德高望重，常源自年资或悠久历史",
+      "en": "respected for age or dignity",
+      "phrase": "a venerable institution",
+      "parts": [
+        [
+          "vener",
+          "敬重"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disreputable",
+        "声名不佳的"
+      ],
+      "example": [
+        "The venerable professor has taught for over 50 years.",
+        "这位德高望重的教授已执教逾50年。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "distinguished",
+      "ipa": "dɪˈstɪŋɡwɪʃt",
+      "zh": "卓越，因专业成就获得尊敬",
+      "en": "recognized for outstanding merit",
+      "phrase": "a distinguished scholar",
+      "parts": [
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "stingu",
+          "辨出"
+        ],
+        [
+          "ish",
+          "使"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obscure",
+        "默默无闻的"
+      ],
+      "example": [
+        "She is a distinguished scientist in the field of quantum physics.",
+        "她是量子物理学领域的一位杰出科学家。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "eminent",
+  "distinction": "eminent 常说学术地位，illustrious 多用于辉煌生涯，venerable 突出资历、年龄与敬意。"
+}

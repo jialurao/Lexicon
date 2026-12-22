@@ -1,0 +1,153 @@
+{
+  "category": "论述",
+  "topic": "引发争论",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "polemical",
+      "ipa": "pəˈlemɪkəl",
+      "zh": "论战性强，主动攻击某一主张",
+      "en": "strongly arguing against a position",
+      "phrase": "a polemical essay",
+      "parts": [
+        [
+          "polem",
+          "战争"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "希腊语 polemikos（与战争有关），来自 polemos（战争）；引申为言辞论战。",
+      "contrast": [
+        "conciliatory",
+        "意在调和的"
+      ],
+      "example": [
+        "The article was more polemical than analytical.",
+        "这篇文章的论战色彩超过了分析性。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "dispassionate",
+          "冷静客观的"
+        ]
+      ]
+    },
+    {
+      "word": "contentious",
+      "ipa": "kənˈtɛnʃəs",
+      "zh": "有争议，容易引起激烈分歧",
+      "en": "likely to cause disagreement",
+      "phrase": "a contentious issue",
+      "parts": [
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "tent",
+          "拉紧"
+        ],
+        [
+          "ious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "uncontroversial",
+        "无争议的"
+      ],
+      "example": [
+        "The contentious debate lasted for hours.",
+        "这场激烈的辩论持续了数小时。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "combative",
+      "ipa": "ˌkɑmˈbæˌtɪv",
+      "zh": "好斗，形容人随时准备争辩",
+      "en": "eager to argue or fight",
+      "phrase": "a combative tone",
+      "parts": [
+        [
+          "com",
+          "共同"
+        ],
+        [
+          "bat",
+          "打斗"
+        ],
+        [
+          "ive",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "conciliatory",
+        "意在调和的"
+      ],
+      "example": [
+        "The candidate grew combative when questioned about costs.",
+        "一被问到成本问题，候选人就变得咄咄逼人。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "provocative",
+      "ipa": "proʊˈvɑkətɪv",
+      "zh": "挑动思考或愤怒，常为故意引发反应",
+      "en": "intended to elicit a strong reaction",
+      "phrase": "a provocative question",
+      "parts": [
+        [
+          "pro",
+          "向前"
+        ],
+        [
+          "voc",
+          "呼唤"
+        ],
+        [
+          "ative",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "soothing",
+        "安抚性的"
+      ],
+      "example": [
+        "Her provocative remarks sparked a heated debate.",
+        "她的挑衅言论引发了一场激烈争论。"
+      ],
+      "source": "OE/cet6",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "polemical",
+  "distinction": "polemical 文章带鲜明论战立场，contentious 议题容易引起争议，combative 形容人或语气好斗。"
+}

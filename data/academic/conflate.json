@@ -1,0 +1,105 @@
+{
+  "category": "学术",
+  "topic": "混淆概念",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "conflate",
+      "ipa": "kənˈfleɪt",
+      "zh": "混为一谈，把本该区分的东西并为一个",
+      "en": "mistakenly merge distinct concepts",
+      "phrase": "conflate price with value",
+      "parts": [
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "flate",
+          "吹、熔合"
+        ]
+      ],
+      "note": "原来有熔在一起的意思。在研究写作中，conflate A with B 往往是在批评作者抹掉了关键区别。",
+      "contrast": [
+        "differentiate",
+        "区分"
+      ],
+      "example": [
+        "We should not conflate correlation with causation.",
+        "我们不应混淆相关性与因果关系。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "confound",
+      "ipa": "kənˈfaʊnd",
+      "zh": "混淆，研究中指让两种效应无法区分",
+      "en": "mix up distinct things or effects",
+      "phrase": "confound the estimates",
+      "parts": [
+        [
+          "con",
+          "一起"
+        ],
+        [
+          "found",
+          "倾倒或混合"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disentangle",
+        "厘清"
+      ],
+      "example": [
+        "The original design confounded age with experience.",
+        "原设计混淆了年龄和经验的影响。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "equate",
+      "ipa": "ɪˈkweɪt",
+      "zh": "等同，主张两者有同样价值或含义",
+      "en": "regard two things as equivalent",
+      "phrase": "equate wealth with success",
+      "parts": [
+        [
+          "equ",
+          "相等"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "源自拉丁语 aequus（相等）。equate A with B 可以质疑两者是否真的等同。",
+      "contrast": [
+        "differentiate",
+        "区分"
+      ],
+      "example": [
+        "We should not equate wealth with happiness.",
+        "我们不应将财富与幸福等同。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "conflate",
+  "distinction": "conflate 把本应分开的概念揉在一起，equate 直接把两者看作等同。统计语境下 confound 指让效应难以分辨。"
+}

@@ -1,0 +1,171 @@
+{
+  "category": "政经",
+  "topic": "欺骗作假",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "duplicity",
+      "ipa": "duˈplɪsɪti",
+      "zh": "两面派，言行背后有另一套意图",
+      "en": "deception through double dealing",
+      "phrase": "political duplicity",
+      "parts": [
+        [
+          "du",
+          "双"
+        ],
+        [
+          "plic",
+          "折叠"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "honesty",
+        "诚实"
+      ],
+      "example": [
+        "His duplicity was revealed when both partners discovered he had made conflicting promises.",
+        "当两位伙伴发现他做出了相互矛盾的承诺时，他的欺骗行为被揭穿了。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "mendacity",
+      "ipa": "mɛnˈdæsɪti",
+      "zh": "虚伪，尤其指习惯性撒谎",
+      "en": "a tendency to tell lies",
+      "phrase": "habitual mendacity",
+      "parts": [
+        [
+          "mendac",
+          "说谎"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "truthfulness",
+        "诚实"
+      ],
+      "example": [
+        "The politician's mendacity was exposed by investigative journalists.",
+        "该政客的谎言被调查记者揭露了。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "deception",
+      "ipa": "dɪˈsɛpʃən",
+      "zh": "欺骗，泛指让人误信",
+      "en": "the act of causing a false belief",
+      "phrase": "deliberate deception",
+      "parts": [
+        [
+          "de",
+          "偏离"
+        ],
+        [
+          "cept",
+          "拿取或诱骗"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "honesty",
+        "诚实"
+      ],
+      "example": [
+        "His smile masked a web of deception.",
+        "他的微笑掩盖了层层欺骗。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "fraud",
+      "ipa": "ˈfrɔd",
+      "zh": "欺诈，通常为获利而故意欺骗",
+      "en": "intentional deception for gain",
+      "phrase": "accounting fraud",
+      "parts": [
+        [
+          "fraud",
+          "拉丁语fraus·欺诈"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "honesty",
+        "诚实"
+      ],
+      "example": [
+        "He was convicted of fraud for falsifying financial records.",
+        "他因伪造财务记录被判欺诈罪。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "subterfuge",
+      "ipa": "ˈsəbtɝfˌjudʒ",
+      "zh": "托词或花招，为躲避义务而遮掩真相",
+      "en": "a deceptive device for evading something",
+      "phrase": "resort to subterfuge",
+      "parts": [
+        [
+          "subter",
+          "在下"
+        ],
+        [
+          "fuge",
+          "逃避"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "frankness",
+        "坦率"
+      ],
+      "example": [
+        "He used a clever subterfuge to avoid answering the question.",
+        "他用了巧妙的托辞来回避问题。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "duplicity",
+  "distinction": "duplicity 常指两面行事，mendacity 指不诚实，fraud 往往涉及非法获利，subterfuge 是具体的欺骗手段。"
+}

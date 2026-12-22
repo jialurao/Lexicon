@@ -1,0 +1,161 @@
+{
+  "category": "政经",
+  "topic": "分裂隔阂",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "schism",
+      "ipa": "ˈskɪzəm",
+      "zh": "分裂，常因教义或原则而正式决裂",
+      "en": "a formal split over beliefs",
+      "phrase": "a religious schism",
+      "parts": [
+        [
+          "schis",
+          "切开"
+        ],
+        [
+          "ma",
+          "希腊语名词尾，表示动作的结果"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unity",
+        "团结"
+      ],
+      "example": [
+        "The political party was weakened by a schism between its moderate and radical factions.",
+        "该政党因温和派与激进派的分裂而削弱。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "rift",
+      "ipa": "ˈrɪft",
+      "zh": "裂痕，原来亲近的双方关系破裂",
+      "en": "a serious break in friendly relations",
+      "phrase": "a diplomatic rift",
+      "parts": [
+        [
+          "rift",
+          "裂口"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reconciliation",
+        "和解"
+      ],
+      "example": [
+        "The vote exposed a rift within the cabinet.",
+        "这次表决暴露了内阁的裂痕。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "cleavage",
+      "ipa": "ˈklivədʒ",
+      "zh": "分野，社会群体间深层结构分界",
+      "en": "a deep division between social groups",
+      "phrase": "a class cleavage",
+      "parts": [
+        [
+          "cleave",
+          "劈开"
+        ],
+        [
+          "age",
+          "结果"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unity",
+        "团结"
+      ],
+      "example": [
+        "The election revealed a sharp urban–rural cleavage.",
+        "选举暴露出鲜明的城乡分野。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "fissure",
+      "ipa": "ˈfɪʃɝ",
+      "zh": "裂缝，比喻联盟内部新出现的分歧",
+      "en": "a narrow crack or emerging split",
+      "phrase": "a fissure in the coalition",
+      "parts": [
+        [
+          "fiss",
+          "裂开"
+        ],
+        [
+          "ure",
+          "结果"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unity",
+        "团结"
+      ],
+      "example": [
+        "The dispute opened a fissure in the alliance.",
+        "这场纠纷让联盟内部出现了一道裂痕。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "discord",
+      "ipa": "ˈdɪskɔrd",
+      "zh": "不和，意见冲突引起关系紧张",
+      "en": "disagreement that disturbs harmony",
+      "phrase": "sow discord",
+      "parts": [
+        [
+          "dis",
+          "分离"
+        ],
+        [
+          "cord",
+          "心"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "harmony",
+        "和谐"
+      ],
+      "example": [
+        "The meeting ended in discord over budget cuts.",
+        "会议因预算削减问题不欢而散。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "schism",
+  "distinction": "schism 常说组织或教派分裂，rift 常说关系破裂，cleavage 在政治学中常指稳定的社会分野。"
+}

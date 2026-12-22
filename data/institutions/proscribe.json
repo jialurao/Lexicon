@@ -1,0 +1,131 @@
+{
+  "category": "政经",
+  "topic": "禁止排除",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "proscribe",
+      "ipa": "proʊsˈkraɪb",
+      "zh": "明令禁止，尤指法律取缔",
+      "en": "officially forbid an activity",
+      "phrase": "proscribe discrimination",
+      "parts": [
+        [
+          "pro",
+          "公开"
+        ],
+        [
+          "scribe",
+          "书写"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "permit",
+        "准许"
+      ],
+      "example": [
+        "The government proscribes the use of certain chemicals in food production.",
+        "政府禁止在食品生产中使用某些化学品。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "preclude",
+      "ipa": "priˈklud",
+      "zh": "使某事无法发生，未必有人下禁令",
+      "en": "make an outcome impossible",
+      "phrase": "preclude further debate",
+      "parts": [
+        [
+          "pre",
+          "预先"
+        ],
+        [
+          "clude",
+          "关闭"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "enable",
+        "使成为可能"
+      ],
+      "example": [
+        "The heavy rain precluded us from holding the outdoor ceremony.",
+        "大雨使我们无法举行户外仪式。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "foreclose",
+      "ipa": "fɔrˈkloʊz",
+      "zh": "堵住未来选择，金融中也指取消赎回权",
+      "en": "rule out a future possibility",
+      "phrase": "foreclose an option",
+      "parts": [
+        [
+          "fore",
+          "源自古法语fors·在外"
+        ],
+        [
+          "close",
+          "关上"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "leave open",
+        "保留可能性"
+      ],
+      "example": [
+        "A hasty agreement could foreclose better options.",
+        "仓促达成协议可能会堵死更好的出路。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "bar",
+      "ipa": "ˈbɑr",
+      "zh": "阻止进入某处或参与某事，常接 from",
+      "en": "formally prevent participation or entry",
+      "phrase": "bar someone from office",
+      "parts": [
+        [
+          "bar",
+          "阻拦的横杆"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "permit",
+        "准许"
+      ],
+      "example": [
+        "The rules bar members from voting twice.",
+        "规则禁止会员重复投票。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "proscribe",
+  "distinction": "proscribe 由规则明令禁止，preclude 使某事不再可能，foreclose 常接 option 或 possibility。"
+}

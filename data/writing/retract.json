@@ -1,0 +1,167 @@
+{
+  "category": "论述",
+  "topic": "收回立场",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "retract",
+      "ipa": "riˈtrækt",
+      "zh": "撤回已发表的言论或论文",
+      "en": "formally withdraw a published statement",
+      "phrase": "retract a paper",
+      "parts": [
+        [
+          "re",
+          "回"
+        ],
+        [
+          "tract",
+          "拉"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "stand by",
+        "坚持原说法"
+      ],
+      "example": [
+        "The newspaper was forced to retract its false allegations.",
+        "该报纸被迫撤回不实指控。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "recant",
+      "ipa": "riˈkænt",
+      "zh": "公开收回先前持有的信念或证词",
+      "en": "publicly withdraw a professed belief",
+      "phrase": "recant one's testimony",
+      "parts": [
+        [
+          "re",
+          "回"
+        ],
+        [
+          "cant",
+          "歌唱"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reaffirm",
+        "重申"
+      ],
+      "example": [
+        "The heretic was forced to recant his beliefs before the council.",
+        "这位异教徒被迫在议会前公开放弃自己的信仰。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "repudiate",
+      "ipa": "ripˈjudiˌeɪt",
+      "zh": "断然拒认立场或责任",
+      "en": "reject an idea or obligation decisively",
+      "phrase": "repudiate a doctrine",
+      "parts": [
+        [
+          "repudi",
+          "拒绝或离弃"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reaffirm",
+        "重申"
+      ],
+      "example": [
+        "The scientist repudiated the flawed theory with new evidence.",
+        "科学家用新证据驳斥了有缺陷的理论。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "disavow",
+      "ipa": "ˌdɪsəˈvaʊ",
+      "zh": "声明撇清与某人某事的关系",
+      "en": "deny responsibility for or association with",
+      "phrase": "disavow a statement",
+      "parts": [
+        [
+          "dis",
+          "否定"
+        ],
+        [
+          "avow",
+          "公开承认"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "acknowledge",
+        "承认"
+      ],
+      "example": [
+        "The government swiftly moved to disavow any involvement in the attack.",
+        "政府迅速行动，否认与此次袭击有任何关联。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "abjure",
+      "ipa": "əbˈdʒʊr",
+      "zh": "郑重发誓放弃过去的主张或做法",
+      "en": "solemnly renounce a belief or practice",
+      "phrase": "abjure violence",
+      "parts": [
+        [
+          "ab",
+          "离开"
+        ],
+        [
+          "jure",
+          "宣誓"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "embrace",
+        "接受、信奉"
+      ],
+      "example": [
+        "The dissident was forced to abjure his political beliefs.",
+        "这位异见者被迫公开放弃他的政治信仰。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "retract",
+  "distinction": "retract 收回说法或论文，recant 公开放弃原有观点，repudiate 断然拒绝，disavow 撇清关系。"
+}

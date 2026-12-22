@@ -1,0 +1,146 @@
+{
+  "category": "通识",
+  "topic": "谦逊低调",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "unassuming",
+      "ipa": "ˌənəˈsumɪŋ",
+      "zh": "谦逊，不显摆自己的重要性",
+      "en": "not drawing attention to one's importance",
+      "phrase": "an unassuming manner",
+      "parts": [
+        [
+          "un",
+          "否定，表示不、无"
+        ],
+        [
+          "assume",
+          "自居或假定"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "conceited",
+        "自负的"
+      ],
+      "example": [
+        "Despite his fame, the scientist remained unassuming and approachable.",
+        "尽管声名显赫，这位科学家依然谦逊平易。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "modest",
+      "ipa": "ˈmɑdəst",
+      "zh": "谦虚，对自己的成就评价克制",
+      "en": "not boastful about achievements",
+      "phrase": "modest about success",
+      "parts": [
+        [
+          "modestus",
+          "拉丁语·有分寸的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "conceited",
+        "自负的"
+      ],
+      "example": [
+        "She gave a modest smile when praised for her achievement.",
+        "当她因成就受到表扬时，她谦虚地笑了笑。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "self-effacing",
+      "ipa": "ˌself ɪˈfeɪsɪŋ",
+      "zh": "不愿出风头，主动淡化自己",
+      "en": "deliberately avoiding personal attention",
+      "phrase": "a self-effacing manner",
+      "parts": [
+        [
+          "self",
+          "自己"
+        ],
+        [
+          "ef",
+          "向外"
+        ],
+        [
+          "face",
+          "面孔"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "self-promoting",
+        "自我吹嘘的"
+      ],
+      "example": [
+        "She is a self-effacing person who avoids the spotlight.",
+        "她是个谦逊低调的人，总是避开聚光灯。"
+      ],
+      "source": "OE/tem",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "diffident",
+      "ipa": "ˈdɪfɪdənt",
+      "zh": "羞怯，低调源于缺乏自信",
+      "en": "lacking confidence in oneself",
+      "phrase": "a diffident speaker",
+      "parts": [
+        [
+          "dif",
+          "缺乏"
+        ],
+        [
+          "fid",
+          "信任"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "self-confident",
+        "自信的"
+      ],
+      "example": [
+        "He was too diffident to speak up in the meeting.",
+        "他在会议上太缺乏自信，不敢发言。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "unassuming",
+  "distinction": "unassuming 不摆架子，modest 不夸耀成就，self-effacing 刻意淡化自己，diffident 则可能缺乏自信。"
+}

@@ -1,0 +1,163 @@
+{
+  "category": "通识",
+  "topic": "忠贞坚定",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "steadfast",
+      "ipa": "ˈstɛdˌfæst",
+      "zh": "坚定，持续效忠原则或人",
+      "en": "firmly loyal over time",
+      "phrase": "steadfast support",
+      "parts": [
+        [
+          "stead",
+          "位置"
+        ],
+        [
+          "fast",
+          "牢固"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "wavering",
+        "摇摆的"
+      ],
+      "example": [
+        "She remained steadfast in her decision to pursue the project.",
+        "她坚持推进该项目的决心毫不动摇。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "staunch",
+      "ipa": "ˈstɔntʃ",
+      "zh": "坚定支持，常修饰盟友或拥护者",
+      "en": "reliably committed to a cause",
+      "phrase": "a staunch ally",
+      "parts": [
+        [
+          "staunch",
+          "堵住流动或牢固"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disloyal",
+        "不忠的"
+      ],
+      "example": [
+        "She remained a staunch supporter of human rights throughout her life.",
+        "她一生都是人权的坚定支持者。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "resolute",
+      "ipa": "ˈrɛzəˌlut",
+      "zh": "果决，作出决定后行动坚决",
+      "en": "determined and unwavering",
+      "phrase": "a resolute response",
+      "parts": [
+        [
+          "re",
+          "解开"
+        ],
+        [
+          "solut",
+          "松开或决定"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "irresolute",
+        "犹豫不决的"
+      ],
+      "example": [
+        "She remained resolute in her decision to pursue the project.",
+        "她坚持推进该项目的决心毫不动摇。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "unwavering",
+      "ipa": "ənˈweɪvɝɪŋ",
+      "zh": "毫不动摇，强调始终未变",
+      "en": "remaining constant despite pressure",
+      "phrase": "unwavering commitment",
+      "parts": [
+        [
+          "un",
+          "否定，表示不、无"
+        ],
+        [
+          "waver",
+          "摇摆"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "wavering",
+        "摇摆的"
+      ],
+      "example": [
+        "Her support was unwavering throughout the inquiry.",
+        "整个调查期间，她的支持从未动摇。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "stalwart",
+      "ipa": "ˈstɔlwɝt",
+      "zh": "可靠坚定，长期承担支持角色",
+      "en": "loyal, dependable, and strong",
+      "phrase": "a stalwart supporter",
+      "parts": [
+        [
+          "stathol",
+          "古英语·根基"
+        ],
+        [
+          "worth",
+          "有价值"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "wavering",
+        "摇摆的"
+      ],
+      "example": [
+        "He remained a stalwart defender of human rights.",
+        "他始终是人权的坚定捍卫者。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "steadfast",
+  "distinction": "steadfast 多形容忠诚持久，staunch 常修饰立场鲜明的支持者，resolute 强调下定决心。"
+}

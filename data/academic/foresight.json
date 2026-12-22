@@ -1,0 +1,177 @@
+{
+  "category": "学术",
+  "topic": "推测未来",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "foresight",
+      "ipa": "ˈfɔrˌsaɪt",
+      "zh": "远见，能预见并为后果作准备",
+      "en": "the ability to anticipate future needs",
+      "phrase": "show foresight",
+      "parts": [
+        [
+          "fore",
+          "向前"
+        ],
+        [
+          "sight",
+          "视力"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "hindsight",
+        "事后认识"
+      ],
+      "example": [
+        "His foresight in investing early made him a millionaire.",
+        "他的先见之明让他早早投资成为百万富翁。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "prescience",
+      "ipa": "ˈpriʃiəns",
+      "zh": "预知，对后来发展判断准确",
+      "en": "knowledge of events before they occur",
+      "phrase": "remarkable prescience",
+      "parts": [
+        [
+          "pre",
+          "预先"
+        ],
+        [
+          "sci",
+          "知道"
+        ],
+        [
+          "ence",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "hindsight",
+        "事后认识"
+      ],
+      "example": [
+        "His investment decisions, made with uncanny prescience, always seemed to anticipate market trends.",
+        "他那些具有惊人先见之明的投资决策，似乎总能预见到市场趋势。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "forecast",
+      "ipa": "ˈfɔrˌkæst",
+      "zh": "预测，常据数据估计未来数值",
+      "en": "an estimate of future conditions",
+      "phrase": "a growth forecast",
+      "parts": [
+        [
+          "fore",
+          "提前"
+        ],
+        [
+          "cast",
+          "投或计算"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "retrospective review",
+        "事后回顾"
+      ],
+      "example": [
+        "The weather forecast predicts heavy rain tomorrow.",
+        "天气预报显示明天有大雨。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "projection",
+      "ipa": "prəˈdʒɛkʃən",
+      "zh": "推算，在特定假设下延伸未来路径",
+      "en": "an estimate based on specified assumptions",
+      "phrase": "a population projection",
+      "parts": [
+        [
+          "pro",
+          "向前"
+        ],
+        [
+          "ject",
+          "投射"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "observed result",
+        "实际观察结果"
+      ],
+      "example": [
+        "The projection assumes a stable birth rate.",
+        "这项推算假定出生率保持稳定。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "prognosis",
+      "ipa": "prɑɡˈnoʊsəs",
+      "zh": "预后，对病情或局势走向的专业判断",
+      "en": "a judgment about the likely course of a condition",
+      "phrase": "a favorable prognosis",
+      "parts": [
+        [
+          "pro",
+          "预先"
+        ],
+        [
+          "gnos",
+          "知道"
+        ],
+        [
+          "is",
+          "名词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "actual outcome",
+        "实际结局"
+      ],
+      "example": [
+        "The doctor gave a positive prognosis for the patient's recovery.",
+        "医生对患者的康复给出了积极的预后。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "foresight",
+  "distinction": "foresight 是预见能力，forecast 是具体预测，projection 常说明在给定假设下如何发展，prognosis 多谈病情或前景。"
+}

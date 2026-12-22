@@ -1,0 +1,150 @@
+{
+  "category": "通识",
+  "topic": "盘算长远",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "provident",
+      "ipa": "ˈprɑvɪdənt",
+      "zh": "有远虑，预为将来储备",
+      "en": "making careful provision for future needs",
+      "phrase": "a provident household",
+      "parts": [
+        [
+          "pro",
+          "向前"
+        ],
+        [
+          "vid",
+          "看"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "improvident",
+        "缺乏远虑的"
+      ],
+      "example": [
+        "Provident individuals often save a portion of their income for retirement.",
+        "有远见的人通常会为退休储蓄一部分收入。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "prescient",
+      "ipa": "ˈprɛsiənt",
+      "zh": "有先见，事情发生前已看准",
+      "en": "showing knowledge of events before they happen",
+      "phrase": "a prescient warning",
+      "parts": [
+        [
+          "pre",
+          "预先"
+        ],
+        [
+          "sci",
+          "知道"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "shortsighted",
+        "短视的"
+      ],
+      "example": [
+        "Her warning about the data proved prescient.",
+        "事实证明，她对数据发出的警告很有先见之明。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "foresighted",
+      "ipa": "ˈfɔrˌsaɪtɪd",
+      "zh": "看得长远，预判需求并及早规划",
+      "en": "anticipating future needs wisely",
+      "phrase": "foresighted planning",
+      "parts": [
+        [
+          "fore",
+          "向前"
+        ],
+        [
+          "sight",
+          "视野"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "shortsighted",
+        "短视的"
+      ],
+      "example": [
+        "A foresighted council had already set land aside for a school.",
+        "有远见的议会早已预留了一块校舍用地。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "pragmatic",
+      "ipa": "præɡˈmætɪk",
+      "zh": "务实，优先考虑实际效果",
+      "en": "guided by practical consequences",
+      "phrase": "a pragmatic solution",
+      "parts": [
+        [
+          "prag",
+          "行动或事务"
+        ],
+        [
+          "atic",
+          "有关…的"
+        ]
+      ],
+      "note": "希腊语 pragma 指所做之事，常把注意力放在实际能办成什么上。",
+      "contrast": [
+        "idealistic",
+        "理想主义的"
+      ],
+      "example": [
+        "She took a pragmatic approach to solving the budget crisis.",
+        "她以务实的方式解决了预算危机。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "additional": [
+        [
+          "practical",
+          "强调容易实施或用途实际，未必涉及取舍原则",
+          "a practical approach"
+        ]
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "provident",
+  "distinction": "provident 为将来作准备，prescient 事先看准走向，pragmatic 侧重当下方案是否管用。"
+}

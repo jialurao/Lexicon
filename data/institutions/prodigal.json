@@ -1,0 +1,159 @@
+{
+  "category": "政经",
+  "topic": "挥霍",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "prodigal",
+      "ipa": "ˈprɑːdɪɡəl",
+      "zh": "挥霍，常指钱财、时间或才华",
+      "en": "wastefully free with resources",
+      "phrase": "prodigal with money",
+      "parts": [
+        [
+          "pro",
+          "向前"
+        ],
+        [
+          "dig",
+          "驱散或花掉"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "拉丁语 prodigus，源自 prodigere（挥霍、驱使向前）：pro- + agere（驱动）。",
+      "contrast": [
+        "frugal",
+        "节俭的"
+      ],
+      "example": [
+        "The project was criticized for its prodigal use of resources.",
+        "该项目因挥霍资源而受到批评。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "parsimonious",
+          "过分节省的"
+        ]
+      ]
+    },
+    {
+      "word": "profligate",
+      "ipa": "ˈprɑːflɪɡət",
+      "zh": "肆意挥霍，带强烈道德批评",
+      "en": "recklessly wasteful or immoral",
+      "phrase": "profligate spending",
+      "parts": [
+        [
+          "pro",
+          "向前"
+        ],
+        [
+          "flig",
+          "打倒"
+        ],
+        [
+          "ate",
+          "分词转成形容词，表示败坏"
+        ]
+      ],
+      "note": "拉丁语 profligare（击倒、毁坏），由败坏引申为放纵。",
+      "contrast": [
+        "frugal",
+        "节俭的"
+      ],
+      "example": [
+        "The public opposed what it viewed as profligate spending.",
+        "公众反对其认为挥霍无度的支出。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "thrifty",
+          "节俭的"
+        ]
+      ]
+    },
+    {
+      "word": "extravagant",
+      "ipa": "ɛkˈstrævəɡənt",
+      "zh": "奢侈或过度，超出合理限度",
+      "en": "exceeding reasonable limits of expense",
+      "phrase": "extravagant tastes",
+      "parts": [
+        [
+          "extra",
+          "越出"
+        ],
+        [
+          "vag",
+          "漫游"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "economical",
+        "节约的"
+      ],
+      "example": [
+        "She wore an extravagant diamond necklace to the party.",
+        "她戴了一条奢华的钻石项链参加派对。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "lavish",
+      "ipa": "ˈlævɪʃ",
+      "zh": "大手笔，可能赞美慷慨或奢华",
+      "en": "given or spent in generous quantities",
+      "phrase": "lavish hospitality",
+      "parts": [
+        [
+          "lav",
+          "冲洗或倾泻"
+        ],
+        [
+          "ish",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "modest",
+        "朴素节制的"
+      ],
+      "example": [
+        "The host laid out a lavish feast for the guests.",
+        "主人为宾客准备了奢华的盛宴。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "prodigal",
+  "distinction": "prodigal 与 profligate 常批评挥霍，后者谴责更重。lavish 也可赞招待丰盛、出手大方。"
+}

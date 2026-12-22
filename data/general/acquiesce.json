@@ -1,0 +1,173 @@
+{
+  "category": "通识",
+  "topic": "遵从顺服",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "acquiesce",
+      "ipa": "ˌækwiˈɛs",
+      "zh": "默许，心有保留但不再反对",
+      "en": "accept without active protest",
+      "phrase": "acquiesce in a decision",
+      "parts": [
+        [
+          "ac",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "quies",
+          "安静"
+        ],
+        [
+          "ce",
+          "源自表示进入状态的拉丁词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "object",
+        "表示反对"
+      ],
+      "example": [
+        "She reluctantly acquiesced to their demands.",
+        "她勉强默许了他们的要求。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "comply",
+      "ipa": "kəmˈplaɪ",
+      "zh": "照办，依照要求或规则行动",
+      "en": "act as required by a rule",
+      "phrase": "comply with regulations",
+      "parts": [
+        [
+          "com",
+          "加强"
+        ],
+        [
+          "ply",
+          "源自plere·完成"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "defy",
+        "违抗"
+      ],
+      "example": [
+        "All members must comply with the club's regulations.",
+        "所有成员必须遵守俱乐部的规定。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "conform",
+      "ipa": "kənˈfɔrm",
+      "zh": "符合，行为与规范保持一致",
+      "en": "match an accepted pattern or standard",
+      "phrase": "conform to expectations",
+      "parts": [
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "form",
+          "形状"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "deviate",
+        "偏离"
+      ],
+      "example": [
+        "All students must conform to the school dress code.",
+        "所有学生必须遵守学校的着装规定。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "submit",
+      "ipa": "səbˈmɪt",
+      "zh": "屈从，承认权威或接受管束",
+      "en": "yield to another's authority",
+      "phrase": "submit to authority",
+      "parts": [
+        [
+          "sub",
+          "在下"
+        ],
+        [
+          "mit",
+          "送出"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "defy",
+        "违抗"
+      ],
+      "example": [
+        "They refused to submit to external control.",
+        "他们拒绝屈从于外部控制。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "capitulate",
+      "ipa": "kəˈpɪtʃuleɪt",
+      "zh": "屈服，原先抵抗而后接受条件",
+      "en": "surrender after resistance",
+      "phrase": "capitulate to pressure",
+      "parts": [
+        [
+          "capit",
+          "头或条款"
+        ],
+        [
+          "ul",
+          "小称"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "resist",
+        "抵抗"
+      ],
+      "example": [
+        "The rebels were forced to capitulate after months of siege.",
+        "叛军在数月围困后被迫投降。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "acquiesce",
+  "distinction": "acquiesce in 指默许，comply with 指照办，capitulate 则暗示抗争后屈服。"
+}

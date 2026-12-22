@@ -1,0 +1,146 @@
+{
+  "category": "政经",
+  "topic": "废弃制度",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "abolish",
+      "ipa": "əˈbɑlɪʃ",
+      "zh": "废除制度或做法，使其不再存在",
+      "en": "officially end an institution or practice",
+      "phrase": "abolish a tax",
+      "parts": [
+        [
+          "ab",
+          "离开"
+        ],
+        [
+          "olere",
+          "生长或存在"
+        ],
+        [
+          "ish",
+          "动词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "establish",
+        "建立"
+      ],
+      "example": [
+        "The government plans to abolish outdated tax laws.",
+        "政府计划废除过时的税法。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "dismantle",
+      "ipa": "dɪsˈmænəl",
+      "zh": "拆除体系，强调逐块解除原结构",
+      "en": "take apart an established structure",
+      "phrase": "dismantle a monopoly",
+      "parts": [
+        [
+          "dis",
+          "除去"
+        ],
+        [
+          "mantle",
+          "外衣"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "assemble",
+        "组装"
+      ],
+      "example": [
+        "The workers dismantled the old bridge carefully.",
+        "工人们小心地拆除了旧桥。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "eradicate",
+      "ipa": "ɪˈrædəˌkeɪt",
+      "zh": "根除，强调去掉根源",
+      "en": "eliminate completely at the source",
+      "phrase": "eradicate corruption",
+      "parts": [
+        [
+          "e",
+          "向外"
+        ],
+        [
+          "radic",
+          "根"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "cultivate",
+        "培植"
+      ],
+      "example": [
+        "Scientists are working to eradicate malaria.",
+        "科学家正致力于根除疟疾。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "eliminate",
+      "ipa": "ɪˈlɪməˌneɪt",
+      "zh": "消除，从范围或过程中排除",
+      "en": "remove completely from consideration or use",
+      "phrase": "eliminate barriers",
+      "parts": [
+        [
+          "e",
+          "向外"
+        ],
+        [
+          "limin",
+          "门槛"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "retain",
+        "保留"
+      ],
+      "example": [
+        "The vaccine helped eliminate smallpox worldwide.",
+        "疫苗帮助全球消灭了天花。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "abolish",
+  "distinction": "abolish 常接制度，dismantle 强调逐步拆除，eradicate 强调根除问题，eliminate 可泛指去掉。"
+}

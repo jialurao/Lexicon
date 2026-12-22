@@ -1,0 +1,134 @@
+{
+  "category": "学术",
+  "topic": "更替取代",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "supplant",
+      "ipa": "səˈplænt",
+      "zh": "取代，把原占据位置者挤出去",
+      "en": "displace an established rival",
+      "phrase": "supplant an incumbent",
+      "parts": [
+        [
+          "sup",
+          "在下"
+        ],
+        [
+          "plant",
+          "脚底"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "retain",
+        "保留"
+      ],
+      "example": [
+        "The new technology may supplant traditional methods.",
+        "这项新技术可能取代传统方法。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "supersede",
+      "ipa": "ˌsupɝˈsid",
+      "zh": "取代，新版本使旧版本过时",
+      "en": "replace something now obsolete",
+      "phrase": "supersede an earlier rule",
+      "parts": [
+        [
+          "super",
+          "在上"
+        ],
+        [
+          "sede",
+          "坐"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "retain",
+        "保留"
+      ],
+      "example": [
+        "The new policy will supersede the old regulations next month.",
+        "新政策将于下月取代旧规定。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "displace",
+      "ipa": "dɪsˈpleɪs",
+      "zh": "挤走，使原有事物失去位置",
+      "en": "take the place of an existing occupant",
+      "phrase": "displace local workers",
+      "parts": [
+        [
+          "dis",
+          "离开"
+        ],
+        [
+          "place",
+          "位置"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reinstate",
+        "使复位"
+      ],
+      "example": [
+        "The flood displaced thousands of residents.",
+        "洪水迫使数千居民离开家园。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "substitute",
+      "ipa": "ˈsəbstəˌtut",
+      "zh": "替代，substitute A for B 指用 A 换掉 B",
+      "en": "use one thing in place of another",
+      "phrase": "substitute capital for labor",
+      "parts": [
+        [
+          "sub",
+          "在下"
+        ],
+        [
+          "stitute",
+          "放置"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "retain",
+        "保留"
+      ],
+      "example": [
+        "The model lets firms substitute capital for labor.",
+        "模型允许企业用资本替代劳动。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "supplant",
+  "distinction": "A supplants B 表示 A 取代 B。substitute A for B 同样是用 A 换掉 B，注意两个成分的次序。"
+}

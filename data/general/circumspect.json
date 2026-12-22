@@ -1,0 +1,140 @@
+{
+  "category": "通识",
+  "topic": "审慎",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "circumspect",
+      "ipa": "ˈsɜːrkəmspekt",
+      "zh": "周全谨慎的，说话行动前考虑各种后果",
+      "en": "watchful of possible consequences",
+      "phrase": "a circumspect reply",
+      "parts": [
+        [
+          "circum",
+          "周围"
+        ],
+        [
+          "spect",
+          "看"
+        ]
+      ],
+      "note": "拉丁语 circum（周围）+ specere（看），意为环顾四周。",
+      "contrast": [
+        "reckless",
+        "鲁莽的"
+      ],
+      "example": [
+        "Officials were circumspect about announcing a definitive policy.",
+        "官员对宣布确定政策持审慎态度。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "rash",
+          "轻率的"
+        ]
+      ]
+    },
+    {
+      "word": "prudent",
+      "ipa": "ˈprudənt",
+      "zh": "明智审慎的，侧重长远利害",
+      "en": "showing sound judgment about future risks",
+      "phrase": "a prudent decision",
+      "parts": [
+        [
+          "prud",
+          "预见或明断"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "imprudent",
+        "不审慎的"
+      ],
+      "example": [
+        "It would be prudent to save some money for emergencies.",
+        "为紧急情况存些钱是明智之举。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "discreet",
+      "ipa": "dɪsˈkrit",
+      "zh": "谨言慎行的，懂得保密或顾及体面",
+      "en": "careful not to embarrass or betray confidence",
+      "phrase": "a discreet inquiry",
+      "parts": [
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "creet",
+          "辨别"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "indiscreet",
+        "不慎多言的"
+      ],
+      "example": [
+        "She gave him a discreet signal to leave the room.",
+        "她谨慎地示意他离开房间。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "wary",
+      "ipa": "ˈwɛri",
+      "zh": "警惕的，因怀疑危险而保持距离",
+      "en": "careful because of possible danger or deceit",
+      "phrase": "wary of strangers",
+      "parts": [
+        [
+          "ware",
+          "警觉"
+        ],
+        [
+          "y",
+          "表示具有某种特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unguarded",
+        "没有戒备的"
+      ],
+      "example": [
+        "She gave a wary smile to the stranger.",
+        "她对陌生人露出谨慎的微笑。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "circumspect",
+  "distinction": "circumspect 行动前考虑周全，prudent 着眼长期得失，discreet 懂得保密分寸，wary 对特定风险警觉。"
+}

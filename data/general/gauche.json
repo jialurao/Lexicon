@@ -1,0 +1,162 @@
+{
+  "category": "通识",
+  "topic": "社交笨拙",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "gauche",
+      "ipa": "ˈɡoʊʃ",
+      "zh": "不谙礼节，举止令人尴尬",
+      "en": "socially awkward or tactless",
+      "phrase": "a gauche remark",
+      "parts": [
+        [
+          "gauche",
+          "法语·左边的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "polished",
+        "老练得体的"
+      ],
+      "example": [
+        "His gauche manners at the formal dinner made the other guests uncomfortable.",
+        "他在正式晚宴上笨拙的举止让其他客人感到不适。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "maladroit",
+      "ipa": "ˌmæləˈdrɔɪt",
+      "zh": "笨拙，处置局面不得法",
+      "en": "clumsy in handling a situation",
+      "phrase": "a maladroit response",
+      "parts": [
+        [
+          "mal",
+          "坏"
+        ],
+        [
+          "adroit",
+          "灵巧"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "adroit",
+        "娴熟的"
+      ],
+      "example": [
+        "His maladroit handling of the negotiation offended both parties.",
+        "他对谈判的笨拙处理得罪了双方。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "boorish",
+      "ipa": "ˈbʊrɪʃ",
+      "zh": "粗野，缺少基本礼貌",
+      "en": "rough and ill-mannered",
+      "phrase": "boorish behavior",
+      "parts": [
+        [
+          "boor",
+          "粗人"
+        ],
+        [
+          "ish",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "polished",
+        "老练得体的"
+      ],
+      "example": [
+        "His boorish jokes embarrassed the guests.",
+        "他的粗俗玩笑让客人感到尴尬。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "uncouth",
+      "ipa": "ˈənˈkuθ",
+      "zh": "粗俗，举止未经教养",
+      "en": "lacking refinement and good manners",
+      "phrase": "uncouth manners",
+      "parts": [
+        [
+          "un",
+          "否定，表示不、无"
+        ],
+        [
+          "couth",
+          "古英语·熟悉的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "polished",
+        "老练得体的"
+      ],
+      "example": [
+        "His uncouth manners at the dinner table embarrassed his hosts.",
+        "他在餐桌上的粗鲁举止让主人们很尴尬。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "inept",
+      "ipa": "ˌɪˈnɛpt",
+      "zh": "不称职，缺少做事所需技能",
+      "en": "lacking the necessary skill",
+      "phrase": "inept handling",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "apt",
+          "适合"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "competent",
+        "胜任的"
+      ],
+      "example": [
+        "His inept handling of the crisis made the situation worse.",
+        "他对危机的拙劣处理使情况恶化。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "gauche",
+  "distinction": "gauche 是不懂社交分寸，maladroit 还可说处理失当，boorish 则直接批评举止粗鲁。"
+}

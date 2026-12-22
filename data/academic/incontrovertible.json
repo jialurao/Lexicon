@@ -1,0 +1,195 @@
+{
+  "category": "学术",
+  "topic": "确定无疑",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "incontrovertible",
+      "ipa": "ˌɪŋˌkɑntroʊˈvɝtɪbəl",
+      "zh": "无可争辩，没有合理争议空间",
+      "en": "impossible to dispute reasonably",
+      "phrase": "incontrovertible proof",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "contro",
+          "对立"
+        ],
+        [
+          "vert",
+          "转"
+        ],
+        [
+          "ible",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dubious",
+        "可疑的"
+      ],
+      "example": [
+        "The scientific evidence is incontrovertible.",
+        "科学证据无可辩驳。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "irrefutable",
+      "ipa": "ˌɪrəfˈjutəbəl",
+      "zh": "无法反驳，强调找不到反证",
+      "en": "impossible to disprove",
+      "phrase": "irrefutable evidence",
+      "parts": [
+        [
+          "ir",
+          "否定"
+        ],
+        [
+          "re",
+          "回"
+        ],
+        [
+          "fut",
+          "驳斥"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "refutable",
+        "可反驳的"
+      ],
+      "example": [
+        "The dated letter provided irrefutable proof.",
+        "这封标有日期的信提供了无可辩驳的证据。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "unassailable",
+      "ipa": "ˌənəˈseɪləbəl",
+      "zh": "无懈可击，经得住攻击或批评",
+      "en": "secure against successful challenge",
+      "phrase": "an unassailable argument",
+      "parts": [
+        [
+          "un",
+          "否定，表示不、无"
+        ],
+        [
+          "assail",
+          "攻击"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "vulnerable",
+        "易受攻击的"
+      ],
+      "example": [
+        "Her lead looked unassailable until the final round.",
+        "直到最后一轮前，她的领先优势看似不可撼动。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "indisputable",
+      "ipa": "ˌɪndɪˈspjutəbəl",
+      "zh": "不容置疑，常修饰已确认的事实",
+      "en": "beyond reasonable dispute",
+      "phrase": "an indisputable fact",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "dispute",
+          "争论"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disputable",
+        "可争议的"
+      ],
+      "example": [
+        "His leadership skills are indisputable after the company's record profits.",
+        "他的领导能力在公司创纪录的盈利后已无可争议。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "unequivocal",
+      "ipa": "ˌəniˈkwɪvəkəl",
+      "zh": "明确，不留第二种解读",
+      "en": "leaving no room for ambiguity",
+      "phrase": "an unequivocal answer",
+      "parts": [
+        [
+          "un",
+          "否定，表示不、无"
+        ],
+        [
+          "equi",
+          "相同"
+        ],
+        [
+          "voc",
+          "言辞"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "equivocal",
+        "模棱两可的"
+      ],
+      "example": [
+        "The scientist provided unequivocal evidence to support her theory.",
+        "科学家提供了明确的证据支持她的理论。"
+      ],
+      "source": "OE/tem",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "incontrovertible",
+  "distinction": "irrefutable 强调证据或论证无法驳倒，unequivocal 只说表达或信号明确。立场清楚也可能完全错误。"
+}

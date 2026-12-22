@@ -1,0 +1,200 @@
+{
+  "category": "通识",
+  "topic": "惹恼激怒",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "irritate",
+      "ipa": "ˈɪrɪˌteɪt",
+      "zh": "惹烦，常因小事反复刺激",
+      "en": "cause annoyance",
+      "phrase": "irritate a neighbor",
+      "parts": [
+        [
+          "irrit",
+          "拉丁语·刺激"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "soothe",
+        "安抚"
+      ],
+      "example": [
+        "The constant noise irritated him during the exam.",
+        "持续的噪音让他在考试中烦躁不已。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "exasperate",
+      "ipa": "ɪɡˈzæspɝˌeɪt",
+      "zh": "让人忍无可忍，耐心逐渐耗尽",
+      "en": "irritate to the point of frustration",
+      "phrase": "exasperate a reader",
+      "parts": [
+        [
+          "ex",
+          "加强"
+        ],
+        [
+          "asper",
+          "粗糙"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "appease",
+        "安抚"
+      ],
+      "example": [
+        "His constant interruptions began to exasperate the teacher.",
+        "他的不断打断开始让老师恼火。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "irk",
+      "ipa": "ˈɝk",
+      "zh": "惹人厌烦，常用于持续的小麻烦",
+      "en": "annoy or weary",
+      "phrase": "irk commuters",
+      "parts": [
+        [
+          "irk",
+          "古义·令人厌倦"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "appease",
+        "安抚"
+      ],
+      "example": [
+        "The constant noise began to irk the students during the exam.",
+        "持续的噪音开始让考试中的学生们感到烦躁。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "incense",
+      "ipa": "ɪnˈsens",
+      "zh": "激怒，引起强烈愤慨",
+      "en": "make someone extremely angry",
+      "phrase": "incense the crowd",
+      "parts": [
+        [
+          "in",
+          "使进入"
+        ],
+        [
+          "cens",
+          "点燃"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "appease",
+        "安抚"
+      ],
+      "example": [
+        "The sudden fee increase was enough to incense parents.",
+        "突然涨价足以激怒家长。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "provoke",
+      "ipa": "prəˈvoʊk",
+      "zh": "挑起反应，常含刻意激怒",
+      "en": "deliberately arouse a reaction",
+      "phrase": "provoke a confrontation",
+      "parts": [
+        [
+          "pro",
+          "向前"
+        ],
+        [
+          "voke",
+          "呼唤"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "appease",
+        "安抚"
+      ],
+      "example": [
+        "His rude remarks provoked an angry response.",
+        "他的粗鲁言论激起了愤怒的回应。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "antagonize",
+      "ipa": "ænˈtæɡəˌnaɪz",
+      "zh": "招惹，导致对方产生敌意",
+      "en": "cause someone to become hostile",
+      "phrase": "antagonize an ally",
+      "parts": [
+        [
+          "ant",
+          "对抗"
+        ],
+        [
+          "agon",
+          "竞争"
+        ],
+        [
+          "ize",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "win over",
+        "争取支持"
+      ],
+      "example": [
+        "His rude comments antagonized the entire team.",
+        "他的粗鲁言论激怒了整个团队。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "irritate",
+  "distinction": "irk 可指小事持续烦人，exasperate 是让人忍无可忍，incense 表示激起强烈愤怒。"
+}

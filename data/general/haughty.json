@@ -1,0 +1,178 @@
+{
+  "category": "通识",
+  "topic": "看不起别人",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "haughty",
+      "ipa": "ˈhɔti",
+      "zh": "傲慢，高高在上的态度外露",
+      "en": "openly proud and disdainful",
+      "phrase": "a haughty stare",
+      "parts": [
+        [
+          "haut",
+          "高"
+        ],
+        [
+          "y",
+          "表示具有某种特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "humble",
+        "谦逊的"
+      ],
+      "example": [
+        "She gave him a haughty look and turned away.",
+        "她傲慢地看了他一眼，转身离开。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "supercilious",
+      "ipa": "ˌsupɝˈsɪliəs",
+      "zh": "目中无人，似挑眉表示轻蔑",
+      "en": "behaving as if others were inferior",
+      "phrase": "a supercilious smile",
+      "parts": [
+        [
+          "super",
+          "上方"
+        ],
+        [
+          "cili",
+          "眼睑"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "humble",
+        "谦逊的"
+      ],
+      "example": [
+        "She gave a supercilious smirk when she heard my suggestion.",
+        "听到我的建议后，她露出了一个傲慢的假笑。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "condescending",
+      "ipa": "ˌkɑndɪˈsɛndɪŋ",
+      "zh": "居高临下，故作亲切却令人感到被轻视",
+      "en": "suggesting superiority while seeming friendly",
+      "phrase": "a condescending tone",
+      "parts": [
+        [
+          "con",
+          "一道"
+        ],
+        [
+          "descend",
+          "下降"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "respectful",
+        "尊重他人的"
+      ],
+      "example": [
+        "His condescending tone made the students feel belittled.",
+        "他居高临下的语气让学生们感到被轻视。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "patronizing",
+      "ipa": "ˈpeɪtrəˌnaɪzɪŋ",
+      "zh": "以照顾为名把别人当小孩看",
+      "en": "treating others as less capable",
+      "phrase": "a patronizing attitude",
+      "parts": [
+        [
+          "patron",
+          "保护人"
+        ],
+        [
+          "ize",
+          "表示“使成为”或“进行某一动作”"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "respectful",
+        "尊重他人的"
+      ],
+      "example": [
+        "His patronizing tone made her feel belittled.",
+        "他居高临下的语气让她感到被轻视。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "disdainful",
+      "ipa": "dɪsˈdeɪnfəl",
+      "zh": "鄙夷，公开认为某事不屑一顾",
+      "en": "showing contempt for something unworthy",
+      "phrase": "disdainful of convention",
+      "parts": [
+        [
+          "dis",
+          "否定"
+        ],
+        [
+          "dain",
+          "认为值得"
+        ],
+        [
+          "ful",
+          "充满…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "humble",
+        "谦逊的"
+      ],
+      "example": [
+        "He sounded disdainful of any proposal but his own.",
+        "除了自己的方案，其他提议他听起来都不屑一顾。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "haughty",
+  "distinction": "haughty 流露优越感，condescending 把别人当作低一等的人，patronizing 往往还装作亲切。"
+}

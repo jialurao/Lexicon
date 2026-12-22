@@ -1,0 +1,126 @@
+{
+  "category": "政经",
+  "topic": "立法公布",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "enact",
+      "ipa": "ɪˈnækt",
+      "zh": "制定法律，强调通过立法程序",
+      "en": "make a proposal into law",
+      "phrase": "enact legislation",
+      "parts": [
+        [
+          "en",
+          "使成为"
+        ],
+        [
+          "act",
+          "法令"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "repeal",
+        "废除"
+      ],
+      "example": [
+        "The government plans to enact new environmental regulations next year.",
+        "政府计划明年颁布新的环保法规。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "promulgate",
+      "ipa": "proʊˈməlɡeɪt",
+      "zh": "颁布，正式公布法规使人知晓",
+      "en": "announce a law officially",
+      "phrase": "promulgate regulations",
+      "parts": [
+        [
+          "promulgare",
+          "拉丁语·向公众宣布"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "repeal",
+        "废除"
+      ],
+      "example": [
+        "The government plans to promulgate new environmental regulations next month.",
+        "政府计划下月颁布新的环境法规。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "decree",
+      "ipa": "dɪˈkri",
+      "zh": "下令，权威直接作出决定",
+      "en": "order by official authority",
+      "phrase": "decree a ban",
+      "parts": [
+        [
+          "decretum",
+          "拉丁语·决定"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "rescind",
+        "撤销命令"
+      ],
+      "example": [
+        "The council decreed that the gates remain open.",
+        "议会下令大门须保持开放。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "codify",
+      "ipa": "ˈkoʊdəˌfaɪ",
+      "zh": "编纂，把分散惯例写入成文规则",
+      "en": "arrange rules into a systematic code",
+      "phrase": "codify customary law",
+      "parts": [
+        [
+          "cod",
+          "法典"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "leave unwritten",
+        "保留为不成文惯例"
+      ],
+      "example": [
+        "The government plans to codify these traditions into formal laws.",
+        "政府计划将这些传统编入正式法律。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "enact",
+  "distinction": "enact 使法案成为法律，promulgate 正式公布，codify 把分散规则编入成文体系。"
+}

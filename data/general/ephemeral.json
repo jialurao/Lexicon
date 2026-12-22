@@ -1,0 +1,195 @@
+{
+  "category": "通识",
+  "topic": "短暂",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "ephemeral",
+      "ipa": "ɪˈfemərəl",
+      "zh": "短命的，整个存在期极短",
+      "en": "lasting for a very short time",
+      "phrase": "ephemeral fame",
+      "parts": [
+        [
+          "epi",
+          "在…之内"
+        ],
+        [
+          "hemer",
+          "一日"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "希腊语 ephēmeros（只持续一天），epi- + hēmera（日）。",
+      "contrast": [
+        "enduring",
+        "持久的"
+      ],
+      "example": [
+        "The apparent boom proved ephemeral.",
+        "表面繁荣最终被证明是短暂的。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "permanent",
+          "永久的"
+        ]
+      ]
+    },
+    {
+      "word": "transient",
+      "ipa": "ˈtrænʒənt",
+      "zh": "暂时的，强调经过后会消失",
+      "en": "present briefly and then passing away",
+      "phrase": "a transient shock",
+      "parts": [
+        [
+          "trans",
+          "越过"
+        ],
+        [
+          "i",
+          "行走"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "permanent",
+        "持久的"
+      ],
+      "example": [
+        "The beauty of cherry blossoms is transient, lasting only a few days.",
+        "樱花的美丽转瞬即逝，仅持续几天。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "fleeting",
+      "ipa": "ˈflitɪŋ",
+      "zh": "一闪而过的，常搭配印象、情绪",
+      "en": "passing too quickly to grasp",
+      "phrase": "a fleeting glimpse",
+      "parts": [
+        [
+          "fleet",
+          "疾驰而过"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "enduring",
+        "持久的"
+      ],
+      "example": [
+        "The fleeting moment of happiness left a lasting impression on her.",
+        "那一瞬的幸福在她心中留下了长久的印记。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "evanescent",
+      "ipa": "ˌɛvəˈnɛsənt",
+      "zh": "转瞬消散的，带有渐隐的文学色彩",
+      "en": "gradually fading from sight or memory",
+      "phrase": "an evanescent glow",
+      "parts": [
+        [
+          "e",
+          "消失"
+        ],
+        [
+          "van",
+          "空"
+        ],
+        [
+          "esc",
+          "逐渐"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "lasting",
+        "长久的"
+      ],
+      "example": [
+        "The evanescent glow of fireflies lit up the summer night for just a moment.",
+        "萤火虫转瞬即逝的微光只在一瞬间照亮了夏夜。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "transitory",
+      "ipa": "ˈtrænzəˌtɔri",
+      "zh": "过渡性的，强调不会成为常态",
+      "en": "lasting only for a limited period",
+      "phrase": "transitory inflation",
+      "parts": [
+        [
+          "trans",
+          "穿过"
+        ],
+        [
+          "it",
+          "行走"
+        ],
+        [
+          "ory",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "enduring",
+        "持久的"
+      ],
+      "example": [
+        "The increase proved transitory as supply recovered.",
+        "随着供应恢复，这次上涨被证明只是暂时的。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "ephemeral",
+  "distinction": "ephemeral 强调寿命很短，fleeting 常指一闪即逝的感觉，transitory 强调某种状态终将过去。"
+}

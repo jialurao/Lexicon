@@ -1,0 +1,132 @@
+{
+  "category": "论述",
+  "topic": "深有学养",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "erudite",
+      "ipa": "ˈɛrəˌdaɪt",
+      "zh": "博学，长期研读积累深厚知识",
+      "en": "showing extensive scholarly learning",
+      "phrase": "an erudite essay",
+      "parts": [
+        [
+          "e",
+          "去除"
+        ],
+        [
+          "rud",
+          "粗野未加工"
+        ],
+        [
+          "ite",
+          "源于分词，表示受过教化"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "ignorant",
+        "无知的"
+      ],
+      "example": [
+        "The erudite professor could speak on a vast array of topics with authority.",
+        "这位博学的教授能够权威地谈论各种各样的话题。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "learned",
+      "ipa": "ˈlɝnɪd",
+      "zh": "博学，形容词读作两个音节",
+      "en": "possessing knowledge gained through study",
+      "phrase": "a learned scholar",
+      "parts": [
+        [
+          "learn",
+          "学习"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "在这里 -ed 构成形容词且单独成音节。作为 learn 的过去式时，通常只读一个音节。",
+      "contrast": [
+        "ignorant",
+        "无知的"
+      ],
+      "example": [
+        "She is a learned professor who has published dozens of papers.",
+        "她是一位博学的教授，已发表数十篇论文。"
+      ],
+      "source": "OE/cet4",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "scholarly",
+      "ipa": "ˈskɑlɝli",
+      "zh": "学术性，体现严谨研究和文献功底",
+      "en": "showing the methods or learning of a scholar",
+      "phrase": "a scholarly edition",
+      "parts": [
+        [
+          "scholar",
+          "学者"
+        ],
+        [
+          "ly",
+          "形容词尾，表示有…的特点"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unscholarly",
+        "不合学术规范的"
+      ],
+      "example": [
+        "She published a scholarly article on medieval poetry.",
+        "她发表了一篇关于中世纪诗歌的学术论文。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "well-read",
+      "ipa": "ˌwelˈred",
+      "zh": "博览群书，知识来自广泛阅读",
+      "en": "widely informed through reading",
+      "phrase": "a well-read audience",
+      "parts": [
+        [
+          "well",
+          "充分"
+        ],
+        [
+          "read",
+          "读过"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "poorly read",
+        "读书很少的"
+      ],
+      "example": [
+        "Even well-read critics missed the reference.",
+        "连博览群书的评论家也没看出这处典故。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "erudite",
+  "distinction": "erudite 赞知识渊博，scholarly 强调学术方法或风格，well-read 指读书范围广。learned 作此义形容词时读两音节。"
+}

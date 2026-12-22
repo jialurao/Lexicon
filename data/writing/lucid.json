@@ -1,0 +1,154 @@
+{
+  "category": "论述",
+  "topic": "清楚明白",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "lucid",
+      "ipa": "ˈluːsɪd",
+      "zh": "清楚易懂，擅长讲明复杂问题",
+      "en": "expressed in a clear and intelligible way",
+      "phrase": "a lucid explanation",
+      "parts": [
+        [
+          "luc",
+          "光"
+        ],
+        [
+          "id",
+          "形容词尾，表示处于某种状态"
+        ]
+      ],
+      "note": "来自拉丁语 lucidus（明亮的），与 lux（光）有关。",
+      "contrast": [
+        "opaque",
+        "晦涩的"
+      ],
+      "example": [
+        "The book provides a lucid account of a complex debate.",
+        "此书清晰地梳理了一场复杂辩论。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "obscure",
+          "晦涩的"
+        ]
+      ]
+    },
+    {
+      "word": "pellucid",
+      "ipa": "pəˈluːsɪd",
+      "zh": "清澈透亮，形容文风时颇具文学色彩",
+      "en": "transparently clear in expression or appearance",
+      "phrase": "pellucid prose",
+      "parts": [
+        [
+          "pel",
+          "穿过"
+        ],
+        [
+          "luc",
+          "光"
+        ],
+        [
+          "id",
+          "形容词尾，表示处于某种状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "opaque",
+        "晦涩的"
+      ],
+      "example": [
+        "The pellucid water of the lake reflected the surrounding mountains.",
+        "湖水清澈透明，倒映着周围的群山。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "coherent",
+      "ipa": "koʊˈhɪrənt",
+      "zh": "连贯，各部分逻辑衔接得上",
+      "en": "forming a logically connected whole",
+      "phrase": "a coherent argument",
+      "parts": [
+        [
+          "co",
+          "共同"
+        ],
+        [
+          "her",
+          "黏合"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "incoherent",
+        "不连贯的"
+      ],
+      "example": [
+        "Her argument was coherent and easy to follow.",
+        "她的论点连贯且易于理解。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "intelligible",
+      "ipa": "ˌɪnˈtɛlədʒəbəl",
+      "zh": "能听懂或看懂，常接 to 指明受众",
+      "en": "capable of being understood",
+      "phrase": "intelligible to lay readers",
+      "parts": [
+        [
+          "inter",
+          "在…之间"
+        ],
+        [
+          "leg",
+          "选择或辨别"
+        ],
+        [
+          "ible",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unintelligible",
+        "无法理解的"
+      ],
+      "example": [
+        "The professor's explanation was so intelligible that even beginners grasped the concept.",
+        "教授的讲解非常清晰，连初学者都理解了这一概念。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "lucid",
+  "distinction": "lucid 是思路清楚，coherent 是前后连贯，intelligible 只需能听懂或看懂，pellucid 有清澈透明的意味。"
+}

@@ -1,0 +1,144 @@
+{
+  "category": "学术",
+  "topic": "缺少坚实支撑",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "tenuous",
+      "ipa": "ˈtenjuəs",
+      "zh": "薄弱的，常形容证据之间的联系",
+      "en": "too slight to provide firm support",
+      "phrase": "a tenuous link",
+      "parts": [
+        [
+          "tenu",
+          "细薄"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "拉丁语 tenuis（薄、细、弱）。由物理上的纤细引申为联系或论证薄弱。",
+      "contrast": [
+        "strong",
+        "牢固的"
+      ],
+      "example": [
+        "The evidence for the causal link remains tenuous.",
+        "支持这一因果联系的证据仍然薄弱。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "robust",
+          "坚实的"
+        ]
+      ]
+    },
+    {
+      "word": "flimsy",
+      "ipa": "ˈflɪmzi",
+      "zh": "站不住脚的，口语中常批评借口",
+      "en": "weak and unconvincing",
+      "phrase": "a flimsy excuse",
+      "parts": [
+        [
+          "flimsy",
+          "来源未定·轻薄易坏"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "solid",
+        "扎实的"
+      ],
+      "example": [
+        "The evidence against him was flimsy at best.",
+        "指控他的证据充其量是站不住脚的。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "fragile",
+      "ipa": "ˈfrædʒəl",
+      "zh": "脆弱的，稍受冲击就会瓦解",
+      "en": "easily damaged or disrupted",
+      "phrase": "a fragile recovery",
+      "parts": [
+        [
+          "frag",
+          "破碎"
+        ],
+        [
+          "ile",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "resilient",
+        "有韧性的"
+      ],
+      "example": [
+        "The fragile vase shattered when it fell.",
+        "易碎的花瓶掉落时摔得粉碎。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "precarious",
+      "ipa": "prɪˈkeriəs",
+      "zh": "岌岌可危的，处境缺乏保障",
+      "en": "dangerously insecure or unstable",
+      "phrase": "a precarious position",
+      "parts": [
+        [
+          "prec",
+          "请求"
+        ],
+        [
+          "arius",
+          "有赖于…的"
+        ]
+      ],
+      "note": "初义与靠请求或他人恩准获得有关。好处随时可能被收回，因而带有缺乏保障之意。",
+      "contrast": [
+        "secure",
+        "有保障的"
+      ],
+      "example": [
+        "The firm's liquidity position became increasingly precarious.",
+        "公司的流动性状况变得愈发岌岌可危。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "stable",
+          "稳定的"
+        ]
+      ]
+    }
+  ],
+  "id": "tenuous",
+  "distinction": "tenuous 多形容联系微弱，flimsy 批评借口或证据单薄，precarious 形容处境随时可能恶化。"
+}

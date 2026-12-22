@@ -1,0 +1,108 @@
+{
+  "category": "通识",
+  "topic": "强烈排斥",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "anathema",
+      "ipa": "əˈnæθəmə",
+      "zh": "极其厌恶的事物，常作表语接 to",
+      "en": "something utterly unacceptable to someone",
+      "phrase": "anathema to reformers",
+      "parts": [
+        [
+          "ana",
+          "置于上方"
+        ],
+        [
+          "thema",
+          "所置之物"
+        ]
+      ],
+      "note": "希腊语 anathema（奉献物、被置于诅咒之下者），历史上有宗教绝罚含义。",
+      "contrast": [
+        "cherished ideal",
+        "珍视的理想"
+      ],
+      "example": [
+        "Arbitrary government was anathema to the reformers.",
+        "任意政府统治是改革者所极力反对的。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "abomination",
+      "ipa": "əˌbɑməˈneɪʃən",
+      "zh": "令人憎恶之事，带强烈道德评判",
+      "en": "something regarded with disgust or horror",
+      "phrase": "a moral abomination",
+      "parts": [
+        [
+          "ab",
+          "远离"
+        ],
+        [
+          "omin",
+          "预兆"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "delight",
+        "令人愉悦的事"
+      ],
+      "example": [
+        "To the editor, plagiarism was an abomination.",
+        "对这位编辑来说，剽窃是极其可憎的行为。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "abhorrence",
+      "ipa": "əbˈhɔrəns",
+      "zh": "深恶痛绝，指厌恶情绪本身",
+      "en": "a feeling of intense disgust",
+      "phrase": "abhorrence of cruelty",
+      "parts": [
+        [
+          "ab",
+          "远离"
+        ],
+        [
+          "horr",
+          "发抖"
+        ],
+        [
+          "ence",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "admiration",
+        "钦佩"
+      ],
+      "example": [
+        "Her abhorrence of cruelty shaped her writing.",
+        "她对残忍行径的憎恶影响了她的创作。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "anathema",
+  "distinction": "某观念令人无法接受可说 be anathema to someone。abhorrence 指人产生的憎恶，常接 of 或 for。"
+}

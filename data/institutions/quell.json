@@ -1,0 +1,124 @@
+{
+  "category": "政经",
+  "topic": "平息冲突",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "quell",
+      "ipa": "ˈkwɛl",
+      "zh": "平息骚乱或强烈恐惧",
+      "en": "put an end to unrest or fear",
+      "phrase": "quell a riot",
+      "parts": [
+        [
+          "cwellan",
+          "古英语·制伏"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "provoke",
+        "激起"
+      ],
+      "example": [
+        "The government deployed troops to quell the uprising.",
+        "政府部署军队镇压起义。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "suppress",
+      "ipa": "səˈprɛs",
+      "zh": "压下反对意见，阻止其公开",
+      "en": "forcibly prevent expression or activity",
+      "phrase": "suppress dissent",
+      "parts": [
+        [
+          "sup",
+          "在下"
+        ],
+        [
+          "press",
+          "压制"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "encourage",
+        "鼓励"
+      ],
+      "example": [
+        "The government suppressed the rebellion with force.",
+        "政府以武力镇压了叛乱。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "subdue",
+      "ipa": "səbˈdu",
+      "zh": "制服抵抗者，使失去反抗能力",
+      "en": "bring under control by force",
+      "phrase": "subdue resistance",
+      "parts": [
+        [
+          "sub",
+          "在下"
+        ],
+        [
+          "ducere",
+          "引导"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "rouse",
+        "激起"
+      ],
+      "example": [
+        "The army managed to subdue the rebellion after months of conflict.",
+        "军队在数月冲突后终于镇压了叛乱。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "squelch",
+      "ipa": "ˈskwɛltʃ",
+      "zh": "迅速压住声音或讨论，较口语",
+      "en": "silence or crush abruptly",
+      "phrase": "squelch criticism",
+      "parts": [
+        [
+          "squelch",
+          "拟声·踩压"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "foster",
+        "助长"
+      ],
+      "example": [
+        "The chair tried to squelch further discussion.",
+        "主席试图压下进一步的讨论。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "quell",
+  "distinction": "quell 可以平息恐慌，suppress 常指压制表达或反抗，subdue 指制服，squelch 较口语。"
+}

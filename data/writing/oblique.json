@@ -1,0 +1,173 @@
+{
+  "category": "论述",
+  "topic": "说法含蓄",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "oblique",
+      "ipa": "əˈblik",
+      "zh": "间接，侧面提及而不点明",
+      "en": "indirect in reference or approach",
+      "phrase": "an oblique reference",
+      "parts": [
+        [
+          "ob",
+          "朝向"
+        ],
+        [
+          "liqu",
+          "倾斜"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "direct",
+        "直截了当的"
+      ],
+      "example": [
+        "The letter makes an oblique reference to his resignation.",
+        "信中间接提到了他辞职一事。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "veiled",
+      "ipa": "ˈveɪld",
+      "zh": "隐晦，故意掩饰真实意图",
+      "en": "deliberately disguised",
+      "phrase": "a veiled threat",
+      "parts": [
+        [
+          "veil",
+          "面纱"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "explicit",
+        "明说的"
+      ],
+      "example": [
+        "The offer sounded like a veiled threat.",
+        "这个提议听起来像是一种隐晦的威胁。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "evasive",
+      "ipa": "iˈveɪzɪv",
+      "zh": "回避，不愿正面回答",
+      "en": "avoiding a direct answer",
+      "phrase": "an evasive reply",
+      "parts": [
+        [
+          "e",
+          "向外"
+        ],
+        [
+          "vas",
+          "走避"
+        ],
+        [
+          "ive",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "direct",
+        "直截了当的"
+      ],
+      "example": [
+        "The politician gave evasive answers to avoid the controversial topic.",
+        "这位政客给出模棱两可的回答以回避争议话题。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "elliptical",
+      "ipa": "ɪˈlɪptɪkəl",
+      "zh": "省略，留给读者自行补足意思",
+      "en": "leaving words or meanings unstated",
+      "phrase": "an elliptical remark",
+      "parts": [
+        [
+          "el",
+          "向外"
+        ],
+        [
+          "lipt",
+          "省去"
+        ],
+        [
+          "ical",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "fully spelled out",
+        "完整说明的"
+      ],
+      "example": [
+        "Her reply was so elliptical that I had to guess what she meant.",
+        "她回答时省略了太多信息，我只能猜她的意思。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "cryptic",
+      "ipa": "ˈkrɪptɪk",
+      "zh": "晦涩神秘，像需要解码一样",
+      "en": "mysteriously hard to interpret",
+      "phrase": "a cryptic message",
+      "parts": [
+        [
+          "crypt",
+          "隐藏"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "clear",
+        "清楚的"
+      ],
+      "example": [
+        "The message was written in cryptic symbols.",
+        "这条信息用隐晦的符号写成。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "oblique",
+  "distinction": "oblique 是间接提到，veiled 有意掩饰，evasive 避开问题，elliptical 省略信息，cryptic 让人费解。"
+}

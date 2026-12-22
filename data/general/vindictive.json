@@ -1,0 +1,144 @@
+{
+  "category": "通识",
+  "topic": "怀有恶意",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "vindictive",
+      "ipa": "vɪnˈdɪktɪv",
+      "zh": "记仇，想惩罚得罪过自己的人",
+      "en": "eager to punish a perceived wrong",
+      "phrase": "a vindictive response",
+      "parts": [
+        [
+          "vindict",
+          "报复"
+        ],
+        [
+          "ive",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "拉丁语 vindicta（报复、伸张权利），来自 vindicare（主张、报复）。",
+      "contrast": [
+        "forgiving",
+        "宽容的"
+      ],
+      "example": [
+        "His criticism sounded more vindictive than constructive.",
+        "他的批评更像报复而非建设性的意见。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "magnanimous",
+          "宽宏大量的"
+        ]
+      ]
+    },
+    {
+      "word": "vengeful",
+      "ipa": "ˈvɛndʒfəl",
+      "zh": "渴望复仇，常因具体伤害而起",
+      "en": "seeking revenge for an injury",
+      "phrase": "a vengeful enemy",
+      "parts": [
+        [
+          "venge",
+          "报仇"
+        ],
+        [
+          "ful",
+          "充满…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "forgiving",
+        "宽容的"
+      ],
+      "example": [
+        "The vengeful widow swore to make her husband's murderer pay.",
+        "这位心怀仇恨的寡妇发誓要让杀害丈夫的凶手付出代价。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "spiteful",
+      "ipa": "ˈspaɪtfəl",
+      "zh": "刻意使人难堪，常出于小怨",
+      "en": "deliberately hurtful out of spite",
+      "phrase": "a spiteful comment",
+      "parts": [
+        [
+          "spite",
+          "怨恨"
+        ],
+        [
+          "ful",
+          "充满…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "kind",
+        "友善的"
+      ],
+      "example": [
+        "He left a spiteful note on her desk.",
+        "他在她桌上留了一张恶意挖苦的便条。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "malevolent",
+      "ipa": "məˈlɛvələnt",
+      "zh": "心怀恶意，希望别人遭殃",
+      "en": "wishing harm to others",
+      "phrase": "malevolent intent",
+      "parts": [
+        [
+          "male",
+          "坏地"
+        ],
+        [
+          "vol",
+          "意愿"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "benevolent",
+        "善意的"
+      ],
+      "example": [
+        "The dictator ruled with a malevolent disregard for human rights.",
+        "这位独裁者以对人权的恶意漠视进行统治。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "vindictive",
+  "distinction": "vindictive 和 vengeful 有受过伤害后报复的意味，spiteful 可以只是故意气人，malevolent 泛指怀有恶意。"
+}

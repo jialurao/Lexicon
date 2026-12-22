@@ -1,0 +1,196 @@
+{
+  "category": "政经",
+  "topic": "放弃权利",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "relinquish",
+      "ipa": "riˈlɪŋkwɪʃ",
+      "zh": "放手，交出原先持有的控制权",
+      "en": "give up possession or control",
+      "phrase": "relinquish control",
+      "parts": [
+        [
+          "re",
+          "向后"
+        ],
+        [
+          "linqu",
+          "留下"
+        ],
+        [
+          "ish",
+          "动词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "retain",
+        "保留"
+      ],
+      "example": [
+        "He relinquished his claim to the throne.",
+        "他放弃了对王位的继承权。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "renounce",
+      "ipa": "rɪˈnaʊns",
+      "zh": "公开声明放弃权利、信仰或身份",
+      "en": "formally declare the abandonment of",
+      "phrase": "renounce citizenship",
+      "parts": [
+        [
+          "re",
+          "回"
+        ],
+        [
+          "nounce",
+          "宣告"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "embrace",
+        "接受、拥护"
+      ],
+      "example": [
+        "He renounced his claim to the throne.",
+        "他正式放弃了对王位的继承权。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "waive",
+      "ipa": "ˈweɪv",
+      "zh": "自愿不行使权利或免收费用",
+      "en": "choose not to insist on a right or charge",
+      "phrase": "waive a fee",
+      "parts": [
+        [
+          "weiver",
+          "古法语，放弃、抛下"
+        ]
+      ],
+      "note": "waive a fee 是放弃收费的权利。表示挥手的同音词是 wave。",
+      "contrast": [
+        "enforce",
+        "强制执行要求"
+      ],
+      "example": [
+        "The company agreed to waive the late fee as a goodwill gesture.",
+        "该公司同意免除滞纳金以示善意。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "forgo",
+      "ipa": "fɔrˈɡoʊ",
+      "zh": "为某个目的主动不要本可得到的利益",
+      "en": "choose to do without something",
+      "phrase": "forgo a bonus",
+      "parts": [
+        [
+          "for",
+          "放弃"
+        ],
+        [
+          "go",
+          "走"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "take up",
+        "接受机会"
+      ],
+      "example": [
+        "The founders chose to forgo a salary in the first year.",
+        "创始人选择第一年不领工资。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "cede",
+      "ipa": "ˈsid",
+      "zh": "让渡给另一方，常指领土或权力",
+      "en": "transfer control or territory to another",
+      "phrase": "cede authority",
+      "parts": [
+        [
+          "cedere",
+          "拉丁语，退去、让出"
+        ]
+      ],
+      "note": "在 concede、recede 中也能见到 cede。cede power to someone 指把权力让给某人。",
+      "contrast": [
+        "retain",
+        "保留"
+      ],
+      "example": [
+        "The defeated nation was forced to cede the territory.",
+        "战败国被迫割让领土。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "abdicate",
+      "ipa": "ˈæbdəˌkeɪt",
+      "zh": "退位，亦指逃避应尽责任",
+      "en": "give up a throne or responsibility",
+      "phrase": "abdicate responsibility",
+      "parts": [
+        [
+          "ab",
+          "离开"
+        ],
+        [
+          "dic",
+          "宣告"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "assume office",
+        "就任"
+      ],
+      "example": [
+        "The king was forced to abdicate the throne after the revolution.",
+        "革命后，国王被迫退位。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "relinquish",
+  "distinction": "relinquish 是交出所有或控制，waive 主动放弃权利，cede 常有让给另一方之意，abdicate 常指退位。"
+}

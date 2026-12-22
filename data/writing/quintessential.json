@@ -1,0 +1,114 @@
+{
+  "category": "论述",
+  "topic": "具代表性",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "quintessential",
+      "ipa": "ˌkwɪntɪˈsenʃəl",
+      "zh": "最典型的，集中体现精髓",
+      "en": "expressing the essential character perfectly",
+      "phrase": "a quintessential example",
+      "parts": [
+        [
+          "quint",
+          "第五"
+        ],
+        [
+          "essent",
+          "本质或要素"
+        ],
+        [
+          "ial",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "quintessence 源于拉丁语 quinta essentia（第五元素），古代认为它是最纯粹的构成。",
+      "contrast": [
+        "atypical",
+        "非典型的"
+      ],
+      "example": [
+        "It is a quintessential example of a coordination failure.",
+        "这是协调失败的典型例子。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "uncharacteristic",
+          "不具通常特征的"
+        ]
+      ]
+    },
+    {
+      "word": "representative",
+      "ipa": "ˌrɛprəˈzɛnətɪv",
+      "zh": "有代表性，能反映整个群体",
+      "en": "reflecting a larger group accurately",
+      "phrase": "a representative sample",
+      "parts": [
+        [
+          "re",
+          "再次"
+        ],
+        [
+          "present",
+          "呈现"
+        ],
+        [
+          "ative",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unrepresentative",
+        "没有代表性的"
+      ],
+      "example": [
+        "The sample is broadly representative of urban households.",
+        "该样本大体上能代表城市家庭。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "emblematic",
+      "ipa": "ˌɛmbləˈmætɪk",
+      "zh": "象征性的，一个现象代表更大问题",
+      "en": "serving as a symbol of something broader",
+      "phrase": "emblematic of an era",
+      "parts": [
+        [
+          "emblem",
+          "象征"
+        ],
+        [
+          "atic",
+          "有…特征的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "atypical",
+        "非典型的"
+      ],
+      "example": [
+        "The dove is emblematic of peace.",
+        "鸽子是和平的象征。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "quintessential",
+  "distinction": "representative 可以代表总体，quintessential 集中体现最典型特征，emblematic 还强调象征意义。"
+}

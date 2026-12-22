@@ -1,0 +1,133 @@
+{
+  "category": "论述",
+  "topic": "歪曲理解",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "misconstrue",
+      "ipa": "mɪskənˈstru",
+      "zh": "误解别人的话或本意",
+      "en": "interpret a remark or intention wrongly",
+      "phrase": "misconstrue a remark",
+      "parts": [
+        [
+          "mis",
+          "错误"
+        ],
+        [
+          "con",
+          "一起"
+        ],
+        [
+          "strue",
+          "建构"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "interpret correctly",
+        "正确理解"
+      ],
+      "example": [
+        "Please do not misconstrue my silence as agreement.",
+        "请不要把我的沉默误解为赞同。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "misrepresent",
+      "ipa": "mɪsˌrɛprəˈzɛnt",
+      "zh": "失实呈现，可能出于故意",
+      "en": "give a false account of",
+      "phrase": "misrepresent the evidence",
+      "parts": [
+        [
+          "mis",
+          "错误"
+        ],
+        [
+          "represent",
+          "描述"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "portray accurately",
+        "如实呈现"
+      ],
+      "example": [
+        "The article misrepresents the scientist's findings.",
+        "这篇文章歪曲了科学家的研究结果。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "distort",
+      "ipa": "dɪˈstɔrt",
+      "zh": "扭曲，使人对事实形成错误印象",
+      "en": "twist the meaning or appearance of",
+      "phrase": "distort the picture",
+      "parts": [
+        [
+          "dis",
+          "偏离"
+        ],
+        [
+          "tort",
+          "扭曲"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "represent faithfully",
+        "忠实呈现"
+      ],
+      "example": [
+        "Selective quotations distort the author's argument.",
+        "选择性引用歪曲了作者的论点。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "skew",
+      "ipa": "ˈskju",
+      "zh": "偏向，某因素系统地拉偏结果",
+      "en": "bias in a particular direction",
+      "phrase": "skew the results",
+      "parts": [
+        [
+          "skew",
+          "斜向"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "balance",
+        "使平衡"
+      ],
+      "example": [
+        "A few extreme observations can skew the mean.",
+        "少数极端观测值会拉偏均值。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "misconstrue",
+  "distinction": "misconstrue 是自己理解错，misrepresent 是呈现给别人时失实，skew 常指样本或因素使结果偏斜。"
+}

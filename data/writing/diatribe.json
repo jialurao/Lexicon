@@ -1,0 +1,169 @@
+{
+  "category": "论述",
+  "topic": "抨击性言论",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "diatribe",
+      "ipa": "ˈdaɪəˌtraɪb",
+      "zh": "长篇抨击，措辞尖刻",
+      "en": "a prolonged bitter denunciation",
+      "phrase": "a diatribe against reform",
+      "parts": [
+        [
+          "dia",
+          "贯穿"
+        ],
+        [
+          "trib",
+          "摩擦或消磨时间"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "tribute",
+        "颂词"
+      ],
+      "example": [
+        "The politician launched into a furious diatribe against corruption.",
+        "这位政治家对腐败现象发表了一篇激烈的长篇抨击。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "tirade",
+      "ipa": "taɪˈreɪd",
+      "zh": "一通怒骂，强调怒气一涌而出",
+      "en": "a long angry outburst",
+      "phrase": "launch into a tirade",
+      "parts": [
+        [
+          "tir",
+          "拉长"
+        ],
+        [
+          "ade",
+          "动作"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "tribute",
+        "颂词"
+      ],
+      "example": [
+        "His boss launched into a tirade about punctuality.",
+        "他的老板就守时问题发表了一通长篇大论。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "harangue",
+      "ipa": "hɝˈæŋ",
+      "zh": "长篇训话，强势向众人施压",
+      "en": "a lengthy forceful lecture",
+      "phrase": "a political harangue",
+      "parts": [
+        [
+          "harangue",
+          "法语·面向听众的讲话"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "tribute",
+        "颂词"
+      ],
+      "example": [
+        "The politician delivered a long harangue about the state of the economy.",
+        "这位政治家就经济状况发表了一番长篇大论。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "invective",
+      "ipa": "ˌɪnˈvɛktɪv",
+      "zh": "辱骂性言辞，不限于一篇讲话",
+      "en": "abusive or insulting language",
+      "phrase": "a stream of invective",
+      "parts": [
+        [
+          "in",
+          "向着"
+        ],
+        [
+          "vect",
+          "运送或攻讦"
+        ],
+        [
+          "ive",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "praise",
+        "赞美"
+      ],
+      "example": [
+        "The debate degenerated into a series of bitter invectives.",
+        "辩论演变成一连串激烈的辱骂。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "polemic",
+      "ipa": "pəˈlɛmɪk",
+      "zh": "论战文章，有意抨击某一思想",
+      "en": "a vigorous written or spoken attack",
+      "phrase": "a polemic against censorship",
+      "parts": [
+        [
+          "polem",
+          "战争"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "neutral account",
+        "中立叙述"
+      ],
+      "example": [
+        "His essay was a fierce polemic against government policies.",
+        "他的文章是对政府政策的猛烈抨击。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "diatribe",
+  "distinction": "diatribe 是长篇痛斥，tirade 偏重怒气宣泄，invective 指辱骂性措辞，polemic 可以是有组织的争论文。"
+}

@@ -1,0 +1,130 @@
+{
+  "category": "论述",
+  "topic": "强调凸显",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "underscore",
+      "ipa": "ˌəndɝˈskɔr",
+      "zh": "强调，常以新事实凸显重要性",
+      "en": "draw attention to the importance of",
+      "phrase": "underscore the need for reform",
+      "parts": [
+        [
+          "under",
+          "下方"
+        ],
+        [
+          "score",
+          "划线"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "downplay",
+        "淡化"
+      ],
+      "example": [
+        "The data underscore the importance of early intervention.",
+        "数据强调了早期干预的重要性。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "accentuate",
+      "ipa": "ækˈsɛntʃueɪt",
+      "zh": "突出，使已有差别更明显",
+      "en": "make a feature stand out more",
+      "phrase": "accentuate a contrast",
+      "parts": [
+        [
+          "accent",
+          "重音"
+        ],
+        [
+          "uate",
+          "使更加突出"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "downplay",
+        "淡化"
+      ],
+      "example": [
+        "The dark frame accentuates the brightness of the painting.",
+        "深色画框凸显了画作的明亮部分。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "highlight",
+      "ipa": "ˈhaɪˌlaɪt",
+      "zh": "标出最值得注意的信息",
+      "en": "draw particular attention to",
+      "phrase": "highlight a finding",
+      "parts": [
+        [
+          "high",
+          "突出"
+        ],
+        [
+          "light",
+          "光"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "downplay",
+        "淡化"
+      ],
+      "example": [
+        "The appendix highlights three exceptions.",
+        "附录重点指出了三个例外。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "foreground",
+      "ipa": "ˈfɔrˌɡraʊnd",
+      "zh": "突出，主动把某一主题放到中心位置",
+      "en": "give a topic central prominence",
+      "phrase": "foreground a neglected issue",
+      "parts": [
+        [
+          "fore",
+          "前方"
+        ],
+        [
+          "ground",
+          "场地"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "background",
+        "置于次要位置"
+      ],
+      "example": [
+        "The novel foregrounds the lives of servants.",
+        "这部小说着重刻画仆人们的生活。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "underscore",
+  "distinction": "underscore 强调重要性，highlight 把信息标出来让人注意，accentuate 使差异更明显，foreground 把某个角度放在中心。"
+}

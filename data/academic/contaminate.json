@@ -1,0 +1,163 @@
+{
+  "category": "学术",
+  "topic": "混入扭曲",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "contaminate",
+      "ipa": "kənˈtæməˌneɪt",
+      "zh": "污染，混入外来因素使样本不纯",
+      "en": "introduce an unwanted element that impairs purity",
+      "phrase": "contaminate a sample",
+      "parts": [
+        [
+          "contamin",
+          "接触或沾染"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "purify",
+        "净化"
+      ],
+      "example": [
+        "The factory waste contaminated the river, killing thousands of fish.",
+        "工厂废水污染了河流，导致数千条鱼死亡。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "taint",
+      "ipa": "ˈteɪnt",
+      "zh": "玷污，常指使证据或声誉受到怀疑",
+      "en": "damage purity or credibility",
+      "phrase": "taint the evidence",
+      "parts": [
+        [
+          "taint",
+          "古法语源·沾染"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "cleanse",
+        "清除污点"
+      ],
+      "example": [
+        "One leading question can taint the evidence.",
+        "一个诱导性问题就可能损害证据的可信度。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "adulterate",
+      "ipa": "əˈdəltɝˌeɪt",
+      "zh": "掺假，掺入劣质成分降低品质",
+      "en": "reduce quality by mixing in inferior material",
+      "phrase": "adulterate a product",
+      "parts": [
+        [
+          "adulter",
+          "掺假的"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "purify",
+        "净化"
+      ],
+      "example": [
+        "It is illegal to adulterate food with harmful substances.",
+        "在食品中掺入有害物质是违法的。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "corrupt",
+      "ipa": "kɝˈəpt",
+      "zh": "损坏，使数据失真或道德败坏",
+      "en": "damage the integrity of something",
+      "phrase": "corrupt a file",
+      "parts": [
+        [
+          "cor",
+          "共同"
+        ],
+        [
+          "rupt",
+          "破坏"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "restore",
+        "修复受损内容"
+      ],
+      "example": [
+        "A faulty transfer can corrupt the file.",
+        "传输故障可能损坏文件。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "additional": [
+        [
+          "damage",
+          "泛指造成损伤，不限于破坏内部完整性",
+          "damage a record"
+        ]
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "pollute",
+      "ipa": "pəˈlut",
+      "zh": "污染，常指自然环境受到有害物质侵害",
+      "en": "make an environment harmful or unclean",
+      "phrase": "pollute a river",
+      "parts": [
+        [
+          "pol",
+          "加强"
+        ],
+        [
+          "lute",
+          "弄脏"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "purify",
+        "净化"
+      ],
+      "example": [
+        "Factories must not pollute rivers with chemical waste.",
+        "工厂不得用化学废物污染河流。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "contaminate",
+  "distinction": "水体受污染用 pollute 或 contaminate，食品被故意掺杂用 adulterate，名声被玷污常用 taint。"
+}

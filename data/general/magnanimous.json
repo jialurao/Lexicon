@@ -1,0 +1,147 @@
+{
+  "category": "通识",
+  "topic": "宽厚待人",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "magnanimous",
+      "ipa": "mæɡˈnænɪməs",
+      "zh": "宽宏大量，尤其善待手下败将",
+      "en": "generous toward a rival or defeated opponent",
+      "phrase": "magnanimous in victory",
+      "parts": [
+        [
+          "magn",
+          "大"
+        ],
+        [
+          "anim",
+          "心灵"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "拉丁语 magnus（大）+ animus（心灵、精神），即胸襟宽广。",
+      "contrast": [
+        "vindictive",
+        "报复心重的"
+      ],
+      "example": [
+        "She was magnanimous toward her former critics.",
+        "她对曾经的批评者宽宏大量。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "petty",
+          "心胸狭窄的"
+        ]
+      ]
+    },
+    {
+      "word": "gracious",
+      "ipa": "ˈɡreɪʃəs",
+      "zh": "体面和善，在得失面前仍有风度",
+      "en": "courteous and kind even under strain",
+      "phrase": "gracious in defeat",
+      "parts": [
+        [
+          "grac",
+          "恩惠或优雅"
+        ],
+        [
+          "ious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "rude",
+        "粗鲁的"
+      ],
+      "example": [
+        "She gave a gracious smile to the nervous newcomer.",
+        "她向紧张的新人报以亲切的微笑。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "forbearing",
+      "ipa": "fɔrˈberɪŋ",
+      "zh": "克制宽容，受冒犯也不计较",
+      "en": "patient and restrained when provoked",
+      "phrase": "a forbearing attitude",
+      "parts": [
+        [
+          "for",
+          "克制"
+        ],
+        [
+          "bear",
+          "忍受"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "impatient",
+        "不耐烦的"
+      ],
+      "example": [
+        "Our host was remarkably forbearing about the delay.",
+        "对于这次延误，主人表现得格外宽容。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "lenient",
+      "ipa": "ˈliniənt",
+      "zh": "宽大，惩罚比通常标准轻",
+      "en": "mild in punishment or enforcement",
+      "phrase": "a lenient sentence",
+      "parts": [
+        [
+          "len",
+          "温柔"
+        ],
+        [
+          "ient",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "strict",
+        "严格的"
+      ],
+      "example": [
+        "The teacher was lenient with the students who missed the deadline.",
+        "这位老师对逾期未交作业的学生很宽容。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "magnanimous",
+  "distinction": "胜者善待对手用 magnanimous，主人待客周到用 gracious，处罚从宽用 lenient。"
+}

@@ -1,0 +1,178 @@
+{
+  "category": "通识",
+  "topic": "变化无常",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "capricious",
+      "ipa": "kəˈprɪʃəs",
+      "zh": "任性，决定常随一时兴起而变",
+      "en": "given to sudden unpredictable changes",
+      "phrase": "a capricious ruler",
+      "parts": [
+        [
+          "capriccio",
+          "意大利语·突发奇想"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "经法语 caprice、意大利语 capriccio（突发奇想），更早词源存在争议。",
+      "contrast": [
+        "consistent",
+        "一贯的"
+      ],
+      "example": [
+        "Investors feared capricious changes in the rules.",
+        "投资者担心规则发生反复无常的改变。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "predictable",
+          "可预测的"
+        ]
+      ]
+    },
+    {
+      "word": "fickle",
+      "ipa": "ˈfɪkəl",
+      "zh": "易变，强调喜好和忠诚不持久",
+      "en": "liable to change preferences or loyalties",
+      "phrase": "fickle voters",
+      "parts": [
+        [
+          "ficol",
+          "古英语·反复无常的"
+        ]
+      ],
+      "note": "古英语 ficol 已有反复无常之义，现代英语中宜整体记忆。fickleness 在词尾加 -ness 构成名词。",
+      "contrast": [
+        "steadfast",
+        "坚定的"
+      ],
+      "example": [
+        "Public opinion can be remarkably fickle.",
+        "公众舆论可能极其善变。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "constant",
+          "不变的"
+        ]
+      ]
+    },
+    {
+      "word": "mercurial",
+      "ipa": "mɝkˈjʊriəl",
+      "zh": "情绪或性情变换快，常伴机敏",
+      "en": "changing mood or behavior rapidly",
+      "phrase": "a mercurial temperament",
+      "parts": [
+        [
+          "Mercury",
+          "水星或墨丘利神"
+        ],
+        [
+          "ial",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "consistent",
+        "一贯的"
+      ],
+      "example": [
+        "The mercurial artist was known for his sudden shifts in mood and creative style.",
+        "这位性情多变的艺术家以其情绪和创作风格的突然转变而闻名。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "erratic",
+      "ipa": "ɪˈrætɪk",
+      "zh": "不规律，行为或数据难预测",
+      "en": "irregular and unpredictable",
+      "phrase": "erratic performance",
+      "parts": [
+        [
+          "err",
+          "游移"
+        ],
+        [
+          "atic",
+          "有…特点的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "predictable",
+        "可预测的"
+      ],
+      "example": [
+        "The stock market has been erratic this week due to global tensions.",
+        "本周因国际局势紧张，股市波动剧烈。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "volatile",
+      "ipa": "ˈvɑlətəl",
+      "zh": "波动剧烈，金融中常形容价格",
+      "en": "liable to rapid and substantial changes",
+      "phrase": "volatile prices",
+      "parts": [
+        [
+          "vol",
+          "飞"
+        ],
+        [
+          "atile",
+          "能够…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "stable",
+        "稳定的"
+      ],
+      "example": [
+        "Prices became more volatile after the announcement.",
+        "公告发布后，价格波动更剧烈了。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "capricious",
+  "distinction": "capricious 多指决定全凭一时兴起，fickle 常说喜好不定，volatile 多形容市场或局势剧烈波动。"
+}

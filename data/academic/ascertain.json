@@ -1,0 +1,158 @@
+{
+  "category": "学术",
+  "topic": "探明确定",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "ascertain",
+      "ipa": "ˌæsɝˈteɪn",
+      "zh": "查明，通过调查确认具体事实",
+      "en": "find out with certainty",
+      "phrase": "ascertain the cause",
+      "parts": [
+        [
+          "a",
+          "使"
+        ],
+        [
+          "certain",
+          "确定"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obscure",
+        "掩盖"
+      ],
+      "example": [
+        "The detective worked hard to ascertain the truth.",
+        "侦探努力查明了真相。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "discern",
+      "ipa": "dɪˈsɝn",
+      "zh": "辨认，从不明显的迹象中发现规律",
+      "en": "recognize something difficult to perceive",
+      "phrase": "discern a pattern",
+      "parts": [
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "cern",
+          "辨别"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "overlook",
+        "忽略"
+      ],
+      "example": [
+        "It takes practice to discern the subtle flavors in this wine.",
+        "要辨别这款酒的微妙风味需要练习。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "pinpoint",
+      "ipa": "ˈpɪnˌpɔɪnt",
+      "zh": "精确定位，指出确切位置或原因",
+      "en": "identify with precision",
+      "phrase": "pinpoint the source",
+      "parts": [
+        [
+          "pin",
+          "针"
+        ],
+        [
+          "point",
+          "点"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "misidentify",
+        "认错"
+      ],
+      "example": [
+        "The scientist pinpointed the exact gene responsible for the mutation.",
+        "科学家精确定位了导致突变的特定基因。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "detect",
+      "ipa": "dɪˈtɛkt",
+      "zh": "检出，发现此前隐藏或细微的事物",
+      "en": "discover the presence of something",
+      "phrase": "detect a change",
+      "parts": [
+        [
+          "de",
+          "揭开"
+        ],
+        [
+          "tect",
+          "覆盖"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "miss",
+        "未察觉"
+      ],
+      "example": [
+        "The test can detect early signs of cancer.",
+        "该检测能发现癌症的早期迹象。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "uncover",
+      "ipa": "ənˈkəvɝ",
+      "zh": "揭开，通过调查使隐藏事实浮现",
+      "en": "bring a concealed fact to light",
+      "phrase": "uncover evidence",
+      "parts": [
+        [
+          "un",
+          "移除"
+        ],
+        [
+          "cover",
+          "遮盖"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "conceal",
+        "掩盖"
+      ],
+      "example": [
+        "The journalist worked hard to uncover the corruption scandal.",
+        "记者努力揭露这起腐败丑闻。"
+      ],
+      "source": "OE/cet4",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "ascertain",
+  "distinction": "detect 是察觉到有问题，pinpoint 是精确定位问题，ascertain 是查明究竟发生了什么。"
+}

@@ -1,0 +1,138 @@
+{
+  "category": "学术",
+  "topic": "求近似解",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "heuristic",
+      "ipa": "hjʊˈrɪstɪk",
+      "zh": "启发式方法，重实用且不保证最优",
+      "en": "a practical shortcut for finding a solution",
+      "phrase": "a search heuristic",
+      "parts": [
+        [
+          "heur",
+          "发现"
+        ],
+        [
+          "istic",
+          "与方法有关"
+        ]
+      ],
+      "note": "希腊语 heuriskein（发现），与 eureka（我找到了）相关。",
+      "contrast": [
+        "exact algorithm",
+        "精确算法"
+      ],
+      "example": [
+        "The heuristic generates good solutions at low computational cost.",
+        "启发式方法以较低计算成本生成良好解。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "additional": [
+        [
+          "rule of thumb",
+          "经验法则，强调凭经验快速判断，语气更日常",
+          "a practical rule of thumb"
+        ],
+        [
+          "shortcut",
+          "捷径，只表示省步骤，不保证有明确的推理规则",
+          "a mental shortcut"
+        ],
+        [
+          "rough guide",
+          "粗略参照，强调可供估算而非求解程序",
+          "a rough guide to cost"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "approximation",
+      "ipa": "əˌprɑksəˈmeɪʃən",
+      "zh": "近似值或近似法，强调接近目标的程度",
+      "en": "an estimate or representation close to the original",
+      "phrase": "a linear approximation",
+      "parts": [
+        [
+          "ap",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "proxim",
+          "最接近"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "exact value",
+        "精确值"
+      ],
+      "example": [
+        "The formula gives a useful first approximation.",
+        "该公式给出了有用的初步近似值。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "additional": [
+        [
+          "estimate",
+          "估计值，强调从有限信息推算未知量",
+          "a point estimate"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "proxy",
+      "ipa": "ˈprɑksi",
+      "zh": "代理指标，用可观测量代表难测的目标",
+      "en": "a substitute used to measure something indirectly",
+      "phrase": "a proxy for income",
+      "parts": [
+        [
+          "pro",
+          "代替、为了"
+        ],
+        [
+          "curare",
+          "照料、管理"
+        ]
+      ],
+      "note": "由代理人代为打理事务，引申为替代指标。用 X 作为 Y 的代理变量可以写 use X as a proxy for Y。",
+      "contrast": [
+        "direct measure",
+        "直接测量指标"
+      ],
+      "example": [
+        "Nighttime light is an imperfect proxy for economic activity.",
+        "夜间灯光是衡量经济活动的一项不完美的代理指标。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "additional": [
+        [
+          "surrogate",
+          "替代物，常见于以替代终点代表真正关心的结果",
+          "a surrogate measure"
+        ],
+        [
+          "stand-in",
+          "较口语，常指临时代替某人的人",
+          "a temporary stand-in"
+        ]
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "heuristic",
+  "distinction": "用简便规则做判断是 heuristic，求一个接近真值的结果是 approximation，拿可观测量替代目标变量是 proxy。"
+}

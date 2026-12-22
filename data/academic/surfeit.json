@@ -1,0 +1,170 @@
+{
+  "category": "学术",
+  "topic": "数量过多",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "surfeit",
+      "ipa": "ˈsɝfət",
+      "zh": "过量，多到让人厌烦或有害",
+      "en": "an excess beyond what is desirable",
+      "phrase": "a surfeit of choice",
+      "parts": [
+        [
+          "sur",
+          "超过"
+        ],
+        [
+          "feit",
+          "做"
+        ]
+      ],
+      "note": "来自古法语，字面是做得太过。a surfeit of something 常暗示过多反而成了负担。",
+      "contrast": [
+        "shortage",
+        "短缺"
+      ],
+      "example": [
+        "A surfeit of rich food is bad for your health.",
+        "过量食用油腻食物对健康有害。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "glut",
+      "ipa": "ˈɡlət",
+      "zh": "过剩，市场供给远大于需求",
+      "en": "a supply far in excess of demand",
+      "phrase": "an oil glut",
+      "parts": [
+        [
+          "glut",
+          "吞咽或塞满"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "shortage",
+        "短缺"
+      ],
+      "example": [
+        "The market is suffering from a glut of cheap imports.",
+        "市场正遭受廉价进口商品过剩的冲击。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "plethora",
+      "ipa": "ˈplɛθɝə",
+      "zh": "大量，常暗示多得令人无所适从",
+      "en": "a very large or excessive number",
+      "phrase": "a plethora of models",
+      "parts": [
+        [
+          "pleth",
+          "充满"
+        ],
+        [
+          "ora",
+          "希腊语名词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "paucity",
+        "少量"
+      ],
+      "example": [
+        "The report contained a plethora of unnecessary details.",
+        "报告充斥着大量不必要的细节。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "profusion",
+      "ipa": "prəfˈjuʒən",
+      "zh": "大量涌现，强调丰富繁盛",
+      "en": "an abundant outpouring",
+      "phrase": "a profusion of flowers",
+      "parts": [
+        [
+          "pro",
+          "向前"
+        ],
+        [
+          "fus",
+          "倾倒"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "scarcity",
+        "稀少"
+      ],
+      "example": [
+        "A profusion of wildflowers lined the path.",
+        "小径两侧野花繁盛。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "redundancy",
+      "ipa": "rɪˈdəndənsi",
+      "zh": "冗余，超过实际所需的重复",
+      "en": "duplication beyond what is needed",
+      "phrase": "unnecessary redundancy",
+      "parts": [
+        [
+          "red",
+          "回"
+        ],
+        [
+          "und",
+          "波浪"
+        ],
+        [
+          "ancy",
+          "状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "necessity",
+        "必要性"
+      ],
+      "example": [
+        "The system eliminates redundancy to improve efficiency.",
+        "该系统消除冗余以提高效率。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "surfeit",
+  "distinction": "surfeit 多到令人厌倦，glut 常指市场供过于求，profusion 可中性或赞叹地形容数量丰富。"
+}

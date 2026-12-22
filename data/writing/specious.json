@@ -1,0 +1,149 @@
+{
+  "category": "论述",
+  "topic": "论证有误",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "specious",
+      "ipa": "ˈspiːʃəs",
+      "zh": "似是而非，表面可信实际不成立",
+      "en": "seemingly plausible but actually misleading",
+      "phrase": "a specious argument",
+      "parts": [
+        [
+          "speci",
+          "外观"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "拉丁语 speciosus（好看的），来自 species（外观、种类），与 specere（看）相关。",
+      "contrast": [
+        "sound",
+        "论证严密的"
+      ],
+      "example": [
+        "The apparent symmetry rests on a specious analogy.",
+        "表面上的对称性依赖于一个似是而非的类比。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "valid",
+          "有效的"
+        ]
+      ]
+    },
+    {
+      "word": "fallacious",
+      "ipa": "fəˈleɪʃəs",
+      "zh": "有谬误，推理或前提有错",
+      "en": "based on faulty reasoning",
+      "phrase": "a fallacious inference",
+      "parts": [
+        [
+          "fallac",
+          "欺骗"
+        ],
+        [
+          "ious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "拉丁语 fallax（欺骗性的），来自 fallere（欺骗）。",
+      "contrast": [
+        "sound",
+        "论证严密的"
+      ],
+      "example": [
+        "The counterfactual rests on a fallacious premise.",
+        "该反事实建立在一个谬误前提上。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "valid",
+          "有效的"
+        ]
+      ]
+    },
+    {
+      "word": "erroneous",
+      "ipa": "ɛˈroʊniəs",
+      "zh": "错误，结论或事实本身有误",
+      "en": "incorrect in fact or judgment",
+      "phrase": "an erroneous assumption",
+      "parts": [
+        [
+          "err",
+          "偏离"
+        ],
+        [
+          "oneous",
+          "带有…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "correct",
+        "正确的"
+      ],
+      "example": [
+        "The report contained several erroneous conclusions.",
+        "这份报告包含了一些错误的结论。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "misleading",
+      "ipa": "mɪˈslidɪŋ",
+      "zh": "误导，个别陈述即便属实也会让人错会",
+      "en": "likely to produce a false impression",
+      "phrase": "a misleading comparison",
+      "parts": [
+        [
+          "mis",
+          "错误"
+        ],
+        [
+          "lead",
+          "引导"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "accurate",
+        "准确的"
+      ],
+      "example": [
+        "The graph is accurate but visually misleading.",
+        "图中的数据准确，画法却容易误导人。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "specious",
+  "distinction": "specious 是貌似有理，fallacious 指推理有错，erroneous 指结论或细节错误，misleading 指会把人引向误解。"
+}

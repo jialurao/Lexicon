@@ -1,0 +1,133 @@
+{
+  "category": "通识",
+  "topic": "缺少同情",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "callous",
+      "ipa": "ˈkæləs",
+      "zh": "冷酷，对他人痛苦麻木",
+      "en": "insensitive to the suffering of others",
+      "phrase": "callous disregard",
+      "parts": [
+        [
+          "call",
+          "硬皮"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "compassionate",
+        "有同情心的"
+      ],
+      "example": [
+        "His callous disregard for the suffering of others shocked everyone.",
+        "他对他人痛苦的冷漠无视令所有人震惊。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "insensitive",
+      "ipa": "ˌɪnˈsɛnsətɪv",
+      "zh": "不体贴，容易忽略他人感受",
+      "en": "failing to consider other people's feelings",
+      "phrase": "an insensitive remark",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "sens",
+          "感觉"
+        ],
+        [
+          "itive",
+          "有…能力的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "sensitive",
+        "体贴的"
+      ],
+      "example": [
+        "He apologized for an insensitive remark about her family.",
+        "他为自己对她家人欠考虑的评论道歉。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "ruthless",
+      "ipa": "ˈruθləs",
+      "zh": "无情，为达目的不惜伤人",
+      "en": "showing no pity in pursuing an aim",
+      "phrase": "ruthless ambition",
+      "parts": [
+        [
+          "ruth",
+          "怜悯"
+        ],
+        [
+          "less",
+          "没有…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "merciful",
+        "仁慈的"
+      ],
+      "example": [
+        "The dictator was known for his ruthless suppression of dissent.",
+        "这位独裁者以无情镇压异见而闻名。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "pitiless",
+      "ipa": "ˈpɪtiləs",
+      "zh": "毫不怜悯，常见于文学描写",
+      "en": "completely without mercy",
+      "phrase": "a pitiless judge",
+      "parts": [
+        [
+          "pity",
+          "同情"
+        ],
+        [
+          "less",
+          "没有…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "compassionate",
+        "有同情心的"
+      ],
+      "example": [
+        "The pitiless sun beat down on the desert travelers.",
+        "无情的太阳灼烤着沙漠中的旅人。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "callous",
+  "distinction": "insensitive 可因没有察觉而失礼，callous 是对痛苦漠然，ruthless 常表示为实现目标不留情面。"
+}

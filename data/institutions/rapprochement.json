@@ -1,0 +1,134 @@
+{
+  "category": "政经",
+  "topic": "关系改善",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "rapprochement",
+      "ipa": "ˌræˌproʊʃˈmɑn",
+      "zh": "关系回暖，常指长期对立后的外交接近",
+      "en": "a renewal of friendly relations",
+      "phrase": "diplomatic rapprochement",
+      "parts": [
+        [
+          "re",
+          "再次"
+        ],
+        [
+          "approche",
+          "接近"
+        ],
+        [
+          "ment",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "estrangement",
+        "疏远"
+      ],
+      "example": [
+        "The two nations signed a treaty marking a significant rapprochement.",
+        "两国签署条约，标志着关系的重大缓和。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "reconciliation",
+      "ipa": "ˌrɛkənˌsɪliˈeɪʃən",
+      "zh": "和解，修复矛盾或调和分歧",
+      "en": "the restoration of harmony after conflict",
+      "phrase": "national reconciliation",
+      "parts": [
+        [
+          "re",
+          "重新"
+        ],
+        [
+          "concil",
+          "召集或和解"
+        ],
+        [
+          "iation",
+          "行为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "estrangement",
+        "疏远"
+      ],
+      "example": [
+        "The reconciliation between the two nations took decades of diplomacy.",
+        "两国的和解经历了数十年的外交努力。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "détente",
+      "ipa": "deɪˈtɑnt",
+      "zh": "缓和，敌对国家之间紧张度下降",
+      "en": "an easing of political tensions",
+      "phrase": "a period of détente",
+      "parts": [
+        [
+          "dé",
+          "放松或解除"
+        ],
+        [
+          "tente",
+          "拉紧"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "escalation",
+        "局势升级"
+      ],
+      "example": [
+        "Trade talks ushered in a period of détente.",
+        "贸易谈判开启了一段关系缓和期。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "truce",
+      "ipa": "ˈtrus",
+      "zh": "休战，暂时停止争斗的约定",
+      "en": "an agreement to suspend hostilities",
+      "phrase": "a temporary truce",
+      "parts": [
+        [
+          "treow",
+          "古英语·信诺或约定"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "hostilities",
+        "敌对行动"
+      ],
+      "example": [
+        "The two armies agreed to a 24-hour truce to evacuate civilians.",
+        "双方军队同意24小时休战以撤离平民。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "rapprochement",
+  "distinction": "truce 是停战，détente 是紧张缓和，rapprochement 是双方重新接近，reconciliation 才更接近和解。"
+}

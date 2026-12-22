@@ -1,0 +1,139 @@
+{
+  "category": "通识",
+  "topic": "逐渐适应",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "inure",
+      "ipa": "ˌɪnˈjʊr",
+      "zh": "使习惯于艰苦，常用被动接 to",
+      "en": "accustom to something unpleasant",
+      "phrase": "inure oneself to hardship",
+      "parts": [
+        [
+          "in",
+          "使处于"
+        ],
+        [
+          "ure",
+          "使用或习惯"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "sensitize",
+        "使敏感"
+      ],
+      "example": [
+        "Hard training will inure soldiers to combat stress.",
+        "艰苦训练会使士兵适应战斗压力。"
+      ],
+      "source": "OE/toefl",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "acclimate",
+      "ipa": "ˈækləˌmeɪt",
+      "zh": "适应新气候或环境，需一段时间",
+      "en": "adjust to unfamiliar surroundings",
+      "phrase": "acclimate to the altitude",
+      "parts": [
+        [
+          "ac",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "climate",
+          "气候"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disorient",
+        "使无所适从"
+      ],
+      "example": [
+        "It takes time for the plants to acclimate to their new environment after being transplanted.",
+        "植物在移植后需要时间来适应新环境。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "habituate",
+      "ipa": "həˈbɪtʃueɪt",
+      "zh": "使反复接触而习惯，反应逐渐减弱",
+      "en": "make accustomed through repetition",
+      "phrase": "habituate animals to noise",
+      "parts": [
+        [
+          "habit",
+          "习惯"
+        ],
+        [
+          "uate",
+          "使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "sensitize",
+        "使敏感"
+      ],
+      "example": [
+        "It takes time to habituate the animals to the new environment.",
+        "使动物习惯新环境需要时间。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "desensitize",
+      "ipa": "dɪˈsɛnsəˌtaɪz",
+      "zh": "使麻木，降低对刺激的敏感程度",
+      "en": "reduce sensitivity to a stimulus",
+      "phrase": "desensitize viewers to violence",
+      "parts": [
+        [
+          "de",
+          "去除"
+        ],
+        [
+          "sens",
+          "感觉"
+        ],
+        [
+          "itive",
+          "有…能力"
+        ],
+        [
+          "ize",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "sensitize",
+        "使敏感"
+      ],
+      "example": [
+        "Constant alarms can desensitize staff to real warnings.",
+        "频繁报警可能使员工对真正的警报变得麻木。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "inure",
+  "distinction": "inure someone to hardship 突出习惯艰苦，acclimate 强调适应新环境，desensitize 强调反应减弱。"
+}

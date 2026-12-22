@@ -1,0 +1,174 @@
+{
+  "category": "学术",
+  "topic": "概括归纳",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "synthesize",
+      "ipa": "ˈsɪnθəˌsaɪz",
+      "zh": "综合，从多项研究形成整体认识",
+      "en": "combine findings into a coherent whole",
+      "phrase": "synthesize evidence",
+      "parts": [
+        [
+          "syn",
+          "共同"
+        ],
+        [
+          "thes",
+          "放置"
+        ],
+        [
+          "ize",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "analyze",
+        "分解分析"
+      ],
+      "example": [
+        "The review synthesizes findings from twelve studies.",
+        "这篇综述综合了十二项研究的发现。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "distill",
+      "ipa": "dɪˈstɪl",
+      "zh": "提炼，保留复杂内容中的精华",
+      "en": "extract the essential meaning",
+      "phrase": "distill a lesson",
+      "parts": [
+        [
+          "dis",
+          "向下"
+        ],
+        [
+          "still",
+          "滴落"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "elaborate",
+        "详细阐述"
+      ],
+      "example": [
+        "Can you distill the argument into one sentence?",
+        "你能用一句话提炼出这个论点吗？"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "encapsulate",
+      "ipa": "ɛnˈkæpsəˌleɪt",
+      "zh": "概括，用简短表达抓住要点",
+      "en": "capture key features in a compact form",
+      "phrase": "encapsulate an idea",
+      "parts": [
+        [
+          "en",
+          "装入"
+        ],
+        [
+          "capsul",
+          "小容器"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "elaborate",
+        "详细阐述"
+      ],
+      "example": [
+        "The final image encapsulates the theme of the novel.",
+        "最后一个意象概括了小说的主题。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "recapitulate",
+      "ipa": "ˌrikəˈpɪtʃəˌleɪt",
+      "zh": "扼要重述前面的主要内容",
+      "en": "briefly restate the main points",
+      "phrase": "recapitulate the findings",
+      "parts": [
+        [
+          "re",
+          "再次"
+        ],
+        [
+          "capitul",
+          "章节或要点"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "elaborate",
+        "详细阐述"
+      ],
+      "example": [
+        "The professor asked the student to recapitulate the main arguments of the thesis.",
+        "教授要求学生概括论文的主要论点。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "condense",
+      "ipa": "kənˈdɛns",
+      "zh": "压缩篇幅，减少字数与细节",
+      "en": "shorten while preserving essential content",
+      "phrase": "condense a chapter",
+      "parts": [
+        [
+          "con",
+          "一起"
+        ],
+        [
+          "dense",
+          "密集"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "expand",
+        "扩写"
+      ],
+      "example": [
+        "We had to condense the report into two pages.",
+        "我们得把报告压缩到两页。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "synthesize",
+  "distinction": "把多篇研究整合成整体用 synthesize，提炼要点用 distill，简要重述此前内容用 recapitulate。"
+}

@@ -1,0 +1,178 @@
+{
+  "category": "政经",
+  "topic": "补偿付款",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "reimburse",
+      "ipa": "ˌriɪmˈbɝs",
+      "zh": "报销，归还已垫付的钱",
+      "en": "repay an expense already incurred",
+      "phrase": "reimburse travel expenses",
+      "parts": [
+        [
+          "re",
+          "回"
+        ],
+        [
+          "im",
+          "进入"
+        ],
+        [
+          "burse",
+          "钱袋"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "deny reimbursement",
+        "拒绝报销"
+      ],
+      "example": [
+        "The company will reimburse your travel expenses.",
+        "公司会报销你的差旅费用。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "compensate",
+      "ipa": "ˈkɑmpənˌseɪt",
+      "zh": "补偿，弥补损失或支付劳动报酬",
+      "en": "make up for loss or work performed",
+      "phrase": "compensate workers for injuries",
+      "parts": [
+        [
+          "com",
+          "共同"
+        ],
+        [
+          "pens",
+          "称量"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "withhold",
+        "扣留"
+      ],
+      "example": [
+        "The company will compensate employees for overtime work.",
+        "公司会补偿员工的加班时间。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "indemnify",
+      "ipa": "ˌɪnˈdɛmnəˌfaɪ",
+      "zh": "赔偿，依约承担特定损失",
+      "en": "protect against or reimburse specified losses",
+      "phrase": "indemnify a client against loss",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "demn",
+          "损害"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "leave uncovered",
+        "不予承保"
+      ],
+      "example": [
+        "The insurance company agreed to indemnify the homeowner for flood damage.",
+        "保险公司同意为房主的洪水损失提供赔偿。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "remunerate",
+      "ipa": "rɪmˌjunɝˈeɪt",
+      "zh": "酬劳，正式表示为工作付费",
+      "en": "pay someone for services rendered",
+      "phrase": "remunerate employees",
+      "parts": [
+        [
+          "re",
+          "回"
+        ],
+        [
+          "muner",
+          "酬劳"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "withhold pay",
+        "扣发报酬"
+      ],
+      "example": [
+        "The company remunerates its employees with competitive salaries and bonuses.",
+        "该公司以具有竞争力的薪资和奖金酬劳员工。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "refund",
+      "ipa": "rɪˈfʌnd",
+      "zh": "退款，退回之前收取的费用",
+      "en": "return money previously paid",
+      "phrase": "refund the fee",
+      "parts": [
+        [
+          "re",
+          "回"
+        ],
+        [
+          "fund",
+          "倾注"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "charge",
+        "收费"
+      ],
+      "example": [
+        "The store promised to refund the full amount if the product was defective.",
+        "商店承诺若商品有瑕疵将全额退款。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "reimburse",
+  "distinction": "reimburse 退还垫款，refund 退回买家付的钱，compensate 补偿损失，remunerate 支付劳动报酬。"
+}

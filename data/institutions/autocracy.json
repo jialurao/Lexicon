@@ -1,0 +1,133 @@
+{
+  "category": "政经",
+  "topic": "权力集中",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "autocracy",
+      "ipa": "ɔˈtɑkrəsi",
+      "zh": "独裁，强调一人掌握最高权力",
+      "en": "government by one unrestricted ruler",
+      "phrase": "an absolute autocracy",
+      "parts": [
+        [
+          "auto",
+          "自己"
+        ],
+        [
+          "cracy",
+          "统治"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "democracy",
+        "民主制"
+      ],
+      "example": [
+        "The revolution aimed to overthrow the autocracy and establish a democracy.",
+        "这场革命旨在推翻专制政权，建立民主制度。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "oligarchy",
+      "ipa": "ˈɑləˌɡɑrki",
+      "zh": "寡头政治，少数人掌握权力",
+      "en": "rule by a small group",
+      "phrase": "a ruling oligarchy",
+      "parts": [
+        [
+          "olig",
+          "少数"
+        ],
+        [
+          "archy",
+          "统治"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "democracy",
+        "民主制"
+      ],
+      "example": [
+        "The country was ruled by an oligarchy of wealthy families.",
+        "这个国家曾由富有的家族寡头集团统治。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "tyranny",
+      "ipa": "ˈtɪrəni",
+      "zh": "暴政，强调统治残酷不公",
+      "en": "cruel and oppressive rule",
+      "phrase": "resist tyranny",
+      "parts": [
+        [
+          "tyrann",
+          "僭主"
+        ],
+        [
+          "y",
+          "名词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "democracy",
+        "民主制"
+      ],
+      "example": [
+        "The people rebelled against the king's tyranny.",
+        "民众反抗国王的暴政。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "despotism",
+      "ipa": "ˈdɛspəˌtɪzəm",
+      "zh": "专制，权力缺乏制度性限制",
+      "en": "the exercise of absolute power",
+      "phrase": "enlightened despotism",
+      "parts": [
+        [
+          "despot",
+          "专制统治者"
+        ],
+        [
+          "ism",
+          "制度、思想或做法"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "democracy",
+        "民主制"
+      ],
+      "example": [
+        "The revolution aimed to overthrow the king's despotism.",
+        "这场革命旨在推翻国王的专制统治。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "autocracy",
+  "distinction": "autocracy 与 oligarchy 区分权力由一人还是少数人掌握，tyranny 和 despotism 更强调权力滥用。"
+}

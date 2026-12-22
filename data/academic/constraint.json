@@ -1,0 +1,169 @@
+{
+  "category": "学术",
+  "topic": "约束与限度",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "constraint",
+      "ipa": "kənˈstreɪnt",
+      "zh": "约束，限制可行选择的条件",
+      "en": "a limit on available choices",
+      "phrase": "a budget constraint",
+      "parts": [
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "straint",
+          "收紧"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "freedom",
+        "自由"
+      ],
+      "example": [
+        "The design must comply with budget constraints.",
+        "设计必须符合预算限制。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "restriction",
+      "ipa": "riˈstrɪkʃən",
+      "zh": "限制，常来自外部规则",
+      "en": "a rule limiting what is allowed",
+      "phrase": "a trade restriction",
+      "parts": [
+        [
+          "re",
+          "向后"
+        ],
+        [
+          "strict",
+          "束紧"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "freedom",
+        "自由"
+      ],
+      "example": [
+        "The government imposed travel restrictions during the pandemic.",
+        "疫情期间政府实施了旅行限制。"
+      ],
+      "source": "OE/cet4",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "limitation",
+      "ipa": "ˌlɪmɪˈteɪʃən",
+      "zh": "局限，某种方法本身能力有限",
+      "en": "a boundary on what can be achieved",
+      "phrase": "a methodological limitation",
+      "parts": [
+        [
+          "limit",
+          "边界"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "freedom",
+        "自由"
+      ],
+      "example": [
+        "The study has several limitations due to its small sample size.",
+        "这项研究因样本量小而存在若干局限性。"
+      ],
+      "source": "OE/cet6",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "impediment",
+      "ipa": "ˌɪmˈpɛdəmənt",
+      "zh": "障碍，阻碍实现目标的具体因素",
+      "en": "an obstacle to progress",
+      "phrase": "an impediment to growth",
+      "parts": [
+        [
+          "im",
+          "缠住"
+        ],
+        [
+          "ped",
+          "脚"
+        ],
+        [
+          "iment",
+          "结果"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "aid",
+        "助力"
+      ],
+      "example": [
+        "Lack of funding became a major impediment to the project.",
+        "资金短缺成为该项目的主要障碍。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "bottleneck",
+      "ipa": "ˈbɑtəlˌnɛk",
+      "zh": "瓶颈，决定整体上限的最窄环节",
+      "en": "a stage restricting overall capacity",
+      "phrase": "a supply bottleneck",
+      "parts": [
+        [
+          "bottle",
+          "瓶"
+        ],
+        [
+          "neck",
+          "颈"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "spare capacity",
+        "富余产能"
+      ],
+      "example": [
+        "The narrow road became a bottleneck during rush hour.",
+        "高峰时段，这条狭窄的道路成了瓶颈。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "constraint",
+  "distinction": "constraint 限定可行范围，impediment 阻碍推进，bottleneck 特指限制整个流程速度的环节。"
+}

@@ -1,0 +1,178 @@
+{
+  "category": "学术",
+  "topic": "持续不断",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "incessant",
+      "ipa": "ˌɪnˈsɛsənt",
+      "zh": "不停，常含受打扰的烦躁",
+      "en": "continuing without pause",
+      "phrase": "incessant noise",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "cess",
+          "停止"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "intermittent",
+        "间歇的"
+      ],
+      "example": [
+        "The incessant rain caused flooding in the village.",
+        "持续的降雨导致村庄洪水泛滥。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "perpetual",
+      "ipa": "pɝˈpɛtʃuəl",
+      "zh": "永续，强调似乎永不终结",
+      "en": "continuing indefinitely",
+      "phrase": "perpetual motion",
+      "parts": [
+        [
+          "per",
+          "始终"
+        ],
+        [
+          "pet",
+          "趋向"
+        ],
+        [
+          "ual",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "temporary",
+        "暂时的"
+      ],
+      "example": [
+        "The waterfall creates a perpetual mist in the valley.",
+        "瀑布在山谷中形成永不停歇的水雾。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "perennial",
+      "ipa": "pɝˈɛniəl",
+      "zh": "常年或年年重现，常说老问题",
+      "en": "lasting or recurring over many years",
+      "phrase": "a perennial problem",
+      "parts": [
+        [
+          "per",
+          "贯穿"
+        ],
+        [
+          "enn",
+          "年"
+        ],
+        [
+          "ial",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "short-lived",
+        "短暂的"
+      ],
+      "example": [
+        "Funding remains a perennial concern.",
+        "资金始终是个老问题。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "chronic",
+      "ipa": "ˈkrɑnɪk",
+      "zh": "慢性，问题积久难除",
+      "en": "persisting over a long period",
+      "phrase": "a chronic shortage",
+      "parts": [
+        [
+          "chron",
+          "时间"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "acute",
+        "急性的（病程）"
+      ],
+      "example": [
+        "She suffers from chronic back pain.",
+        "她患有慢性背痛。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "relentless",
+      "ipa": "rɪˈlɛntlɪs",
+      "zh": "持续猛烈，势头毫不减缓",
+      "en": "continuing without easing",
+      "phrase": "relentless pressure",
+      "parts": [
+        [
+          "relent",
+          "减弱或心软"
+        ],
+        [
+          "less",
+          "没有…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "intermittent",
+        "时断时续的"
+      ],
+      "example": [
+        "The relentless rain caused severe flooding.",
+        "持续的暴雨引发了严重洪灾。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "incessant",
+  "distinction": "incessant 强调几乎没有停顿，perennial 可以年年重现，chronic 强调问题长期存在。"
+}

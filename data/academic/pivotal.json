@@ -1,0 +1,168 @@
+{
+  "category": "学术",
+  "topic": "核心紧要",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "pivotal",
+      "ipa": "ˈpɪvətəl",
+      "zh": "关键，决定后续方向或转折",
+      "en": "crucial in determining a course of events",
+      "phrase": "a pivotal role",
+      "parts": [
+        [
+          "pivot",
+          "支点"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "peripheral",
+        "边缘的"
+      ],
+      "example": [
+        "The invention of the printing press was pivotal in spreading knowledge.",
+        "印刷术的发明对知识传播至关重要。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "paramount",
+      "ipa": "ˈpɛrəˌmaʊnt",
+      "zh": "至高，在多重考虑中排第一",
+      "en": "more important than any other consideration",
+      "phrase": "of paramount importance",
+      "parts": [
+        [
+          "par",
+          "经由或到"
+        ],
+        [
+          "mount",
+          "上方"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "secondary",
+        "次要的"
+      ],
+      "example": [
+        "Safety is of paramount importance in this experiment.",
+        "本次实验中，安全至关重要。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "integral",
+      "ipa": "ˈɪnəɡrəl",
+      "zh": "不可或缺，缺之整体便不完整",
+      "en": "necessary to make a whole complete",
+      "phrase": "an integral part",
+      "parts": [
+        [
+          "integr",
+          "完整"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "incidental",
+        "附带的"
+      ],
+      "example": [
+        "Teamwork is an integral part of this project.",
+        "团队合作是本项目的核心部分。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "indispensable",
+      "ipa": "ˌɪndɪˈspɛnsəbəl",
+      "zh": "必不可少，强调没有它就办不成",
+      "en": "absolutely necessary for a purpose",
+      "phrase": "an indispensable tool",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "pens",
+          "分配"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dispensable",
+        "可有可无的"
+      ],
+      "example": [
+        "Clean water is indispensable for human survival.",
+        "清洁的水是人类生存的必需品。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "seminal",
+      "ipa": "ˈsɛmənəl",
+      "zh": "开创性，催生许多后续研究",
+      "en": "strongly influencing later developments",
+      "phrase": "a seminal paper",
+      "parts": [
+        [
+          "semin",
+          "种子"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "derivative",
+        "缺乏原创性的"
+      ],
+      "example": [
+        "His seminal work on quantum theory revolutionized physics.",
+        "他的量子理论开创性研究彻底改变了物理学。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "pivotal",
+  "distinction": "pivotal 暗示左右结局，paramount 强调优先级最高，seminal 指对后来发展有开创性影响。"
+}

@@ -1,0 +1,180 @@
+{
+  "category": "通识",
+  "topic": "平淡普通",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "prosaic",
+      "ipa": "proʊˈzeɪɪk",
+      "zh": "平淡实际，缺少想象或诗意",
+      "en": "ordinary and lacking imaginative appeal",
+      "phrase": "a prosaic explanation",
+      "parts": [
+        [
+          "pros",
+          "散文"
+        ],
+        [
+          "aic",
+          "形容词尾"
+        ]
+      ],
+      "note": "源于 prose（散文），来自拉丁语 prosa（直行的、平铺直叙的表达）。",
+      "contrast": [
+        "poetic",
+        "有诗意的"
+      ],
+      "example": [
+        "The explanation was more prosaic than anyone had expected.",
+        "解释比任何人预想的都更平淡。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "imaginative",
+          "富有想象力的"
+        ]
+      ]
+    },
+    {
+      "word": "mundane",
+      "ipa": "mənˈdeɪn",
+      "zh": "平凡琐碎，多指日常事务",
+      "en": "ordinary and often dull",
+      "phrase": "mundane chores",
+      "parts": [
+        [
+          "mund",
+          "世界"
+        ],
+        [
+          "ane",
+          "属于…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "extraordinary",
+        "非凡的"
+      ],
+      "example": [
+        "His job involved mundane tasks like filing papers and answering emails.",
+        "他的工作涉及诸如整理文件和回复邮件之类的平凡任务。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "banal",
+      "ipa": "bəˈnɑl",
+      "zh": "陈腐，因反复出现而毫无新意",
+      "en": "boring through overuse or familiarity",
+      "phrase": "a banal observation",
+      "parts": [
+        [
+          "ban",
+          "领主规定众人共用设施的权力"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "original",
+        "有新意的"
+      ],
+      "example": [
+        "The movie's plot was so banal that I predicted every twist.",
+        "这部电影的情节老套到我能猜到每一个转折。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "pedestrian",
+      "ipa": "pəˈdɛstriən",
+      "zh": "平庸乏味，常批评文章和表演",
+      "en": "dull and uninspired",
+      "phrase": "pedestrian prose",
+      "parts": [
+        [
+          "ped",
+          "脚"
+        ],
+        [
+          "estr",
+          "行走的"
+        ],
+        [
+          "ian",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "imaginative",
+        "富于想象的"
+      ],
+      "example": [
+        "The plot is clever, but the prose is pedestrian.",
+        "情节巧妙，文笔却平庸。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "humdrum",
+      "ipa": "ˈhəmˌdrəm",
+      "zh": "单调乏味，突出每天重复",
+      "en": "lacking variety or excitement",
+      "phrase": "a humdrum routine",
+      "parts": [
+        [
+          "hum",
+          "单调嗡声"
+        ],
+        [
+          "drum",
+          "鼓声"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "extraordinary",
+        "非凡的"
+      ],
+      "example": [
+        "He grew tired of his humdrum routine and yearned for adventure.",
+        "他厌倦了自己单调的日常，渴望冒险。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "prosaic",
+  "distinction": "prosaic 与 mundane 可指缺乏想象力或日常琐事，banal 批评陈词滥调，humdrum 强调生活一成不变。"
+}

@@ -1,0 +1,176 @@
+{
+  "category": "学术",
+  "topic": "相似对应",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "analogy",
+      "ipa": "əˈnælədʒi",
+      "zh": "类比，通过一种关系解释另一种",
+      "en": "a comparison based on structural similarity",
+      "phrase": "draw an analogy",
+      "parts": [
+        [
+          "ana",
+          "按比例"
+        ],
+        [
+          "log",
+          "比例或道理"
+        ],
+        [
+          "y",
+          "名词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "contrast",
+        "差异"
+      ],
+      "example": [
+        "She drew an analogy between the human heart and a pump.",
+        "她将人类心脏比作泵。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "parallel",
+      "ipa": "ˈpɛrəˌlɛl",
+      "zh": "相似之处，两个发展过程可并观",
+      "en": "a close similarity between separate cases",
+      "phrase": "a historical parallel",
+      "parts": [
+        [
+          "para",
+          "旁边"
+        ],
+        [
+          "allel",
+          "彼此"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "contrast",
+        "差异"
+      ],
+      "example": [
+        "She drew a parallel between the two banking crises.",
+        "她指出了两次银行危机之间的相似之处。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "affinity",
+      "ipa": "əˈfɪnəti",
+      "zh": "亲近或相似，常暗示内在联系",
+      "en": "a natural similarity or attraction",
+      "phrase": "a close affinity",
+      "parts": [
+        [
+          "af",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "fin",
+          "边界或邻接"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "aversion",
+        "反感"
+      ],
+      "example": [
+        "The enzyme shows a strong affinity for certain proteins.",
+        "这种酶对特定蛋白质表现出强亲和力。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "resemblance",
+      "ipa": "riˈzɛmbləns",
+      "zh": "相像，多说外观或特征相似",
+      "en": "a likeness in appearance or features",
+      "phrase": "a striking resemblance",
+      "parts": [
+        [
+          "re",
+          "加强"
+        ],
+        [
+          "sembl",
+          "相似"
+        ],
+        [
+          "ance",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dissimilarity",
+        "相异"
+      ],
+      "example": [
+        "The resemblance between the twins is striking.",
+        "这对双胞胎的相似度惊人。"
+      ],
+      "source": "OE/cet6",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "correspondence",
+      "ipa": "ˌkɔrəˈspɑndəns",
+      "zh": "对应，各部分之间可以匹配",
+      "en": "a close match between elements",
+      "phrase": "a one-to-one correspondence",
+      "parts": [
+        [
+          "cor",
+          "con- 的同化形式，表示共同或加强"
+        ],
+        [
+          "respond",
+          "回应"
+        ],
+        [
+          "ence",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "mismatch",
+        "不匹配"
+      ],
+      "example": [
+        "We find little correspondence between pay and performance.",
+        "我们发现薪酬和业绩之间几乎没有对应关系。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "analogy",
+  "distinction": "用一个现象解释另一个用 analogy。只指出两段历史发展相似时用 parallel，强调外在相像则用 resemblance。"
+}

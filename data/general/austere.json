@@ -1,0 +1,161 @@
+{
+  "category": "通识",
+  "topic": "简朴克制",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "austere",
+      "ipa": "ɔˈstɪr",
+      "zh": "简朴严肃，少装饰或享受",
+      "en": "severely plain and restrained",
+      "phrase": "an austere interior",
+      "parts": [
+        [
+          "austeros",
+          "希腊语·干涩严峻"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "luxurious",
+        "奢华的"
+      ],
+      "example": [
+        "The monk lived in an austere cell with only a wooden bed.",
+        "这位僧人住在只有一张木床的简朴小屋里。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "spartan",
+      "ipa": "ˈspɑrtən",
+      "zh": "清苦，条件简陋且重纪律",
+      "en": "extremely simple and lacking comfort",
+      "phrase": "spartan quarters",
+      "parts": [
+        [
+          "Sparta",
+          "斯巴达"
+        ],
+        [
+          "an",
+          "与…有关"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "luxurious",
+        "奢华的"
+      ],
+      "example": [
+        "The monk lived a spartan life with only a bed and a desk.",
+        "这位僧侣过着极其简朴的生活，只有一张床和一张书桌。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "ascetic",
+      "ipa": "əˈsɛtɪk",
+      "zh": "苦行，出于信念主动克制欲望",
+      "en": "practicing rigorous self-denial",
+      "phrase": "an ascetic life",
+      "parts": [
+        [
+          "ask",
+          "练习或修行"
+        ],
+        [
+          "etic",
+          "形容词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "self-indulgent",
+        "放纵自己的"
+      ],
+      "example": [
+        "The ascetic monk lived in a cave with only a wooden bowl.",
+        "这位苦行僧仅靠一只木碗生活在洞穴中。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "unadorned",
+      "ipa": "ˌənəˈdɔrnd",
+      "zh": "朴素，无额外装饰或修辞",
+      "en": "without embellishment",
+      "phrase": "unadorned prose",
+      "parts": [
+        [
+          "un",
+          "否定，表示不、无"
+        ],
+        [
+          "adorn",
+          "装饰"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "ornate",
+        "装饰繁复的"
+      ],
+      "example": [
+        "His unadorned prose suits the subject.",
+        "他朴实的文风很适合这个题材。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "bare",
+      "ipa": "ˈbɛr",
+      "zh": "简陋，只剩最基本的内容",
+      "en": "having only essentials",
+      "phrase": "the bare minimum",
+      "parts": [
+        [
+          "bare",
+          "无遮盖的"
+        ]
+      ],
+      "note": "原义为没有覆盖，抽象用法强调去掉多余部分之后只剩下最基本的内容。",
+      "contrast": [
+        "covered",
+        "有遮盖的"
+      ],
+      "example": [
+        "The report gives only the bare facts.",
+        "报告只陈述了最基本的事实。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "austere",
+  "distinction": "austere 可以描述严峻或极简的风格，spartan 强调生活条件简朴，ascetic 有主动克制欲望的意味。"
+}

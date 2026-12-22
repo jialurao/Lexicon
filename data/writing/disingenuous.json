@@ -1,0 +1,148 @@
+{
+  "category": "论述",
+  "topic": "误导与偏见",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "disingenuous",
+      "ipa": "dɪsɪnˈdʒɛnjuəs",
+      "zh": "不坦率，明知内情却装作不知",
+      "en": "pretending to know less than one does",
+      "phrase": "a disingenuous objection",
+      "parts": [
+        [
+          "dis",
+          "否定"
+        ],
+        [
+          "ingenu",
+          "自由出生的，引申为坦率"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "sincere",
+        "真诚的"
+      ],
+      "example": [
+        "It would be disingenuous to pretend we had no warning.",
+        "明明事先收到过警告，却装作毫不知情，未免不够坦率。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "deceptive",
+      "ipa": "dɪˈsɛptɪv",
+      "zh": "欺骗性，外观使人误判",
+      "en": "likely to create a false impression",
+      "phrase": "a deceptive appearance",
+      "parts": [
+        [
+          "de",
+          "偏离"
+        ],
+        [
+          "cept",
+          "引诱"
+        ],
+        [
+          "ive",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "truthful",
+        "真实的"
+      ],
+      "example": [
+        "The calm surface of the lake was deceptive; strong currents lurked beneath.",
+        "湖面平静的表象具有欺骗性，水下暗流汹涌。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "hypocritical",
+      "ipa": "ˌhɪpəˈkrɪtɪkəl",
+      "zh": "虚伪，实际行为与宣称的道德标准不符",
+      "en": "professing standards one does not follow",
+      "phrase": "a hypocritical stance",
+      "parts": [
+        [
+          "hypo",
+          "在下"
+        ],
+        [
+          "crit",
+          "判断或扮演"
+        ],
+        [
+          "ical",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "genuine",
+        "真诚的"
+      ],
+      "example": [
+        "His hypocritical praise masked his true envy.",
+        "他虚伪的赞美掩盖了真实的嫉妒。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "sanctimonious",
+      "ipa": "ˌsæŋktəˈmoʊniəs",
+      "zh": "假正经，故作道德上高人一等",
+      "en": "making a show of moral superiority",
+      "phrase": "a sanctimonious lecture",
+      "parts": [
+        [
+          "sanct",
+          "神圣"
+        ],
+        [
+          "mony",
+          "状态"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "sincere",
+        "真诚的"
+      ],
+      "example": [
+        "The sanctimonious preacher often judged others while ignoring his own flaws.",
+        "那位道貌岸然的传教士常常评判他人，却忽视自己的缺点。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "disingenuous",
+  "distinction": "disingenuous 常是假装不知情，hypocritical 是言行不一，sanctimonious 则故作道德高尚。"
+}

@@ -1,0 +1,198 @@
+{
+  "category": "学术",
+  "topic": "使之发生",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "engender",
+      "ipa": "ɛnˈdʒɛndɝ",
+      "zh": "引发，多指情绪或社会现象",
+      "en": "cause a feeling or condition to arise",
+      "phrase": "engender trust",
+      "parts": [
+        [
+          "en",
+          "使"
+        ],
+        [
+          "gender",
+          "产生"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "stifle",
+        "扼制"
+      ],
+      "example": [
+        "His speech engendered widespread hope among the crowd.",
+        "他的演讲在人群中激起了广泛的希望。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "elicit",
+      "ipa": "ɪˈlɪsɪt",
+      "zh": "引出原本潜在的回答或反应",
+      "en": "draw out a response",
+      "phrase": "elicit a reply",
+      "parts": [
+        [
+          "e",
+          "向外"
+        ],
+        [
+          "lic",
+          "诱引"
+        ],
+        [
+          "it",
+          "动词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "suppress",
+        "抑制"
+      ],
+      "example": [
+        "The lawyer tried to elicit a confession from the witness.",
+        "律师试图从证人那里诱出供词。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "induce",
+      "ipa": "ˌɪnˈdus",
+      "zh": "诱发变化，常强调因果机制",
+      "en": "bring about a state or action",
+      "phrase": "induce investment",
+      "parts": [
+        [
+          "in",
+          "向内"
+        ],
+        [
+          "duce",
+          "引导"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "deter",
+        "阻止"
+      ],
+      "example": [
+        "The doctor decided to induce labor for the safety of the mother.",
+        "医生决定为母亲安全催产。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "precipitate",
+      "ipa": "prɪˈsɪpɪˌteɪt",
+      "zh": "促使危机突然或提前爆发",
+      "en": "cause to happen abruptly",
+      "phrase": "precipitate a crisis",
+      "parts": [
+        [
+          "pre",
+          "向前"
+        ],
+        [
+          "cipit",
+          "头"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "avert",
+        "避免"
+      ],
+      "example": [
+        "The scandal precipitated the collapse of the government.",
+        "这场丑闻加速了政府的垮台。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "trigger",
+      "ipa": "ˈtrɪɡɝ",
+      "zh": "触发，强调启动一连串反应的瞬间",
+      "en": "start a process or reaction",
+      "phrase": "trigger a sell-off",
+      "parts": [
+        [
+          "trigger",
+          "扳机"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "inhibit",
+        "抑制"
+      ],
+      "example": [
+        "The sound of fireworks can trigger anxiety in some war veterans.",
+        "烟花声可能触发部分退伍军人的焦虑。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "foster",
+      "ipa": "ˈfɑstɝ",
+      "zh": "培育，提供长期有利条件",
+      "en": "encourage development over time",
+      "phrase": "foster cooperation",
+      "parts": [
+        [
+          "foster",
+          "养育"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "hinder",
+        "阻碍"
+      ],
+      "example": [
+        "Small classes can foster open discussion.",
+        "小班教学可以促进坦诚讨论。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "engender",
+  "distinction": "elicit a response 是引出反应，trigger a crisis 是触发危机，foster trust 是逐渐培养信任。"
+}

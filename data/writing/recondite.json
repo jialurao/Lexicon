@@ -1,0 +1,194 @@
+{
+  "category": "论述",
+  "topic": "深奥难懂",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "recondite",
+      "ipa": "ˈrekəndaɪt",
+      "zh": "冷僻深奥，需要专门知识",
+      "en": "little known and hard to understand",
+      "phrase": "a recondite topic",
+      "parts": [
+        [
+          "re",
+          "向后"
+        ],
+        [
+          "cond",
+          "藏起"
+        ],
+        [
+          "ite",
+          "源自分词，构成形容词"
+        ]
+      ],
+      "note": "拉丁语 recondere（藏起来）：re-（向后）+ condere（储存、隐藏）。",
+      "contrast": [
+        "accessible",
+        "平易易懂的"
+      ],
+      "example": [
+        "The monograph explores a recondite distinction in legal theory.",
+        "该专著探索法律理论中一个深奥的区分。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "familiar",
+          "熟悉的"
+        ]
+      ]
+    },
+    {
+      "word": "abstruse",
+      "ipa": "əbˈstruːs",
+      "zh": "深奥，抽象推理本身很难理解",
+      "en": "difficult to grasp because of complexity",
+      "phrase": "an abstruse proof",
+      "parts": [
+        [
+          "abs",
+          "远离"
+        ],
+        [
+          "trus",
+          "推入或藏起"
+        ]
+      ],
+      "note": "拉丁语 abstrudere（推藏起来）：abs-（离开）+ trudere（推）。",
+      "contrast": [
+        "straightforward",
+        "简单易懂的"
+      ],
+      "example": [
+        "The argument is technically elegant but rather abstruse.",
+        "论证在技术上优雅，但颇为深奥。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "lucid",
+          "清晰的"
+        ]
+      ]
+    },
+    {
+      "word": "esoteric",
+      "ipa": "ˌesəˈterɪk",
+      "zh": "内行才懂，强调受众范围窄",
+      "en": "understood by a small circle of specialists",
+      "phrase": "esoteric terminology",
+      "parts": [
+        [
+          "eso",
+          "内部"
+        ],
+        [
+          "ter",
+          "表示比较"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "希腊语 esōterikos（内部的），源于 esō（在里面）。",
+      "contrast": [
+        "accessible",
+        "平易易懂的"
+      ],
+      "example": [
+        "The seminar began with an esoteric technical discussion.",
+        "研讨会以一场只有少数内行能理解的技术讨论开始。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "exoteric",
+          "面向公众的"
+        ]
+      ]
+    },
+    {
+      "word": "arcane",
+      "ipa": "ˌɑrˈkeɪn",
+      "zh": "晦秘，往往带古老或神秘色彩",
+      "en": "known or understood by very few",
+      "phrase": "arcane rules",
+      "parts": [
+        [
+          "arc",
+          "箱柜或封存"
+        ],
+        [
+          "ane",
+          "保有…性质"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "accessible",
+        "平易易懂的"
+      ],
+      "example": [
+        "The ancient manuscript contained arcane symbols no one could decipher.",
+        "这份古老手稿中的神秘符号无人能解。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "opaque",
+      "ipa": "oʊˈpeɪk",
+      "zh": "不透明，难看清运作方式或表达内容",
+      "en": "hard to see through or understand",
+      "phrase": "an opaque process",
+      "parts": [
+        [
+          "opacus",
+          "拉丁语·遮光的"
+        ]
+      ],
+      "note": "来自拉丁语 opacus。先说光线透不过去，再说人看不清一个过程如何运作。",
+      "contrast": [
+        "transparent",
+        "清晰透明的"
+      ],
+      "example": [
+        "The committee's selection process remains opaque.",
+        "委员会的遴选过程仍不透明。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "recondite",
+  "distinction": "recondite 指知识冷僻，abstruse 指内容深奥，esoteric 只有圈内人懂，opaque 则可能是表达不清。"
+}

@@ -1,0 +1,172 @@
+{
+  "category": "学术",
+  "topic": "结构复杂",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "intricate",
+      "ipa": "ˈɪntrəkət",
+      "zh": "复杂精细，许多细节交织",
+      "en": "made of many closely connected details",
+      "phrase": "an intricate pattern",
+      "parts": [
+        [
+          "in",
+          "进入"
+        ],
+        [
+          "tric",
+          "纠缠"
+        ],
+        [
+          "ate",
+          "形容词尾，表示具有这种性质"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "simple",
+        "简单的"
+      ],
+      "example": [
+        "The plot of the novel is intricate, with multiple timelines.",
+        "这部小说的情节错综复杂，包含多条时间线。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "convoluted",
+      "ipa": "ˈkɑnvəˌlutəd",
+      "zh": "盘根错节，过于复杂难以跟随",
+      "en": "unnecessarily complicated and hard to follow",
+      "phrase": "a convoluted explanation",
+      "parts": [
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "volut",
+          "卷曲"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "clear",
+        "清晰的"
+      ],
+      "example": [
+        "The explanation was more convoluted than the proof itself.",
+        "这番解释比证明本身还绕。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "tortuous",
+      "ipa": "ˈtɔrtʃəwəs",
+      "zh": "曲折，路径或推理多次转弯",
+      "en": "full of twists and turns",
+      "phrase": "a tortuous route",
+      "parts": [
+        [
+          "tort",
+          "扭转"
+        ],
+        [
+          "uous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "straightforward",
+        "简单明了的"
+      ],
+      "example": [
+        "The road to the mountain village was steep and tortuous.",
+        "通往山村的路陡峭而曲折。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "labyrinthine",
+      "ipa": "ˌlæbɝˈɪnˌθin",
+      "zh": "迷宫般错综，难以找到方向",
+      "en": "as complex and confusing as a maze",
+      "phrase": "a labyrinthine bureaucracy",
+      "parts": [
+        [
+          "labyrinth",
+          "迷宫"
+        ],
+        [
+          "ine",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "straightforward",
+        "简单明了的"
+      ],
+      "example": [
+        "The tax code is so labyrinthine that even specialists disagree.",
+        "税法错综复杂，连专家也意见不一。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "knotty",
+      "ipa": "ˈnɑti",
+      "zh": "棘手，多个难点缠在一起",
+      "en": "difficult to unravel or solve",
+      "phrase": "a knotty problem",
+      "parts": [
+        [
+          "knot",
+          "结"
+        ],
+        [
+          "y",
+          "表示具有某种特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "easy",
+        "容易解决的"
+      ],
+      "example": [
+        "The final chapter tackles a knotty ethical question.",
+        "最后一章处理一个棘手的伦理问题。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "intricate",
+  "distinction": "intricate 可欣赏精密结构，convoluted 常批评思路绕，labyrinthine 让人联想到迷宫般的程序。"
+}

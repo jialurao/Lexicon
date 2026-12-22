@@ -1,0 +1,183 @@
+{
+  "category": "学术",
+  "topic": "推断预测",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "infer",
+      "ipa": "ˌɪnˈfɝ",
+      "zh": "推断，由证据得出未明说的结论",
+      "en": "draw a conclusion from evidence",
+      "phrase": "infer intent",
+      "parts": [
+        [
+          "in",
+          "进入"
+        ],
+        [
+          "fer",
+          "带来"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "observe",
+        "直接观察"
+      ],
+      "example": [
+        "From his silence, I inferred that he disagreed.",
+        "从他的沉默中，我推断他不同意。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "deduce",
+      "ipa": "dɪˈdus",
+      "zh": "演绎，从一般前提推出必然结论",
+      "en": "derive a conclusion logically from premises",
+      "phrase": "deduce a consequence",
+      "parts": [
+        [
+          "de",
+          "从…下来"
+        ],
+        [
+          "duce",
+          "引导"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "induce",
+        "归纳推理"
+      ],
+      "example": [
+        "From the evidence, we can deduce that the suspect was left-handed.",
+        "根据证据，我们可以推断嫌疑人是左撇子。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "extrapolate",
+      "ipa": "ɛkˈstræpəˌleɪt",
+      "zh": "外推，把观察关系延伸到样本范围外",
+      "en": "project beyond observed data",
+      "phrase": "extrapolate from past trends",
+      "parts": [
+        [
+          "extra",
+          "在…之外"
+        ],
+        [
+          "polate",
+          "仿照interpolate的构词，意为据已知点推算"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "interpolate",
+        "内插"
+      ],
+      "example": [
+        "Scientists extrapolate future climate trends from historical data.",
+        "科学家根据历史数据推断未来气候趋势。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "additional": [
+        [
+          "project",
+          "根据假设向未来推算，不限于延长既有趋势",
+          "project future demand"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "surmise",
+      "ipa": "sɝˈmaɪz",
+      "zh": "猜想，凭有限线索判断",
+      "en": "form a view from scant evidence",
+      "phrase": "surmise a motive",
+      "parts": [
+        [
+          "sur",
+          "在上"
+        ],
+        [
+          "mise",
+          "放置"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "know",
+        "确知"
+      ],
+      "example": [
+        "She surmised from his expression that the news was bad.",
+        "她从他的表情推测消息很糟。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "conjecture",
+      "ipa": "kənˈdʒɛkʃɝ",
+      "zh": "推测，提出尚无充分证明的解释",
+      "en": "form a tentative explanation without proof",
+      "phrase": "conjecture that prices will rise",
+      "parts": [
+        [
+          "con",
+          "一起"
+        ],
+        [
+          "ject",
+          "投掷"
+        ],
+        [
+          "ure",
+          "结果"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "establish",
+        "证实"
+      ],
+      "example": [
+        "We can only conjecture why the cities diverged.",
+        "我们只能推测这些城市为何走上不同的发展道路。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "additional": [
+        [
+          "speculate",
+          "更强调在证据有限时设想多种可能",
+          "speculate about motives"
+        ]
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "infer",
+  "distinction": "infer 从证据推断，deduce 按前提演绎，extrapolate 把规律外推到样本外，surmise 则承认证据有限。"
+}

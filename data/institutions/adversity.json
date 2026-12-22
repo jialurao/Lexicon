@@ -1,0 +1,161 @@
+{
+  "category": "政经",
+  "topic": "艰难处境",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "adversity",
+      "ipa": "ædˈvɝsɪˌti",
+      "zh": "逆境，笼统指不利境况",
+      "en": "serious difficulty or misfortune",
+      "phrase": "face adversity",
+      "parts": [
+        [
+          "ad",
+          "朝向"
+        ],
+        [
+          "vers",
+          "转"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "prosperity",
+        "繁荣顺遂"
+      ],
+      "example": [
+        "She showed remarkable resilience in the face of adversity.",
+        "她在逆境中展现出非凡的韧性。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "hardship",
+      "ipa": "ˈhɑrdʃɪp",
+      "zh": "困苦，强调生活中的实际困难",
+      "en": "a condition causing suffering or deprivation",
+      "phrase": "economic hardship",
+      "parts": [
+        [
+          "hard",
+          "艰难"
+        ],
+        [
+          "ship",
+          "处境"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "comfort",
+        "安逸"
+      ],
+      "example": [
+        "The war brought immense hardship to civilians.",
+        "战争给平民带来了巨大的苦难。"
+      ],
+      "source": "OE/cet4",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "privation",
+      "ipa": "praɪˈveɪʃən",
+      "zh": "匮乏，基本物资或舒适条件欠缺",
+      "en": "a lack of essential necessities",
+      "phrase": "material privation",
+      "parts": [
+        [
+          "priv",
+          "剥夺"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "abundance",
+        "富足"
+      ],
+      "example": [
+        "The refugees endured years of privation during the war.",
+        "战争期间，难民们忍受了多年的匮乏。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "tribulation",
+      "ipa": "ˌtrɪbjəˈleɪʃən",
+      "zh": "磨难，语气庄重，常说一连串考验",
+      "en": "a severe trial or source of suffering",
+      "phrase": "trials and tribulations",
+      "parts": [
+        [
+          "tribul",
+          "碾压或磨难"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "prosperity",
+        "繁荣顺遂"
+      ],
+      "example": [
+        "The pandemic brought unprecedented tribulations to small businesses.",
+        "疫情给小企业带来了前所未有的磨难。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "ordeal",
+      "ipa": "ɔrˈdil",
+      "zh": "煎熬，一段具体且痛苦的经历",
+      "en": "a painful or exhausting experience",
+      "phrase": "a long ordeal",
+      "parts": [
+        [
+          "ordael",
+          "古英语·裁决或神判"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "pleasant experience",
+        "愉快的经历"
+      ],
+      "example": [
+        "The marathon was a physical ordeal.",
+        "马拉松是一场体力上的严峻考验。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "adversity",
+  "distinction": "adversity 泛指逆境，privation 指缺少生活必需品，ordeal 强调一段具体的煎熬经历。"
+}

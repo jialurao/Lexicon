@@ -1,0 +1,163 @@
+{
+  "category": "论述",
+  "topic": "透露信息",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "divulge",
+      "ipa": "daɪˈvəldʒ",
+      "zh": "泄露秘密，强调原先不宜公开",
+      "en": "make private information known",
+      "phrase": "divulge a secret",
+      "parts": [
+        [
+          "di",
+          "向外"
+        ],
+        [
+          "vulg",
+          "公众"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "conceal",
+        "隐瞒"
+      ],
+      "example": [
+        "She refused to divulge the source of her information.",
+        "她拒绝透露她的消息来源。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "disclose",
+      "ipa": "dɪˈskloʊz",
+      "zh": "披露，常按规则正式说明",
+      "en": "make previously hidden information available",
+      "phrase": "disclose a conflict",
+      "parts": [
+        [
+          "dis",
+          "去除"
+        ],
+        [
+          "close",
+          "封闭"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "conceal",
+        "隐瞒"
+      ],
+      "example": [
+        "The journalist refused to disclose her sources.",
+        "这名记者拒绝透露她的消息来源。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "reveal",
+      "ipa": "riˈvil",
+      "zh": "揭示，证据可无意间显示真相",
+      "en": "bring a fact to light",
+      "phrase": "reveal a pattern",
+      "parts": [
+        [
+          "re",
+          "移开"
+        ],
+        [
+          "veal",
+          "面纱"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "conceal",
+        "隐瞒"
+      ],
+      "example": [
+        "The documentary reveals the truth behind the event.",
+        "这部纪录片揭示了事件背后的真相。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "betray",
+      "ipa": "bɪˈtreɪ",
+      "zh": "泄露，神态无意中暴露感情",
+      "en": "unintentionally show a hidden feeling",
+      "phrase": "betray anxiety",
+      "parts": [
+        [
+          "be",
+          "加强"
+        ],
+        [
+          "tray",
+          "交付"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "conceal",
+        "隐瞒"
+      ],
+      "example": [
+        "A slight tremor in her voice betrayed her anxiety.",
+        "声音中一丝颤抖透露出她的焦虑。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "unearth",
+      "ipa": "əˈnɝθ",
+      "zh": "发掘，经过查找找到被埋没的事实",
+      "en": "discover something hidden through investigation",
+      "phrase": "unearth records",
+      "parts": [
+        [
+          "un",
+          "从…中取出"
+        ],
+        [
+          "earth",
+          "泥土"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "bury",
+        "埋藏、掩盖"
+      ],
+      "example": [
+        "Archaeologists unearthed a Roman villa beneath the field.",
+        "考古学家在田野下发掘出一座罗马别墅。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "divulge",
+  "distinction": "divulge 常接秘密，disclose 可指依规定披露，betray 能表示无意间流露，unearth 强调费力发掘。"
+}

@@ -1,0 +1,142 @@
+{
+  "category": "论述",
+  "topic": "论点基础",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "premise",
+      "ipa": "ˈprɛmɪs",
+      "zh": "前提，论证从中推出结论",
+      "en": "a proposition used to support a conclusion",
+      "phrase": "a hidden premise",
+      "parts": [
+        [
+          "pre",
+          "在先"
+        ],
+        [
+          "miss",
+          "送出"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "conclusion",
+        "结论"
+      ],
+      "example": [
+        "The argument is based on a false premise.",
+        "这一论点建立在错误的前提上。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "axiom",
+      "ipa": "ˈæksiəm",
+      "zh": "公理，理论体系中不再证明的起点",
+      "en": "a basic proposition accepted without proof",
+      "phrase": "the axiom of choice",
+      "parts": [
+        [
+          "axi",
+          "值得认可"
+        ],
+        [
+          "om",
+          "源自希腊语名词词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "theorem",
+        "需证明的定理"
+      ],
+      "example": [
+        "We take this principle as an axiom.",
+        "我们把这条原则当作公理。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "assumption",
+      "ipa": "əˈsəmpʃən",
+      "zh": "假设，建模时暂且当作成立的条件",
+      "en": "something taken as given for an argument",
+      "phrase": "a simplifying assumption",
+      "parts": [
+        [
+          "as",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "sumpt",
+          "拿取或采用"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "verified fact",
+        "已核实的事实"
+      ],
+      "example": [
+        "The theory is based on a false assumption.",
+        "该理论基于一个错误的假设。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "presumption",
+      "ipa": "priˈzəmpʃən",
+      "zh": "推定，可由相反证据推翻",
+      "en": "a belief accepted until challenged by evidence",
+      "phrase": "a presumption of innocence",
+      "parts": [
+        [
+          "pre",
+          "预先"
+        ],
+        [
+          "sumpt",
+          "取用"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "conclusion",
+        "结论"
+      ],
+      "example": [
+        "His presumption that she would agree angered everyone.",
+        "他擅自假定她会同意，这激怒了所有人。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "premise",
+  "distinction": "premise 是论证出发点，axiom 是体系接受的公理，assumption 是暂且接受的假设，presumption 往往允许反证。"
+}

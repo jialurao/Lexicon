@@ -1,0 +1,147 @@
+{
+  "category": "学术",
+  "topic": "彼此匹配",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "commensurate",
+      "ipa": "kəˈmenʃərət",
+      "zh": "相称，报酬与责任等在分量上匹配",
+      "en": "corresponding in size or degree",
+      "phrase": "commensurate with experience",
+      "parts": [
+        [
+          "com",
+          "共同"
+        ],
+        [
+          "mensur",
+          "衡量"
+        ],
+        [
+          "ate",
+          "形容词尾，表示具有这种性质"
+        ]
+      ],
+      "note": "拉丁语 com-（共同）+ mensurare（衡量），与 measure 同源。",
+      "contrast": [
+        "incommensurate",
+        "不相称的"
+      ],
+      "example": [
+        "Returns should be commensurate with the risk incurred.",
+        "收益应与所承担的风险相称。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "proportionate",
+      "ipa": "prəˈpɔrʃənət",
+      "zh": "成比例的，侧重相对大小或程度",
+      "en": "in an appropriate ratio to something",
+      "phrase": "a proportionate response",
+      "parts": [
+        [
+          "pro",
+          "按照"
+        ],
+        [
+          "portion",
+          "份额"
+        ],
+        [
+          "ate",
+          "表示相应的状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disproportionate",
+        "不相称的"
+      ],
+      "example": [
+        "The penalty should be proportionate to the offense.",
+        "处罚应与过错相称。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "equivalent",
+      "ipa": "ɪˈkwɪvələnt",
+      "zh": "等价，数值、作用或意义相同",
+      "en": "equal in value or effect",
+      "phrase": "an equivalent amount",
+      "parts": [
+        [
+          "equi",
+          "同等"
+        ],
+        [
+          "val",
+          "有价值、有力量"
+        ],
+        [
+          "ent",
+          "形容词结尾，表示具有这种性质"
+        ]
+      ],
+      "note": "比较的是价值、作用或数量是否相当。equivalent to 并不保证组成或外形也一样。",
+      "contrast": [
+        "unequal",
+        "不等的"
+      ],
+      "example": [
+        "The two chemicals are equivalent in potency.",
+        "这两种化学物质的效力是等同的。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "comparable",
+      "ipa": "ˈkɑmpɝəbəl",
+      "zh": "可比，性质足够相近即可比较",
+      "en": "similar enough to permit comparison",
+      "phrase": "comparable cases",
+      "parts": [
+        [
+          "com",
+          "共同"
+        ],
+        [
+          "par",
+          "相等"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "incomparable",
+        "不可比的"
+      ],
+      "example": [
+        "The two experiments yielded comparable results.",
+        "两次实验得出了可比的结果。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "commensurate",
+  "distinction": "报酬与责任相称用 commensurate with，严格按比例变化用 proportionate to，效果相当可用 equivalent。"
+}

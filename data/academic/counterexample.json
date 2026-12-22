@@ -1,0 +1,154 @@
+{
+  "category": "学术",
+  "topic": "理论挑战",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "counterexample",
+      "ipa": "ˌkaʊntərɪɡˈzæmpəl",
+      "zh": "反例，一个实例就能推翻全称命题",
+      "en": "a case disproving a general statement",
+      "phrase": "construct a counterexample",
+      "parts": [
+        [
+          "counter",
+          "相反"
+        ],
+        [
+          "example",
+          "例子"
+        ]
+      ],
+      "note": "counter- 表示反对。在逻辑上只要有一个符合前提、违反结论的实例，全称断言就不能成立。",
+      "contrast": [
+        "supporting example",
+        "支持性例子"
+      ],
+      "example": [
+        "A single counterexample defeats the universal claim.",
+        "举出一个反例就能推翻这个全称命题。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "additional": [
+        [
+          "disconfirming case",
+          "与预测不符的个案，对概率命题未必构成严格反驳",
+          "a disconfirming case"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "anomaly",
+      "ipa": "əˈnɑməli",
+      "zh": "异常，观察到与一般预期不符的现象",
+      "en": "an observation departing from an expected pattern",
+      "phrase": "an empirical anomaly",
+      "parts": [
+        [
+          "an",
+          "否定、缺少"
+        ],
+        [
+          "homal",
+          "均匀、规则"
+        ],
+        [
+          "y",
+          "名词尾，表示状态或现象"
+        ]
+      ],
+      "note": "希腊词干 homal- 在借入过程中不再保留开头的 h。某种现象偏离预期规律，就构成 anomaly。",
+      "contrast": [
+        "regularity",
+        "规律"
+      ],
+      "example": [
+        "The sudden temperature drop was an anomaly in this region.",
+        "此次气温骤降是该地区的异常现象。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "exception",
+      "ipa": "ɪkˈsɛpʃən",
+      "zh": "例外，个别实例不服从一般规则",
+      "en": "a case outside the usual rule",
+      "phrase": "a notable exception",
+      "parts": [
+        [
+          "ex",
+          "向外"
+        ],
+        [
+          "cept",
+          "拿取"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "rule",
+        "一般规则"
+      ],
+      "example": [
+        "Everyone passed the exam, with the exception of two students.",
+        "除两名学生外，其他人都通过了考试。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "outlier",
+      "ipa": "ˈaʊtlaɪɝ",
+      "zh": "离群值，明显偏离其他观测",
+      "en": "an observation far from the others",
+      "phrase": "a statistical outlier",
+      "parts": [
+        [
+          "out",
+          "外面"
+        ],
+        [
+          "lie",
+          "处于"
+        ],
+        [
+          "er",
+          "表示事物"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "typical observation",
+        "典型观测"
+      ],
+      "example": [
+        "One outlier accounts for half the estimated effect.",
+        "一个离群值就贡献了估计效应的一半。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "additional": [
+        [
+          "extreme observation",
+          "数值极端，未必在特定模型中显得反常",
+          "an extreme observation"
+        ]
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "counterexample",
+  "distinction": "单个 counterexample 足以推翻全称命题。outlier 只是偏离其他观测的数据点，可能符合概率模型。"
+}

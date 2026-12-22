@@ -1,0 +1,8 @@
+/local-data/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+*.log
+/node_modules/
+/Lexicon.html

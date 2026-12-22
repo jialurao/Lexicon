@@ -1,0 +1,139 @@
+{
+  "category": "学术",
+  "topic": "数量不足",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "paucity",
+      "ipa": "ˈpɔsəˌti",
+      "zh": "数量少，常指证据或研究不足",
+      "en": "a notably small number or amount",
+      "phrase": "a paucity of evidence",
+      "parts": [
+        [
+          "pauc",
+          "少"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "abundance",
+        "充足"
+      ],
+      "example": [
+        "The paucity of evidence made the case difficult to prove.",
+        "证据不足使得案件难以证实。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "dearth",
+      "ipa": "ˈdɝθ",
+      "zh": "短缺，强调需要却得不到",
+      "en": "a shortage of something needed",
+      "phrase": "a dearth of options",
+      "parts": [
+        [
+          "dear",
+          "昂贵或稀缺"
+        ],
+        [
+          "th",
+          "状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "abundance",
+        "充足"
+      ],
+      "example": [
+        "The dearth of clean water in the region caused widespread disease.",
+        "该地区清洁水的短缺引发了广泛的疾病。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "scarcity",
+      "ipa": "ˈskɛrsɪti",
+      "zh": "稀缺，资源相对需求有限",
+      "en": "limited availability relative to needs",
+      "phrase": "resource scarcity",
+      "parts": [
+        [
+          "scarce",
+          "稀少"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "plenty",
+        "丰富"
+      ],
+      "example": [
+        "The scarcity of clean water is a global issue.",
+        "清洁水的短缺是一个全球性问题。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "deficiency",
+      "ipa": "dɪˈfɪʃənsi",
+      "zh": "不足，低于所需标准或缺少必要成分",
+      "en": "a shortcoming or lack of a required element",
+      "phrase": "a capital deficiency",
+      "parts": [
+        [
+          "de",
+          "离开"
+        ],
+        [
+          "fic",
+          "做到"
+        ],
+        [
+          "iency",
+          "性质"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "sufficiency",
+        "充足"
+      ],
+      "example": [
+        "Vitamin D deficiency can lead to bone disorders.",
+        "维生素D缺乏可能导致骨骼疾病。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "paucity",
+  "distinction": "paucity of evidence 偏正式，dearth 强调需要的东西太少，deficiency 常涉及相对某个标准的不足。"
+}

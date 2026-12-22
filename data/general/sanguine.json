@@ -1,0 +1,108 @@
+{
+  "category": "通识",
+  "topic": "乐观看待",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "sanguine",
+      "ipa": "ˈsæŋɡwɪn",
+      "zh": "乐观，即使形势不利也抱希望",
+      "en": "hopeful in uncertain circumstances",
+      "phrase": "sanguine about prospects",
+      "parts": [
+        [
+          "sangu",
+          "血液"
+        ],
+        [
+          "ine",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "拉丁语 sanguis（血）；源自古代体液学说，血液占优势被认为令人乐观。",
+      "contrast": [
+        "pessimistic",
+        "悲观的"
+      ],
+      "example": [
+        "Analysts were sanguine about the economy's prospects.",
+        "分析师对经济前景持乐观态度。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "despondent",
+          "沮丧的"
+        ]
+      ]
+    },
+    {
+      "word": "buoyant",
+      "ipa": "ˈbɔɪənt",
+      "zh": "情绪高涨，亦可形容市场活跃",
+      "en": "cheerful or showing strong activity",
+      "phrase": "a buoyant mood",
+      "parts": [
+        [
+          "buoy",
+          "浮标或浮起"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "depressed",
+        "低迷的"
+      ],
+      "example": [
+        "Consumer demand remained buoyant throughout the winter.",
+        "整个冬季消费需求依然旺盛。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "upbeat",
+      "ipa": "ˈəpˌbit",
+      "zh": "积极乐观，常形容谈话或报告基调",
+      "en": "cheerful and optimistic in tone",
+      "phrase": "an upbeat assessment",
+      "parts": [
+        [
+          "up",
+          "向上"
+        ],
+        [
+          "beat",
+          "节拍"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "downbeat",
+        "悲观的"
+      ],
+      "example": [
+        "Her letter ended on an upbeat note.",
+        "她的信以乐观的口吻收尾。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "sanguine",
+  "distinction": "sanguine about 表示对前景乐观，buoyant 还可说市场旺盛，upbeat 在谈话和报道中很自然。"
+}

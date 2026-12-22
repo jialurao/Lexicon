@@ -1,0 +1,151 @@
+{
+  "category": "通识",
+  "topic": "抗拒管束",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "recalcitrant",
+      "ipa": "rɪˈkælsɪtrənt",
+      "zh": "顽抗的，抗拒管束或治疗",
+      "en": "stubbornly resisting authority or treatment",
+      "phrase": "a recalcitrant pupil",
+      "parts": [
+        [
+          "re",
+          "向后、反向"
+        ],
+        [
+          "calcitr",
+          "用脚跟踢，源于拉丁语 calx（脚跟）"
+        ],
+        [
+          "ant",
+          "源自现在分词，表示具有这类行为倾向"
+        ]
+      ],
+      "note": "拉丁语 calcitrare 指用脚跟踢，像牲畜朝后踢，后来形容拒不受控的人或棘手的问题。",
+      "contrast": [
+        "compliant",
+        "顺从的"
+      ],
+      "example": [
+        "Recalcitrant institutions resisted even modest reforms.",
+        "顽抗的机构甚至抵制温和的改革。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "tractable",
+          "易处理的"
+        ]
+      ]
+    },
+    {
+      "word": "defiant",
+      "ipa": "dɪˈfaɪənt",
+      "zh": "公然反抗的，挑战权威的姿态很明显",
+      "en": "openly resisting a demand or authority",
+      "phrase": "a defiant gesture",
+      "parts": [
+        [
+          "defy",
+          "挑战，y变为i"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "古法语 defier 原含撤回信任、向人挑战的意思，现代常修饰眼神、语气或姿态。",
+      "contrast": [
+        "compliant",
+        "顺从的"
+      ],
+      "example": [
+        "The protesters stood with defiant signs in front of the government building.",
+        "抗议者手持挑衅标语站在政府大楼前。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "refractory",
+      "ipa": "rəˈfræktɝi",
+      "zh": "难以控制的，医学上常指常规治疗无效",
+      "en": "resistant to control or treatment",
+      "phrase": "refractory symptoms",
+      "parts": [
+        [
+          "re",
+          "向回"
+        ],
+        [
+          "fract",
+          "折断"
+        ],
+        [
+          "ory",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "responsive",
+        "有反应的（治疗）"
+      ],
+      "example": [
+        "The refractory child refused to follow any instructions.",
+        "这个倔强的孩子拒绝听从任何指示。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "unruly",
+      "ipa": "ənˈruli",
+      "zh": "不守规矩的，强调行为混乱难管",
+      "en": "difficult to discipline or control",
+      "phrase": "an unruly crowd",
+      "parts": [
+        [
+          "un",
+          "否定，表示不、无"
+        ],
+        [
+          "rul",
+          "规则或管束"
+        ],
+        [
+          "y",
+          "表示具有某种特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "orderly",
+        "有秩序的"
+      ],
+      "example": [
+        "The unruly crowd refused to follow the police instructions.",
+        "失控的人群拒绝听从警察的指挥。"
+      ],
+      "source": "OE/tem",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "recalcitrant",
+  "distinction": "defiant 强调公开挑战，recalcitrant 强调管不动，refractory 常见于治疗无效的病症，unruly 形容秩序混乱。"
+}

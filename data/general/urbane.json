@@ -1,0 +1,168 @@
+{
+  "category": "通识",
+  "topic": "有礼圆融",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "urbane",
+      "ipa": "ɝˈbeɪn",
+      "zh": "温文老练，社交场合很有风度",
+      "en": "polished and confident in social situations",
+      "phrase": "an urbane host",
+      "parts": [
+        [
+          "urb",
+          "城市"
+        ],
+        [
+          "ane",
+          "形容词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "boorish",
+        "粗鲁的"
+      ],
+      "example": [
+        "The ambassador was an urbane and witty host.",
+        "大使待客温文尔雅，谈吐风趣。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "affable",
+      "ipa": "ˈæfəbəl",
+      "zh": "和蔼可亲，容易接近交谈",
+      "en": "friendly and easy to talk to",
+      "phrase": "an affable colleague",
+      "parts": [
+        [
+          "af",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "fa",
+          "说话"
+        ],
+        [
+          "ble",
+          "可…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "aloof",
+        "冷淡疏远的"
+      ],
+      "example": [
+        "The professor was known for his affable manner, always greeting students with a smile.",
+        "这位教授以和蔼著称，总是微笑着问候学生。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "genial",
+      "ipa": "ˈdʒinjəl",
+      "zh": "亲切热情，气氛轻松愉快",
+      "en": "warmly pleasant and cheerful",
+      "phrase": "a genial smile",
+      "parts": [
+        [
+          "gen",
+          "天性"
+        ],
+        [
+          "ial",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "boorish",
+        "粗鲁的"
+      ],
+      "example": [
+        "The host gave us a genial welcome.",
+        "主人热情地欢迎了我们。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "cordial",
+      "ipa": "ˈkɔrdʒəl",
+      "zh": "真诚友好，也可指礼貌的外交关系",
+      "en": "warm and sincerely friendly",
+      "phrase": "cordial relations",
+      "parts": [
+        [
+          "cord",
+          "心"
+        ],
+        [
+          "ial",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "hostile",
+        "敌对的"
+      ],
+      "example": [
+        "She gave us a cordial welcome at the party.",
+        "她在派对上热情地欢迎了我们。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "tactful",
+      "ipa": "ˈtæktfəl",
+      "zh": "得体，善于避免让别人难堪",
+      "en": "sensitive to others' feelings in difficult situations",
+      "phrase": "a tactful refusal",
+      "parts": [
+        [
+          "tact",
+          "触感或分寸"
+        ],
+        [
+          "ful",
+          "具有…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "tactless",
+        "不得体的"
+      ],
+      "example": [
+        "A tactful person knows how to handle difficult situations with grace.",
+        "一个机智的人懂得如何优雅地处理棘手的情况。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "urbane",
+  "distinction": "urbane 是老练得体，affable 是好接近，cordial 常用于正式场合的热情，tactful 是说话顾及感受。"
+}

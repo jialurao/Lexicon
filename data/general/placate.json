@@ -1,0 +1,173 @@
+{
+  "category": "通识",
+  "topic": "安抚情绪",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "placate",
+      "ipa": "ˈpleɪkeɪt",
+      "zh": "平息某人的愤怒，常通过让步",
+      "en": "make an angry person less hostile",
+      "phrase": "placate critics",
+      "parts": [
+        [
+          "plac",
+          "使平静"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "enrage",
+        "激怒"
+      ],
+      "example": [
+        "The manager tried to placate the angry customer by offering a full refund.",
+        "经理试图通过全额退款来安抚愤怒的顾客。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "mollify",
+      "ipa": "ˈmɑləˌfaɪ",
+      "zh": "软化态度，让不满者平静下来",
+      "en": "soften anger or resentment",
+      "phrase": "mollify an opponent",
+      "parts": [
+        [
+          "moll",
+          "柔软"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "infuriate",
+        "激怒"
+      ],
+      "example": [
+        "He tried to mollify his angry boss by offering a sincere apology.",
+        "他试图通过真诚的道歉来安抚愤怒的老板。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "appease",
+      "ipa": "əˈpiz",
+      "zh": "满足要求以息事宁人，常暗含姑息",
+      "en": "calm someone by making concessions",
+      "phrase": "appease a rival",
+      "parts": [
+        [
+          "ap",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "peace",
+          "和平"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "antagonize",
+        "激怒"
+      ],
+      "example": [
+        "The government tried to appease the protesters by promising reforms.",
+        "政府承诺改革以安抚抗议者。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "assuage",
+      "ipa": "əˈsweɪdʒ",
+      "zh": "缓和内心的恐惧、愧疚或痛苦",
+      "en": "make an unpleasant feeling less intense",
+      "phrase": "assuage fears",
+      "parts": [
+        [
+          "as",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "suavis",
+          "甜美温和"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "intensify",
+        "加重"
+      ],
+      "example": [
+        "The doctor gave her medicine to assuage the pain.",
+        "医生给她开了药以缓解疼痛。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "conciliate",
+      "ipa": "kənˈsɪlieɪt",
+      "zh": "调和关系，争取对方善意",
+      "en": "win back goodwill or reconcile differences",
+      "phrase": "conciliate both sides",
+      "parts": [
+        [
+          "con",
+          "一起"
+        ],
+        [
+          "cili",
+          "召集"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "antagonize",
+        "激怒"
+      ],
+      "example": [
+        "The government tried to conciliate the protesters by offering reforms.",
+        "政府通过提出改革方案试图安抚抗议者。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "placate",
+  "distinction": "placate 和 mollify 多接生气的人，assuage 常接 fear、guilt 等情绪，appease 可能含有让步过多的批评。"
+}

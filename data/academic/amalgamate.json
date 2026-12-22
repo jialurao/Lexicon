@@ -1,0 +1,173 @@
+{
+  "category": "学术",
+  "topic": "合并整合",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "amalgamate",
+      "ipa": "əˈmælɡəˌmeɪt",
+      "zh": "融合，不同要素合成一体",
+      "en": "blend separate elements into one",
+      "phrase": "amalgamate several funds",
+      "parts": [
+        [
+          "amalgam",
+          "汞合金"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "separate",
+        "分离"
+      ],
+      "example": [
+        "The two companies decided to amalgamate their resources to compete with larger firms.",
+        "两家公司决定合并资源以与更大企业竞争。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "consolidate",
+      "ipa": "kənˈsɑlɪˌdeɪt",
+      "zh": "合并，强调形成稳固统一的整体",
+      "en": "combine into a more unified whole",
+      "phrase": "consolidate accounts",
+      "parts": [
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "solid",
+          "坚实"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "fragment",
+        "使分散"
+      ],
+      "example": [
+        "The company plans to consolidate its offices into one central location.",
+        "该公司计划将办公地点合并至一个中心区域。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "integrate",
+      "ipa": "ˈɪnəˌɡreɪt",
+      "zh": "整合，各部分能协同运转",
+      "en": "bring parts into a functioning whole",
+      "phrase": "integrate data sources",
+      "parts": [
+        [
+          "integr",
+          "完整"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "segregate",
+        "隔离"
+      ],
+      "example": [
+        "The school strives to integrate students with different backgrounds.",
+        "学校努力让不同背景的学生融为一体。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "aggregate",
+      "ipa": "ˈæɡrəɡeɪt",
+      "zh": "汇总，将微观数值加总",
+      "en": "combine individual units into a total",
+      "phrase": "aggregate household spending",
+      "parts": [
+        [
+          "ag",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "greg",
+          "群体"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disaggregate",
+        "拆分汇总数据"
+      ],
+      "example": [
+        "We aggregate monthly receipts into quarterly totals.",
+        "我们将每月收入汇总为季度总额。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "subsume",
+      "ipa": "səbˈsuːm",
+      "zh": "归入，用更一般的概念涵盖特例",
+      "en": "include within a broader category",
+      "phrase": "subsume two cases under one rule",
+      "parts": [
+        [
+          "sub",
+          "在下"
+        ],
+        [
+          "sume",
+          "拿取"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "separate",
+        "分离"
+      ],
+      "example": [
+        "This theory subsumes all previous findings under a unified principle.",
+        "该理论将所有先前发现归入统一原则。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "amalgamate",
+  "distinction": "部门合并可以用 amalgamate，系统打通用 integrate。若只是把数据相加或汇总，用 aggregate。"
+}

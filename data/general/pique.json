@@ -1,0 +1,169 @@
+{
+  "category": "通识",
+  "topic": "激发兴趣",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "pique",
+      "ipa": "ˈpik",
+      "zh": "激起兴趣，常以好奇心作宾语",
+      "en": "stimulate interest or curiosity",
+      "phrase": "pique curiosity",
+      "parts": [
+        [
+          "piquer",
+          "法语·刺"
+        ]
+      ],
+      "note": "从刺痛、刺激引申为激发好奇。注意和指山峰的 peak、偷看的 peek 区分。",
+      "contrast": [
+        "dampen",
+        "减弱兴趣"
+      ],
+      "example": [
+        "Her comment was meant to pique his curiosity.",
+        "她的评论意在激起他的好奇心。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite",
+      "additional": [
+        [
+          "arouse",
+          "唤起某种感受或反应，适用范围比引发好奇更广",
+          "arouse suspicion"
+        ]
+      ]
+    },
+    {
+      "word": "captivate",
+      "ipa": "ˈkæptɪˌveɪt",
+      "zh": "迷住，以魅力吸引全部注意",
+      "en": "hold attention by charm",
+      "phrase": "captivate an audience",
+      "parts": [
+        [
+          "capt",
+          "抓住"
+        ],
+        [
+          "ivate",
+          "使…化"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "bore",
+        "使厌倦"
+      ],
+      "example": [
+        "Her performance captivated the entire audience.",
+        "她的表演迷住了全场观众。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "enthrall",
+      "ipa": "ɪnˈθrɔl",
+      "zh": "使着迷，像被牢牢控制般投入",
+      "en": "absorb someone's attention completely",
+      "phrase": "enthrall listeners",
+      "parts": [
+        [
+          "en",
+          "使成为"
+        ],
+        [
+          "thrall",
+          "奴仆"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "bore",
+        "使厌倦"
+      ],
+      "example": [
+        "The magician's performance enthralled the entire audience.",
+        "魔术师的表演让全场观众着迷不已。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "mesmerize",
+      "ipa": "ˈmɛzmɝˌaɪz",
+      "zh": "使入迷，近乎催眠般移不开眼",
+      "en": "hold spellbound as if by hypnosis",
+      "phrase": "mesmerize spectators",
+      "parts": [
+        [
+          "Mesmer",
+          "梅斯梅尔，人名"
+        ],
+        [
+          "ize",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "bore",
+        "使厌倦"
+      ],
+      "example": [
+        "The magician's performance mesmerized the entire audience.",
+        "魔术师的表演让全场观众着迷。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "fascinate",
+      "ipa": "ˈfæsəˌneɪt",
+      "zh": "强烈吸引，激发持久的好奇",
+      "en": "arouse intense interest",
+      "phrase": "fascinate researchers",
+      "parts": [
+        [
+          "fascin",
+          "魔咒"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "repel",
+        "使反感"
+      ],
+      "example": [
+        "The magician's tricks fascinated the children.",
+        "魔术师的戏法让孩子们着迷不已。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "pique",
+  "distinction": "pique 常接 interest 或 curiosity，侧重激起兴趣。captivate、enthrall 和 mesmerize 侧重持续吸引注意。"
+}

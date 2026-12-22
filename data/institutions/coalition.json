@@ -1,0 +1,135 @@
+{
+  "category": "政经",
+  "topic": "结盟合作",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "coalition",
+      "ipa": "ˌkoʊəˈlɪʃən",
+      "zh": "联盟，为具体目标临时联合的不同派别",
+      "en": "a union of groups pursuing a shared goal",
+      "phrase": "a governing coalition",
+      "parts": [
+        [
+          "co",
+          "共同"
+        ],
+        [
+          "al",
+          "生长"
+        ],
+        [
+          "ition",
+          "联合过程"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "rivalry",
+        "敌对竞争"
+      ],
+      "example": [
+        "The two parties formed a coalition to win the election.",
+        "两党结成联盟以赢得选举。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "alliance",
+      "ipa": "əˈlaɪəns",
+      "zh": "同盟，突出持续互助的正式约定",
+      "en": "an arrangement for mutual support",
+      "phrase": "a strategic alliance",
+      "parts": [
+        [
+          "ally",
+          "结盟"
+        ],
+        [
+          "ance",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "rivalry",
+        "敌对竞争"
+      ],
+      "example": [
+        "The two companies formed an alliance to develop new technology.",
+        "两家公司结成联盟以开发新技术。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "consortium",
+      "ipa": "kənˈsɔrʃiəm",
+      "zh": "财团或联合体，为项目共同出资或合作",
+      "en": "an association formed for a joint project",
+      "phrase": "a banking consortium",
+      "parts": [
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "sort",
+          "份额或命运"
+        ],
+        [
+          "ium",
+          "集合"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "individual enterprise",
+        "单个企业"
+      ],
+      "example": [
+        "Five universities formed a consortium to share research resources.",
+        "五所大学组成联盟以共享研究资源。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "federation",
+      "ipa": "ˌfɛdɝˈeɪʃən",
+      "zh": "联邦，成员保留部分自治权并设共同机构",
+      "en": "a union with a shared central authority",
+      "phrase": "a trade federation",
+      "parts": [
+        [
+          "feder",
+          "条约"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "fragmentation",
+        "分裂"
+      ],
+      "example": [
+        "The provinces formed a federation with a common currency.",
+        "各省组建了使用共同货币的联邦。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "coalition",
+  "distinction": "政党联合执政用 coalition，国家结盟用 alliance，企业为项目组团用 consortium，联邦组织用 federation。"
+}

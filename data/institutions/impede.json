@@ -1,0 +1,191 @@
+{
+  "category": "政经",
+  "topic": "妨碍进展",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "impede",
+      "ipa": "ˌɪmˈpid",
+      "zh": "阻碍，使进展变慢",
+      "en": "slow down progress",
+      "phrase": "impede recovery",
+      "parts": [
+        [
+          "im",
+          "在内"
+        ],
+        [
+          "ped",
+          "脚"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "facilitate",
+        "促进"
+      ],
+      "example": [
+        "Heavy traffic impeded our arrival at the airport.",
+        "拥堵的交通耽误了我们抵达机场。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "hinder",
+      "ipa": "ˈhɪndɝ",
+      "zh": "妨碍，使某人难以完成任务",
+      "en": "make a task more difficult",
+      "phrase": "hinder learning",
+      "parts": [
+        [
+          "hind",
+          "后方"
+        ],
+        [
+          "er",
+          "动词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "facilitate",
+        "促进"
+      ],
+      "example": [
+        "Heavy rain hindered the progress of the construction.",
+        "大雨阻碍了施工进度。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "hamper",
+      "ipa": "ˈhæmpɝ",
+      "zh": "牵制，常因资源不足而受限",
+      "en": "restrict effective action",
+      "phrase": "hamper relief efforts",
+      "parts": [
+        [
+          "hamper",
+          "束缚"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "facilitate",
+        "促进"
+      ],
+      "example": [
+        "The storm hampered rescue efforts.",
+        "暴风雨阻碍了救援工作。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "obstruct",
+      "ipa": "əbˈstrəkt",
+      "zh": "阻挡道路、视线或程序",
+      "en": "block passage or progress",
+      "phrase": "obstruct justice",
+      "parts": [
+        [
+          "ob",
+          "挡在前"
+        ],
+        [
+          "struct",
+          "堆建"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "clear",
+        "疏通"
+      ],
+      "example": [
+        "Fallen trees obstructed the road after the storm.",
+        "暴风雨后倒下的树木阻塞了道路。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "stymie",
+      "ipa": "ˈstaɪmi",
+      "zh": "使受阻，难题让计划无法继续",
+      "en": "prevent further progress",
+      "phrase": "stymie reform",
+      "parts": [
+        [
+          "stymie",
+          "苏格兰高尔夫用语·挡球的障碍"
+        ]
+      ],
+      "note": "高尔夫旧规则下，对方的球挡在自己的球和球洞之间会造成障碍。后来泛指让计划无法继续的难题。",
+      "contrast": [
+        "facilitate",
+        "促进"
+      ],
+      "example": [
+        "The bad weather stymied our plans for a picnic.",
+        "糟糕的天气阻碍了我们的野餐计划。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "encumber",
+      "ipa": "ɛnˈkəmbɝ",
+      "zh": "拖累，附带负担或债务",
+      "en": "weigh down with burdens",
+      "phrase": "encumber property",
+      "parts": [
+        [
+          "en",
+          "使陷入"
+        ],
+        [
+          "cumber",
+          "障碍"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unburden",
+        "卸去负担"
+      ],
+      "example": [
+        "Heavy boots encumbered the soldiers' movement through the mud.",
+        "沉重的靴子妨碍了士兵们在泥泞中行进。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "impede",
+  "distinction": "impede 可以只是拖慢进展，obstruct 有挡住通道之感，stymie 常说计划陷入困局，encumber 则指负担拖累。"
+}

@@ -1,0 +1,211 @@
+{
+  "category": "通识",
+  "topic": "沉着冷静",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "imperturbable",
+      "ipa": "ˌɪmpərˈtɝbəbəl",
+      "zh": "泰然自若，外界很难令其失态",
+      "en": "not easily upset by events",
+      "phrase": "an imperturbable manner",
+      "parts": [
+        [
+          "im",
+          "否定"
+        ],
+        [
+          "per",
+          "彻底"
+        ],
+        [
+          "turb",
+          "扰乱"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "flustered",
+        "慌乱的"
+      ],
+      "example": [
+        "Despite the chaos around him, the captain remained imperturbable.",
+        "尽管周围一片混乱，船长依然沉着冷静。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "unflappable",
+      "ipa": "ənˈflæpəbəl",
+      "zh": "临危不乱，语体较口语",
+      "en": "staying calm under pressure",
+      "phrase": "an unflappable captain",
+      "parts": [
+        [
+          "un",
+          "否定，表示不、无"
+        ],
+        [
+          "flap",
+          "慌乱"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "flustered",
+        "慌乱的"
+      ],
+      "example": [
+        "Even during the crisis, she remained unflappable and in control.",
+        "即便在危机期间，她依然保持镇定，掌控着局面。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "phlegmatic",
+      "ipa": "flɛɡˈmætɪk",
+      "zh": "性情冷静，反应较慢而少激动",
+      "en": "habitually calm and unemotional",
+      "phrase": "a phlegmatic temperament",
+      "parts": [
+        [
+          "phlegm",
+          "古代体液说中的黏液"
+        ],
+        [
+          "atic",
+          "具有…特征的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "excitable",
+        "易激动的"
+      ],
+      "example": [
+        "His phlegmatic response to the crisis helped calm everyone in the room.",
+        "他在危机中冷静的反应帮助安抚了房间里所有人。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "composed",
+      "ipa": "kəmˈpoʊzd",
+      "zh": "镇定，强调特定时刻控制住情绪",
+      "en": "in control of one's emotions",
+      "phrase": "remain composed",
+      "parts": [
+        [
+          "com",
+          "一起"
+        ],
+        [
+          "pose",
+          "放置"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "flustered",
+        "慌乱的"
+      ],
+      "example": [
+        "She remained composed throughout the entire crisis.",
+        "她在整个危机期间始终保持沉着冷静。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "placid",
+      "ipa": "ˈplæsəd",
+      "zh": "平和，既形容性格也形容水面",
+      "en": "peaceful and undisturbed",
+      "phrase": "a placid lake",
+      "parts": [
+        [
+          "plac",
+          "使平静"
+        ],
+        [
+          "id",
+          "形容词尾，表示处于某种状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "agitated",
+        "躁动的"
+      ],
+      "example": [
+        "The lake was placid under the moonlight.",
+        "月光下的湖面平静无波。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "serene",
+      "ipa": "sɝˈin",
+      "zh": "宁静，带内心安详或环境清幽之感",
+      "en": "calm and free from worry",
+      "phrase": "a serene expression",
+      "parts": [
+        [
+          "serenus",
+          "拉丁语·晴朗安宁"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "anxious",
+        "焦虑的"
+      ],
+      "example": [
+        "The lake looked serene under the moonlight.",
+        "月光下，湖面显得格外宁静。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "imperturbable",
+  "distinction": "imperturbable 在压力下仍镇定，unflappable 更口语。placid 可以形容平静的湖面，serene 常带安宁感。"
+}

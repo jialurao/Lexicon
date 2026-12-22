@@ -1,0 +1,169 @@
+{
+  "category": "通识",
+  "topic": "最高点",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "apotheosis",
+      "ipa": "əˌpɑːθiˈoʊsɪs",
+      "zh": "登峰造极，常指某种理想的最高体现",
+      "en": "the supreme realization of an ideal",
+      "phrase": "the apotheosis of luxury",
+      "parts": [
+        [
+          "apo",
+          "使转变"
+        ],
+        [
+          "theo",
+          "神"
+        ],
+        [
+          "osis",
+          "变化过程"
+        ]
+      ],
+      "note": "希腊语 apotheōsis（神化），apo-（转化）+ theos（神）。",
+      "contrast": [
+        "nadir",
+        "最低点"
+      ],
+      "example": [
+        "The building was regarded as the apotheosis of the architectural style.",
+        "这座建筑被视为该建筑风格的巅峰。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "zenith",
+      "ipa": "ˈzinəθ",
+      "zh": "顶峰，常指声望、权力的最高点",
+      "en": "the highest point of power or achievement",
+      "phrase": "the zenith of power",
+      "parts": [
+        [
+          "samt",
+          "阿拉伯语·方向"
+        ]
+      ],
+      "note": "经中古拉丁语借入的天文学名称，原指头顶正上方的天顶，借指权势或事业的顶峰。",
+      "contrast": [
+        "nadir",
+        "最低点"
+      ],
+      "example": [
+        "Her influence reached its zenith in the 1980s.",
+        "她的影响力在二十世纪八十年代达到顶峰。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "culmination",
+      "ipa": "ˌkəlməˈneɪʃən",
+      "zh": "高潮，突出长期过程的最终成果",
+      "en": "the point at which a development reaches its climax",
+      "phrase": "the culmination of years of work",
+      "parts": [
+        [
+          "culmin",
+          "顶点"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "beginning",
+        "开端"
+      ],
+      "example": [
+        "The concert was the culmination of months of hard work.",
+        "这场音乐会是数月辛勤工作的最终成果。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "pinnacle",
+      "ipa": "ˈpɪnəkəl",
+      "zh": "巅峰，形象地比作塔尖或山峰",
+      "en": "the highest level of achievement",
+      "phrase": "the pinnacle of success",
+      "parts": [
+        [
+          "pinn",
+          "尖端"
+        ],
+        [
+          "acle",
+          "小称成分"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "nadir",
+        "最低点"
+      ],
+      "example": [
+        "She reached the pinnacle of her career after decades of hard work.",
+        "她经过数十年努力，达到了事业的巅峰。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "apogee",
+      "ipa": "ˈæpəˌdʒi",
+      "zh": "极盛期，借天文学的远地点作比喻",
+      "en": "the point of greatest development",
+      "phrase": "the apogee of an empire",
+      "parts": [
+        [
+          "apo",
+          "远离"
+        ],
+        [
+          "gee",
+          "地球"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "nadir",
+        "最低点"
+      ],
+      "example": [
+        "The publication of her third novel marked the apogee of her literary career.",
+        "她第三部小说的出版标志着她文学生涯的顶峰。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "apotheosis",
+  "distinction": "apotheosis 可指某特质的极致体现，zenith 和 apogee 都有天文学背景，culmination 强调过程最终达到的结果。"
+}

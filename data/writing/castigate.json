@@ -1,0 +1,175 @@
+{
+  "category": "论述",
+  "topic": "严厉谴责",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "castigate",
+      "ipa": "ˈkæstəˌɡeɪt",
+      "zh": "严词批评，常公开指责失职",
+      "en": "criticize severely",
+      "phrase": "castigate officials",
+      "parts": [
+        [
+          "cast",
+          "纯洁"
+        ],
+        [
+          "ag",
+          "驱使"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "praise",
+        "赞扬"
+      ],
+      "example": [
+        "The teacher castigated the student for plagiarizing the essay.",
+        "老师因学生抄袭论文而严厉批评了他。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "excoriate",
+      "ipa": "ɛkˈskɔriˌeɪt",
+      "zh": "痛批，像剥皮般毫不留情",
+      "en": "denounce in scathing terms",
+      "phrase": "excoriate a policy",
+      "parts": [
+        [
+          "ex",
+          "剥去"
+        ],
+        [
+          "cori",
+          "皮肤"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "praise",
+        "赞扬"
+      ],
+      "example": [
+        "The journalist excoriated the government for its corruption.",
+        "记者严厉谴责政府的腐败行为。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "denounce",
+      "ipa": "dɪˈnaʊns",
+      "zh": "公开谴责，明确宣示立场",
+      "en": "publicly declare something wrong",
+      "phrase": "denounce corruption",
+      "parts": [
+        [
+          "de",
+          "公开"
+        ],
+        [
+          "nounce",
+          "宣布"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "endorse",
+        "公开支持"
+      ],
+      "example": [
+        "The minister denounced the violence as a threat to democracy.",
+        "部长谴责暴力行为是对民主的威胁。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "censure",
+      "ipa": "ˈsɛnʃɝ",
+      "zh": "正式谴责，多指机构作出决定",
+      "en": "express formal disapproval",
+      "phrase": "censure a member",
+      "parts": [
+        [
+          "cens",
+          "评判"
+        ],
+        [
+          "ure",
+          "行为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "commend",
+        "表扬"
+      ],
+      "example": [
+        "The committee voted to censure its chair.",
+        "委员会投票决定正式谴责主席。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "decry",
+      "ipa": "dɪˈkraɪ",
+      "zh": "公开抨击某种做法有害或不当",
+      "en": "publicly condemn a practice",
+      "phrase": "decry inequality",
+      "parts": [
+        [
+          "de",
+          "向下"
+        ],
+        [
+          "cry",
+          "呼喊"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "praise",
+        "赞扬"
+      ],
+      "example": [
+        "The editorial decried the government's lack of action.",
+        "社论公开谴责政府的不作为。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "castigate",
+  "distinction": "castigate 严厉责备，excoriate 常指言辞猛烈抨击，censure 可以是机构的正式谴责，decry 是公开批评。"
+}

@@ -1,0 +1,173 @@
+{
+  "category": "政经",
+  "topic": "诚信缺失",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "malfeasance",
+      "ipa": "ˌmælˈfizəns",
+      "zh": "渎职，职务中主动实施不当行为",
+      "en": "wrongful conduct by an officeholder",
+      "phrase": "official malfeasance",
+      "parts": [
+        [
+          "mal",
+          "坏"
+        ],
+        [
+          "feas",
+          "做"
+        ],
+        [
+          "ance",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "integrity",
+        "正直"
+      ],
+      "example": [
+        "The mayor was accused of malfeasance for accepting bribes from contractors.",
+        "市长被指控收受承包商贿赂，犯有渎职罪。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "misconduct",
+      "ipa": "mɪˈskɑndəkt",
+      "zh": "失当，违反职业或机构规范",
+      "en": "unacceptable professional behavior",
+      "phrase": "research misconduct",
+      "parts": [
+        [
+          "mis",
+          "错误"
+        ],
+        [
+          "conduct",
+          "行为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "integrity",
+        "正直"
+      ],
+      "example": [
+        "The officer was accused of serious misconduct.",
+        "这名官员被指控严重渎职。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "negligence",
+      "ipa": "ˈnɛɡlədʒəns",
+      "zh": "疏忽，未尽应有注意义务",
+      "en": "a failure to exercise due care",
+      "phrase": "professional negligence",
+      "parts": [
+        [
+          "neg",
+          "不"
+        ],
+        [
+          "lig",
+          "挑选、留意"
+        ],
+        [
+          "ence",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "diligence",
+        "勤勉尽责"
+      ],
+      "example": [
+        "The accident was caused by the driver's negligence.",
+        "事故因驾驶员的疏忽所致。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "corruption",
+      "ipa": "kɝˈəpʃən",
+      "zh": "腐败，滥用受托权力谋私",
+      "en": "abuse of entrusted power for private gain",
+      "phrase": "political corruption",
+      "parts": [
+        [
+          "cor",
+          "共同"
+        ],
+        [
+          "rupt",
+          "破坏"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "integrity",
+        "正直"
+      ],
+      "example": [
+        "The audit revealed widespread corruption.",
+        "审计揭露了普遍存在的腐败现象。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "venality",
+      "ipa": "vɪˈnælɪti",
+      "zh": "贪赃性，强调可被钱财收买",
+      "en": "willingness to sell influence for money",
+      "phrase": "official venality",
+      "parts": [
+        [
+          "venal",
+          "可供收买"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "incorruptibility",
+        "廉洁不受贿"
+      ],
+      "example": [
+        "The scandal exposed the officials' venality.",
+        "丑闻暴露了这些官员贪赃受贿的本性。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "malfeasance",
+  "distinction": "malfeasance 侧重职务上的不法行为，negligence 指疏于尽责，venality 专指容易被收买。"
+}

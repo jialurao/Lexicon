@@ -1,0 +1,144 @@
+{
+  "category": "论述",
+  "topic": "不引起冒犯",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "anodyne",
+      "ipa": "ˈænədaɪn",
+      "zh": "不痛不痒，过于安全而缺乏内容",
+      "en": "unlikely to offend, often because bland",
+      "phrase": "an anodyne statement",
+      "parts": [
+        [
+          "an",
+          "无"
+        ],
+        [
+          "odyne",
+          "疼痛"
+        ]
+      ],
+      "note": "希腊语 an-（无）+ odynē（疼痛）。",
+      "contrast": [
+        "offensive",
+        "冒犯的"
+      ],
+      "example": [
+        "The statement was carefully worded and largely anodyne.",
+        "声明措辞谨慎，基本不痛不痒。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "innocuous",
+      "ipa": "ˌɪˈnɑkjuəs",
+      "zh": "无害，看似不会造成不良后果",
+      "en": "not harmful or offensive",
+      "phrase": "an innocuous remark",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "noc",
+          "伤害"
+        ],
+        [
+          "uous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "可联系拉丁语 nocere（伤害）。in- 是否定，合起来指不造成伤害。",
+      "contrast": [
+        "harmful",
+        "有害的"
+      ],
+      "example": [
+        "The spider looks scary but is actually innocuous.",
+        "这只蜘蛛看起来吓人，但实际上无害。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "benign",
+      "ipa": "bɪˈnaɪn",
+      "zh": "温和无害，医学中形容良性",
+      "en": "gentle or unlikely to cause harm",
+      "phrase": "a benign condition",
+      "parts": [
+        [
+          "ben",
+          "善良"
+        ],
+        [
+          "ign",
+          "生性"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "malignant",
+        "恶性的"
+      ],
+      "example": [
+        "The tumor was found to be benign after further tests.",
+        "进一步检查后，肿瘤被确认为良性。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "additional": [
+        [
+          "harmless",
+          "强调不会造成损害，适用面更广",
+          "a harmless mistake"
+        ]
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "bland",
+      "ipa": "ˈblænd",
+      "zh": "平淡温和，缺少鲜明个性或滋味",
+      "en": "lacking strong flavor or character",
+      "phrase": "a bland response",
+      "parts": [
+        [
+          "blandus",
+          "拉丁语·讨人喜欢的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "stimulating",
+        "能激起兴趣的"
+      ],
+      "example": [
+        "The soup was bland and needed more seasoning.",
+        "汤淡而无味，需要多加调料。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "anodyne",
+  "distinction": "anodyne 可以暗批表述安全却空泛，innocuous 侧重无害，bland 则评价平淡无味。"
+}

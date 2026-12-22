@@ -1,0 +1,151 @@
+{
+  "category": "学术",
+  "topic": "内含未显",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "implicit",
+      "ipa": "ˌɪmˈplɪsət",
+      "zh": "隐含，虽未明说但可以推知",
+      "en": "suggested without being directly stated",
+      "phrase": "an implicit assumption",
+      "parts": [
+        [
+          "im",
+          "in- 在 p 前的形式，向内"
+        ],
+        [
+          "plic",
+          "折叠"
+        ],
+        [
+          "it",
+          "源自拉丁语分词结尾，表示已形成的状态"
+        ]
+      ],
+      "note": "想法仿佛折在话语里面，需要听者打开。explicit 里的 ex- 表示向外，与这里相对。",
+      "contrast": [
+        "explicit",
+        "明示的"
+      ],
+      "example": [
+        "Her smile held an implicit criticism.",
+        "她的微笑带着含蓄的批评。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "additional": [
+        [
+          "unspoken",
+          "未说出口，通常指当事人明白的默契",
+          "an unspoken rule"
+        ]
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "tacit",
+      "ipa": "ˈtæsɪt",
+      "zh": "默许，不说出口却心照不宣",
+      "en": "understood without being voiced",
+      "phrase": "tacit consent",
+      "parts": [
+        [
+          "tac",
+          "沉默"
+        ],
+        [
+          "it",
+          "形容词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "express",
+        "明示的"
+      ],
+      "example": [
+        "Their tacit understanding made collaboration effortless.",
+        "他们的默契让合作毫不费力。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "latent",
+      "ipa": "ˈleɪtənt",
+      "zh": "潜在，已经存在但还没有显现",
+      "en": "present but not yet observable",
+      "phrase": "a latent variable",
+      "parts": [
+        [
+          "lat",
+          "隐藏"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "来自拉丁语 latere，意为隐而不显。latent variable 是无法直接观测、需由其他信息推断的变量。",
+      "contrast": [
+        "manifest",
+        "显现的"
+      ],
+      "example": [
+        "The virus remains latent in the body for years.",
+        "这种病毒会在体内潜伏多年。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "additional": [
+        [
+          "underlying",
+          "处于表象之下，侧重解释作用而非能否被观察",
+          "an underlying cause"
+        ]
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "dormant",
+      "ipa": "ˈdɔrmənt",
+      "zh": "休眠，暂不活动但可能重新活跃",
+      "en": "temporarily inactive but capable of reviving",
+      "phrase": "a dormant account",
+      "parts": [
+        [
+          "dorm",
+          "睡眠"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "active",
+        "活跃的"
+      ],
+      "example": [
+        "The volcano has been dormant for centuries.",
+        "这座火山已休眠数百年。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "implicit",
+  "distinction": "implicit 藏在话语逻辑里，tacit 常指各方心照不宣。latent 暂未显现，dormant 则有暂不活动的意味。"
+}

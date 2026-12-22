@@ -1,0 +1,21 @@
+{
+  "word": "ambivalent",
+  "ipa": "æmˈbɪvələnt",
+  "zh": "心情矛盾的，对同一件事同时持有相反的感受",
+  "en": "having conflicting feelings or attitudes about the same thing",
+  "phrase": "feel ambivalent about a promotion",
+  "parts": [
+    ["ambi", "两边、双方"],
+    ["val", "力量、效力，与拉丁语 valere 有关"],
+    ["ent", "形容词结尾，表示处于这种状态"]
+  ],
+  "note": "可把矛盾的感情想成两股同时起作用的力量。ambivalent 多形容人的态度，ambiguous 多形容说法有歧义。",
+  "contrast": ["wholehearted", "全心全意、毫无保留的"],
+  "kind": "opposite",
+  "example": [
+    "She felt ambivalent about the promotion because it meant moving abroad.",
+    "她对晋升心情矛盾，因为这意味着要搬到国外。"
+  ],
+  "source": "Lexicon",
+  "tags": ["自选"]
+}

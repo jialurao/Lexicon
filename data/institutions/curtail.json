@@ -1,0 +1,160 @@
+{
+  "category": "政经",
+  "topic": "施加限制",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "curtail",
+      "ipa": "kɝˈteɪl",
+      "zh": "削减既有权利、活动或开支",
+      "en": "reduce the extent or duration of",
+      "phrase": "curtail spending",
+      "parts": [
+        [
+          "curt",
+          "短"
+        ],
+        [
+          "ail",
+          "历史拼写受tail影响，本身不表尾巴"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "expand",
+        "扩大"
+      ],
+      "example": [
+        "The government decided to curtail public spending to reduce the deficit.",
+        "政府决定削减公共开支以减少赤字。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "constrain",
+      "ipa": "kənˈstreɪn",
+      "zh": "约束，客观条件限制选择",
+      "en": "limit the choices available to",
+      "phrase": "constrain investment",
+      "parts": [
+        [
+          "con",
+          "一起"
+        ],
+        [
+          "strain",
+          "拉紧"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "free",
+        "解除约束"
+      ],
+      "example": [
+        "The tight deadlines constrained their creativity.",
+        "紧迫的截止日期限制了他们的创造力。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "restrain",
+      "ipa": "riˈstreɪn",
+      "zh": "克制，压住冲动或增长势头",
+      "en": "hold something back",
+      "phrase": "restrain demand",
+      "parts": [
+        [
+          "re",
+          "向后"
+        ],
+        [
+          "strain",
+          "拉紧"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unleash",
+        "释放"
+      ],
+      "example": [
+        "She had to restrain her laughter during the serious meeting.",
+        "在严肃的会议中，她不得不忍住笑声。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "inhibit",
+      "ipa": "ˌɪnˈhɪbət",
+      "zh": "抑制进程，让其难以展开",
+      "en": "hinder an activity or process",
+      "phrase": "inhibit growth",
+      "parts": [
+        [
+          "in",
+          "在内"
+        ],
+        [
+          "hibit",
+          "拿住或保持"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "stimulate",
+        "刺激"
+      ],
+      "example": [
+        "The drug inhibits the growth of bacteria.",
+        "这种药物抑制细菌生长。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "curb",
+      "ipa": "ˈkɝb",
+      "zh": "遏制，控制不良势头",
+      "en": "bring an excess under control",
+      "phrase": "curb inflation",
+      "parts": [
+        [
+          "curb",
+          "约束马匹的嚼链"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "encourage",
+        "鼓励"
+      ],
+      "example": [
+        "The city introduced a fee to curb congestion.",
+        "市政府引入收费措施以缓解拥堵。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "curtail",
+  "distinction": "curtail 削减已有规模，constrain 限定可选范围，restrain 约束冲动，curb 常用于遏制不良趋势。"
+}

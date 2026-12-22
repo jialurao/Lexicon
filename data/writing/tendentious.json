@@ -1,0 +1,145 @@
+{
+  "category": "论述",
+  "topic": "立场有偏",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "tendentious",
+      "ipa": "tenˈdenʃəs",
+      "zh": "倾向性明显，叙述刻意服务某种观点",
+      "en": "promoting a particular viewpoint at the cost of fairness",
+      "phrase": "a tendentious account",
+      "parts": [
+        [
+          "tend",
+          "趋向"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ],
+        [
+          "ious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "来自 tendency，源头是拉丁语 tendere（伸展、趋向）。",
+      "contrast": [
+        "impartial",
+        "公正的"
+      ],
+      "example": [
+        "The documentary offers a tendentious account of the conflict.",
+        "这部纪录片对冲突的叙述明显偏颇。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "evenhanded",
+          "不偏不倚的"
+        ]
+      ]
+    },
+    {
+      "word": "partisan",
+      "ipa": "ˈpɑrtəzən",
+      "zh": "偏袒派系，把党派利益置于判断之前",
+      "en": "strongly favoring one faction",
+      "phrase": "partisan politics",
+      "parts": [
+        [
+          "parti",
+          "法语或意大利语·党派"
+        ],
+        [
+          "san",
+          "源自表示归属的词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "nonpartisan",
+        "无党派倾向的"
+      ],
+      "example": [
+        "The politician’s partisan speech alienated independent voters.",
+        "这位政客的党派演说疏远了独立选民。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "slanted",
+      "ipa": "ˈslænəd",
+      "zh": "有偏向，通过取舍材料歪曲报道",
+      "en": "presented from a biased angle",
+      "phrase": "slanted coverage",
+      "parts": [
+        [
+          "slant",
+          "倾斜"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "impartial",
+        "公正的"
+      ],
+      "example": [
+        "The headline gave a slanted account of the ruling.",
+        "标题对裁决作了有失偏颇的描述。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "prejudiced",
+      "ipa": "ˈprɛdʒədəst",
+      "zh": "有成见，了解事实前已下判断",
+      "en": "influenced by preconceived opinions",
+      "phrase": "a prejudiced view",
+      "parts": [
+        [
+          "pre",
+          "预先"
+        ],
+        [
+          "judice",
+          "判断"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unbiased",
+        "无偏见的"
+      ],
+      "example": [
+        "A prejudiced interviewer can distort the results.",
+        "抱有成见的访谈者可能影响结果。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "tendentious",
+  "distinction": "tendentious 常批评文章带预设立场，partisan 常涉党派阵营，slanted 多指呈现偏向一边。"
+}

@@ -1,0 +1,160 @@
+{
+  "category": "论述",
+  "topic": "极力劝说",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "exhort",
+      "ipa": "ɪɡˈzɔrt",
+      "zh": "敦促，常公开呼吁采取行动",
+      "en": "strongly urge someone to act",
+      "phrase": "exhort voters to participate",
+      "parts": [
+        [
+          "ex",
+          "加强"
+        ],
+        [
+          "hort",
+          "鼓励"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dissuade",
+        "劝阻"
+      ],
+      "example": [
+        "The leader exhorted the team to persevere through challenges.",
+        "领导者激励团队在挑战中坚持。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "implore",
+      "ipa": "ˌɪmˈplɔr",
+      "zh": "恳求，带有焦急或绝望",
+      "en": "beg earnestly for help or action",
+      "phrase": "implore someone to stay",
+      "parts": [
+        [
+          "im",
+          "加强"
+        ],
+        [
+          "plore",
+          "哭喊"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "demand",
+        "强硬要求"
+      ],
+      "example": [
+        "She implored the judge to spare her son.",
+        "她哀求法官饶恕她的儿子。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "beseech",
+      "ipa": "biˈsitʃ",
+      "zh": "苦求，语气庄重或带文学色彩",
+      "en": "ask urgently and earnestly",
+      "phrase": "beseech the court",
+      "parts": [
+        [
+          "be",
+          "加强"
+        ],
+        [
+          "seech",
+          "寻求"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "command",
+        "命令"
+      ],
+      "example": [
+        "I beseech you to reconsider the verdict.",
+        "我恳请您重审这项裁决。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "entreat",
+      "ipa": "ɪnˈtriːt",
+      "zh": "恳请，正式请求对方施恩",
+      "en": "ask someone earnestly",
+      "phrase": "entreat someone to listen",
+      "parts": [
+        [
+          "en",
+          "进入"
+        ],
+        [
+          "treat",
+          "商谈"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "order",
+        "命令"
+      ],
+      "example": [
+        "She entreated the king for mercy on behalf of her son.",
+        "她为儿子向国王恳求宽恕。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "importune",
+      "ipa": "ˌɪmpɔrˈtuːn",
+      "zh": "纠缠恳求，反复请求令人厌烦",
+      "en": "press with repeated unwelcome requests",
+      "phrase": "importune officials for favors",
+      "parts": [
+        [
+          "importune",
+          "不合时宜"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "leave alone",
+        "不再烦扰"
+      ],
+      "example": [
+        "The children would importune their mother for sweets every time they went to the supermarket.",
+        "每次去超市，孩子们都会缠着妈妈要糖果。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "exhort",
+  "distinction": "exhort 呼吁别人采取行动，implore 和 beseech 带强烈恳求意味，importune 还暗示反复纠缠。"
+}

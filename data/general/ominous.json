@@ -1,0 +1,156 @@
+{
+  "category": "通识",
+  "topic": "令人畏惧",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "ominous",
+      "ipa": "ˈɑmənəs",
+      "zh": "不祥，预示坏事将至",
+      "en": "suggesting that something bad will happen",
+      "phrase": "an ominous sign",
+      "parts": [
+        [
+          "omin",
+          "预兆"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "auspicious",
+        "吉利的"
+      ],
+      "example": [
+        "The dark clouds looked ominous before the storm.",
+        "暴风雨前的乌云显得很不祥。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "foreboding",
+      "ipa": "fɔrˈboʊdɪŋ",
+      "zh": "不祥，气氛让人产生预感",
+      "en": "giving a sense of approaching trouble",
+      "phrase": "a foreboding silence",
+      "parts": [
+        [
+          "fore",
+          "预先"
+        ],
+        [
+          "bode",
+          "预示"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reassuring",
+        "令人安心的"
+      ],
+      "example": [
+        "A foreboding silence filled the hall.",
+        "大厅里一片令人不安的寂静。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "menacing",
+      "ipa": "ˈmɛnəsɪŋ",
+      "zh": "有威胁，感觉危险正逼近",
+      "en": "appearing likely to cause harm",
+      "phrase": "a menacing gesture",
+      "parts": [
+        [
+          "menace",
+          "威胁"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reassuring",
+        "令人安心的"
+      ],
+      "example": [
+        "The dog let out a menacing growl.",
+        "那条狗发出一声威胁性的低吼。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "sinister",
+      "ipa": "ˈsɪnɪstɝ",
+      "zh": "阴险，表面下似乎潜藏恶意",
+      "en": "suggesting hidden evil or danger",
+      "phrase": "a sinister motive",
+      "parts": [
+        [
+          "sinister",
+          "拉丁语·左侧的或不祥的"
+        ]
+      ],
+      "note": "拉丁语里有左边的意思，后来英语选择了其中不吉利的含义。现代不表示左撇子。",
+      "contrast": [
+        "benign",
+        "无害的"
+      ],
+      "example": [
+        "The dark alley had a sinister atmosphere.",
+        "那条黑暗的小巷散发着不祥的气息。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "dire",
+      "ipa": "ˈdaɪɝ",
+      "zh": "严峻，强调后果极坏或处境危急",
+      "en": "extremely serious or dreadful",
+      "phrase": "dire consequences",
+      "parts": [
+        [
+          "dirus",
+          "拉丁语·可怕的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "favorable",
+        "有利的"
+      ],
+      "example": [
+        "The country is facing dire economic challenges.",
+        "该国正面临严峻的经济挑战。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "ominous",
+  "distinction": "ominous 像是坏事的预兆，menacing 带直接威胁，dire 可形容已经非常严峻的处境。"
+}

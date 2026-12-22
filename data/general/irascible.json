@@ -1,0 +1,168 @@
+{
+  "category": "通识",
+  "topic": "急躁易怒",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "irascible",
+      "ipa": "ˌɪˈræsɪbəl",
+      "zh": "易怒，侧重性情一点就着",
+      "en": "easily angered",
+      "phrase": "an irascible professor",
+      "parts": [
+        [
+          "irasc",
+          "发怒"
+        ],
+        [
+          "ible",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "even-tempered",
+        "性情平和的"
+      ],
+      "example": [
+        "His irascible temper made negotiations difficult.",
+        "他暴躁的脾气使谈判变得困难。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "petulant",
+      "ipa": "ˈpɛtʃələnt",
+      "zh": "任性烦躁，像孩子般闹脾气",
+      "en": "childishly irritable",
+      "phrase": "a petulant outburst",
+      "parts": [
+        [
+          "petul",
+          "急于索求、冒失"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "even-tempered",
+        "性情平和的"
+      ],
+      "example": [
+        "The petulant child threw his toys on the floor when he was told it was bedtime.",
+        "当被告知该睡觉时，那个任性的孩子把玩具扔在了地上。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "peevish",
+      "ipa": "ˈpivɪʃ",
+      "zh": "易恼，常为小事发牢骚",
+      "en": "irritable over small matters",
+      "phrase": "a peevish complaint",
+      "parts": [
+        [
+          "peev",
+          "词干来源不明，指乖戾"
+        ],
+        [
+          "ish",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "even-tempered",
+        "性情平和的"
+      ],
+      "example": [
+        "The peevish old man shouted at the children for playing on his lawn.",
+        "那个脾气暴躁的老人因孩子们在他的草坪上玩耍而对他们大喊大叫。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "querulous",
+      "ipa": "ˈkwɛrələs",
+      "zh": "爱抱怨，语调流露不满",
+      "en": "habitually complaining",
+      "phrase": "a querulous voice",
+      "parts": [
+        [
+          "quer",
+          "抱怨"
+        ],
+        [
+          "ulous",
+          "有…倾向的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "contented",
+        "满足的"
+      ],
+      "example": [
+        "The tired child became increasingly querulous as bedtime approached.",
+        "随着就寝时间临近，这个疲惫的孩子变得越来越爱闹脾气。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "testy",
+      "ipa": "ˈtɛsti",
+      "zh": "暴躁不耐烦，常见于简短回应",
+      "en": "easily irritated and impatient",
+      "phrase": "a testy exchange",
+      "parts": [
+        [
+          "teste",
+          "古法语·头"
+        ],
+        [
+          "y",
+          "表示具有某种特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "even-tempered",
+        "性情平和的"
+      ],
+      "example": [
+        "The manager became testy when the project deadline was missed.",
+        "经理因项目延期而变得暴躁。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "irascible",
+  "distinction": "irascible 容易发怒，petulant 像小孩闹脾气，querulous 爱抱怨，testy 常指当下不耐烦。"
+}

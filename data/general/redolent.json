@@ -1,0 +1,113 @@
+{
+  "category": "通识",
+  "topic": "唤起联想",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "redolent",
+      "ipa": "ˈredələnt",
+      "zh": "令人想起，带鲜明气息，常接 of",
+      "en": "strongly suggestive of something",
+      "phrase": "redolent of summer",
+      "parts": [
+        [
+          "red",
+          "向外"
+        ],
+        [
+          "ol",
+          "散发气味"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "拉丁语 redolere（散发气味）：re- + olere（闻起来）。",
+      "contrast": [
+        "unsuggestive",
+        "不引起联想的"
+      ],
+      "example": [
+        "The rhetoric was redolent of nineteenth-century liberalism.",
+        "这种修辞使人想到十九世纪自由主义。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "reminiscent",
+      "ipa": "ˌrɛməˈnɪsənt",
+      "zh": "令人回忆起，常指出与过去事物相似",
+      "en": "bringing something else to mind",
+      "phrase": "reminiscent of childhood",
+      "parts": [
+        [
+          "re",
+          "再次"
+        ],
+        [
+          "minisc",
+          "回想"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unlike",
+        "不像…的"
+      ],
+      "example": [
+        "The old photograph was reminiscent of her childhood.",
+        "这张老照片让她想起了童年。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "evocative",
+      "ipa": "ɪˈvɑkətɪv",
+      "zh": "唤起鲜明情绪或画面，常谈艺术",
+      "en": "powerfully calling up images or feelings",
+      "phrase": "an evocative portrait",
+      "parts": [
+        [
+          "e",
+          "向外"
+        ],
+        [
+          "voc",
+          "呼唤"
+        ],
+        [
+          "ative",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "uninspiring",
+        "引不起联想的"
+      ],
+      "example": [
+        "The smell of rain is evocative of my childhood in the countryside.",
+        "雨的气息让我想起乡村的童年时光。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "redolent",
+  "distinction": "redolent of 可从气味引发联想，reminiscent of 多说相似之处，evocative 侧重唤起画面和情绪。"
+}

@@ -1,0 +1,146 @@
+{
+  "category": "政经",
+  "topic": "自主决定",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "discretionary",
+      "ipa": "dɪˈskreʃəneri",
+      "zh": "酌情决定的，决定权交给执行者",
+      "en": "left to personal or official judgment",
+      "phrase": "discretionary spending",
+      "parts": [
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "cret",
+          "分辨、筛选"
+        ],
+        [
+          "ion",
+          "行为或能力，构成 discretion"
+        ],
+        [
+          "ary",
+          "与这种能力有关的"
+        ]
+      ],
+      "note": "discretion 在这里指裁量权。discretionary spending 的额度留给决策者决定，可与 mandatory spending 对照。",
+      "contrast": [
+        "mandatory",
+        "强制的，按规定必须执行的"
+      ],
+      "example": [
+        "The policy combines automatic stabilizers with discretionary measures.",
+        "这项政策结合了自动稳定器与酌情措施。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "optional",
+      "ipa": "ˈɑpʃənəl",
+      "zh": "可选的，规则明确允许省略",
+      "en": "available but not required",
+      "phrase": "an optional course",
+      "parts": [
+        [
+          "opt",
+          "选择"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "mandatory",
+        "强制的"
+      ],
+      "example": [
+        "Wearing a tie is optional for the event.",
+        "活动中系领带是可选的。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "voluntary",
+      "ipa": "ˈvɑləntɛri",
+      "zh": "自愿的，强调本人主动同意",
+      "en": "done of one's own free will",
+      "phrase": "voluntary participation",
+      "parts": [
+        [
+          "volunt",
+          "意愿"
+        ],
+        [
+          "ary",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "compulsory",
+        "强制性的"
+      ],
+      "example": [
+        "She made a voluntary decision to donate her salary to charity.",
+        "她自愿决定将工资捐给慈善机构。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "elective",
+      "ipa": "ɪˈlɛktɪv",
+      "zh": "自选或可择期的，常用于课程和手术",
+      "en": "chosen by preference or scheduled in advance",
+      "phrase": "elective surgery",
+      "parts": [
+        [
+          "e",
+          "向外"
+        ],
+        [
+          "lect",
+          "挑选"
+        ],
+        [
+          "ive",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "mandatory",
+        "强制的"
+      ],
+      "example": [
+        "She took an elective course in photography last semester.",
+        "她上学期选修了一门摄影课程。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "discretionary",
+  "distinction": "discretionary 留给决策者裁量，optional 表示可以不选，voluntary 强调当事人自愿。"
+}

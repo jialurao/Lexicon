@@ -1,0 +1,166 @@
+{
+  "category": "通识",
+  "topic": "自负傲慢",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "hubris",
+      "ipa": "ˈhjubrəs",
+      "zh": "狂妄自大，常预示因自负而失败",
+      "en": "excessive pride inviting downfall",
+      "phrase": "executive hubris",
+      "parts": [
+        [
+          "hybris",
+          "希腊语·骄横"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "humility",
+        "谦逊"
+      ],
+      "example": [
+        "His hubris led him to ignore all warnings, resulting in a spectacular failure.",
+        "他的傲慢使他无视所有警告，最终惨败收场。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "arrogance",
+      "ipa": "ˈɛrəɡəns",
+      "zh": "傲慢，自视高人一等",
+      "en": "an exaggerated sense of superiority",
+      "phrase": "intellectual arrogance",
+      "parts": [
+        [
+          "ar",
+          "表示“属于或涉及…的”"
+        ],
+        [
+          "rog",
+          "索取"
+        ],
+        [
+          "ance",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "humility",
+        "谦逊"
+      ],
+      "example": [
+        "His arrogance made him blind to others' advice.",
+        "他的傲慢使他无视他人的建议。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "vanity",
+      "ipa": "ˈvænəti",
+      "zh": "虚荣，对外貌或成就过于自得",
+      "en": "excessive pride in appearance or success",
+      "phrase": "personal vanity",
+      "parts": [
+        [
+          "van",
+          "空虚"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "modesty",
+        "谦逊"
+      ],
+      "example": [
+        "Her obsession with luxury brands revealed her vanity.",
+        "她对奢侈品牌的痴迷暴露了她的虚荣。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "conceit",
+      "ipa": "kənˈsit",
+      "zh": "自负，对自己的才智评价过高",
+      "en": "an unduly high opinion of oneself",
+      "phrase": "intellectual conceit",
+      "parts": [
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "ceit",
+          "构想"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "humility",
+        "谦逊"
+      ],
+      "example": [
+        "His conceit about his talents annoyed everyone.",
+        "他对才华的自负惹恼了所有人。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "hauteur",
+      "ipa": "oʊˈtɝ",
+      "zh": "高傲，突出待人的疏离和轻蔑",
+      "en": "a manner of cold superiority",
+      "phrase": "aristocratic hauteur",
+      "parts": [
+        [
+          "haut",
+          "法语·高"
+        ],
+        [
+          "eur",
+          "性质"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "humility",
+        "谦逊"
+      ],
+      "example": [
+        "She looked at him with a hauteur that made him feel insignificant.",
+        "她以一种让他觉得自己微不足道的傲慢神情看着他。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "hubris",
+  "distinction": "hubris 常伏笔自负招致失败，vanity 常涉及外貌和虚荣，hauteur 侧重表露在外的傲慢态度。"
+}

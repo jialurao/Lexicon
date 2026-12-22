@@ -1,0 +1,152 @@
+{
+  "category": "学术",
+  "topic": "为数不多",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "meager",
+      "ipa": "ˈmiɡɝ",
+      "zh": "微薄，未达基本需要",
+      "en": "too small to be adequate",
+      "phrase": "a meager income",
+      "parts": [
+        [
+          "maigre",
+          "法语·瘦薄"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "abundant",
+        "丰富的"
+      ],
+      "example": [
+        "The refugees survived on meager rations of bread and water.",
+        "难民们依靠少量的面包和水维持生存。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "scant",
+      "ipa": "ˈskænt",
+      "zh": "寥寥，数量或分量不足",
+      "en": "barely sufficient or very limited",
+      "phrase": "scant evidence",
+      "parts": [
+        [
+          "scant",
+          "古北欧语·短少"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "ample",
+        "充足的"
+      ],
+      "example": [
+        "The team had scant resources to complete the project.",
+        "团队缺乏完成项目的资源。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "sparse",
+      "ipa": "ˈspɑrs",
+      "zh": "稀疏，单位空间里分布很少",
+      "en": "thinly distributed across an area",
+      "phrase": "sparse data",
+      "parts": [
+        [
+          "sparsus",
+          "拉丁语分词·散开的"
+        ]
+      ],
+      "note": "来自拉丁语 spargere（撒开）的分词形式。东西撒得开，单位面积中的数量就少。",
+      "contrast": [
+        "dense",
+        "稠密的"
+      ],
+      "example": [
+        "The population is sparse in this mountainous region.",
+        "这片山区人口稀少。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "exiguous",
+      "ipa": "ɪɡˈzɪɡjuəs",
+      "zh": "极少，书面语中形容资源极度有限",
+      "en": "extremely small in amount",
+      "phrase": "exiguous resources",
+      "parts": [
+        [
+          "ex",
+          "向外"
+        ],
+        [
+          "ig",
+          "驱使或衡量"
+        ],
+        [
+          "uous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "abundant",
+        "丰富的"
+      ],
+      "example": [
+        "The team survived on exiguous rations during the expedition.",
+        "探险期间，团队依靠极少的配给生存。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "paltry",
+      "ipa": "ˈpɔltri",
+      "zh": "少得可笑，含轻蔑或失望",
+      "en": "contemptibly small or poor",
+      "phrase": "a paltry sum",
+      "parts": [
+        [
+          "paltry",
+          "词源有争议·微不足道"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "substantial",
+        "可观的"
+      ],
+      "example": [
+        "He offered a paltry sum for the antique vase.",
+        "他为这个古董花瓶开价低得可笑。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "meager",
+  "distinction": "资金少得不够用是 meager，证据寥寥是 scant，人口分散是 sparse，报酬少得可怜是 paltry。"
+}

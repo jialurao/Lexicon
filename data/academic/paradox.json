@@ -1,0 +1,141 @@
+{
+  "category": "学术",
+  "topic": "自相冲突",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "paradox",
+      "ipa": "ˈpɛrəˌdɑks",
+      "zh": "悖论，看似矛盾却可能为真",
+      "en": "an apparent contradiction that may reveal a truth",
+      "phrase": "a logical paradox",
+      "parts": [
+        [
+          "para",
+          "违背"
+        ],
+        [
+          "dox",
+          "见解"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "truism",
+        "不言自明的常理"
+      ],
+      "example": [
+        "The idea of time travel is full of paradoxes.",
+        "时间旅行的概念充满悖论。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "contradiction",
+      "ipa": "ˌkɑntrəˈdɪkʃən",
+      "zh": "矛盾，两种断言不可能同时成立",
+      "en": "a direct logical conflict",
+      "phrase": "an internal contradiction",
+      "parts": [
+        [
+          "contra",
+          "相反"
+        ],
+        [
+          "dict",
+          "说"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "consistency",
+        "一致"
+      ],
+      "example": [
+        "His actions are in direct contradiction to his words.",
+        "他的行为与言论直接矛盾。"
+      ],
+      "source": "OE/cet6",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "inconsistency",
+      "ipa": "ˌɪnkənˈsɪstənsi",
+      "zh": "不一致，多项表述或行为不吻合",
+      "en": "a failure to agree or remain uniform",
+      "phrase": "an inconsistency in the data",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "con",
+          "一起"
+        ],
+        [
+          "sist",
+          "站立"
+        ],
+        [
+          "ency",
+          "性质"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "consistency",
+        "一致"
+      ],
+      "example": [
+        "A reader spotted an inconsistency between the tables.",
+        "一位读者发现表格之间有一处不一致。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "tension",
+      "ipa": "ˈtɛnʃən",
+      "zh": "张力，目标相互牵制但未必不能并存",
+      "en": "a strain between competing demands",
+      "phrase": "a tension between goals",
+      "parts": [
+        [
+          "tens",
+          "拉紧"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "harmony",
+        "协调"
+      ],
+      "example": [
+        "The policy reflects a tension between efficiency and equity.",
+        "这项政策体现了效率与公平之间的张力。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "paradox",
+  "distinction": "paradox 可以看似矛盾却有道理，contradiction 是陈述互不相容，tension 只表示难以兼顾。"
+}

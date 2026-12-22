@@ -1,0 +1,158 @@
+{
+  "category": "学术",
+  "topic": "公开明显",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "overt",
+      "ipa": "ˈoʊvɝt",
+      "zh": "公开，行为并不加掩饰",
+      "en": "done openly and without concealment",
+      "phrase": "overt hostility",
+      "parts": [
+        [
+          "ouvert",
+          "法语·打开的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "covert",
+        "隐蔽的"
+      ],
+      "example": [
+        "His overt criticism of the policy surprised everyone.",
+        "他对政策的公开批评让所有人感到意外。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "manifest",
+      "ipa": "ˈmænəˌfɛst",
+      "zh": "明显，观察即可看出",
+      "en": "plainly evident to the senses or mind",
+      "phrase": "a manifest error",
+      "parts": [
+        [
+          "mani",
+          "手"
+        ],
+        [
+          "fest",
+          "抓住"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "hidden",
+        "隐藏的"
+      ],
+      "example": [
+        "His anxiety was manifest in his trembling hands.",
+        "他的焦虑通过颤抖的双手显露无遗。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "patent",
+      "ipa": "ˈpætənt",
+      "zh": "显而易见，常强调荒谬或过错",
+      "en": "obvious beyond reasonable doubt",
+      "phrase": "patent nonsense",
+      "parts": [
+        [
+          "pat",
+          "敞开"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obscure",
+        "不明显的"
+      ],
+      "example": [
+        "The two estimates were in patent contradiction.",
+        "两项估计显然相互矛盾。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "blatant",
+      "ipa": "ˈbleɪtənt",
+      "zh": "公然，冒犯或错误毫不掩饰",
+      "en": "glaringly obvious and offensive",
+      "phrase": "a blatant lie",
+      "parts": [
+        [
+          "blatant",
+          "早期指喧闹刺耳，确切构词来源有争议"
+        ]
+      ],
+      "note": "由响得无法忽略，引申为公开到令人反感。如今常修饰 lie、fraud 等负面名词。",
+      "contrast": [
+        "subtle",
+        "不易察觉的"
+      ],
+      "example": [
+        "The politician’s blatant corruption shocked the public.",
+        "这位政客的公然腐败震惊了公众。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "flagrant",
+      "ipa": "ˈfleɪɡrənt",
+      "zh": "恶劣明显，常用于严重违规",
+      "en": "shockingly obvious and wrong",
+      "phrase": "a flagrant violation",
+      "parts": [
+        [
+          "flagr",
+          "燃烧"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "minor",
+        "轻微的"
+      ],
+      "example": [
+        "The judge condemned the flagrant violation of human rights.",
+        "法官谴责了这一公然侵犯人权的行为。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "overt",
+  "distinction": "overt 与 covert 对举，说明行为是否公开。blatant 和 flagrant 往往还谴责行为明显而过分。"
+}

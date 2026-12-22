@@ -1,0 +1,189 @@
+{
+  "category": "学术",
+  "topic": "偏离常态",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "aberrant",
+      "ipa": "æˈbɛrənt",
+      "zh": "偏离常规，常指行为或观测值",
+      "en": "deviating from an expected standard",
+      "phrase": "aberrant behavior",
+      "parts": [
+        [
+          "ab",
+          "离开"
+        ],
+        [
+          "err",
+          "游走"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "typical",
+        "典型的"
+      ],
+      "example": [
+        "The biologist took notes on the aberrant growth pattern observed in the plant sample.",
+        "生物学家记录了在植物样本中观察到的异常生长模式。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "anomalous",
+      "ipa": "əˈnɑmələs",
+      "zh": "反常，某个结果与预测不符",
+      "en": "inconsistent with an expected pattern",
+      "phrase": "an anomalous finding",
+      "parts": [
+        [
+          "an",
+          "不"
+        ],
+        [
+          "homal",
+          "平齐"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "regular",
+        "常规的"
+      ],
+      "example": [
+        "The experiment yielded anomalous results that contradicted the theory.",
+        "实验得出了与理论相悖的异常结果。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "atypical",
+      "ipa": "ˌeɪˈtɪpɪkəl",
+      "zh": "非典型，客观表示没有通常特征",
+      "en": "not representative of its class",
+      "phrase": "an atypical case",
+      "parts": [
+        [
+          "a",
+          "否定"
+        ],
+        [
+          "typ",
+          "典型"
+        ],
+        [
+          "ical",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "typical",
+        "典型的"
+      ],
+      "example": [
+        "This village is atypical of the region.",
+        "这个村庄在当地并不具代表性。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "eccentric",
+      "ipa": "ˌɛkˈsɛntrɪk",
+      "zh": "古怪，常指个人习性独特",
+      "en": "unconventional in a distinctive way",
+      "phrase": "an eccentric inventor",
+      "parts": [
+        [
+          "ec",
+          "离开"
+        ],
+        [
+          "centr",
+          "中心"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "conventional",
+        "合乎常规的"
+      ],
+      "example": [
+        "She was known for her eccentric fashion sense.",
+        "她以古怪的时尚品味闻名。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "incongruous",
+      "ipa": "ˌɪŋˈkɔŋruəs",
+      "zh": "不协调，与周围情境格格不入",
+      "en": "out of keeping with the surroundings",
+      "phrase": "an incongruous detail",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "gru",
+          "吻合"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "congruous",
+        "协调的"
+      ],
+      "example": [
+        "The modern sculpture looks incongruous in the medieval castle.",
+        "这座现代雕塑在中世纪城堡中显得格格不入。"
+      ],
+      "source": "OE/toefl",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "aberrant",
+  "distinction": "anomalous 描述偏离模型预期的结果，atypical 只说少见。一个人举止古怪，常用 eccentric。"
+}

@@ -1,0 +1,196 @@
+{
+  "category": "论述",
+  "topic": "否认反驳",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "refute",
+      "ipa": "rɪfˈjut",
+      "zh": "驳倒，拿出证据证明主张错误",
+      "en": "show a claim to be false",
+      "phrase": "refute a hypothesis",
+      "parts": [
+        [
+          "re",
+          "向后、回击"
+        ],
+        [
+          "futare",
+          "拟构的拉丁语形式，意为击打"
+        ]
+      ],
+      "note": "拉丁语 refutare 有击退或驳回之义。若只想描述对方表示不赞同，用 dispute 更稳妥。",
+      "contrast": [
+        "confirm",
+        "证实"
+      ],
+      "example": [
+        "The scientist refuted the theory with solid experimental data.",
+        "科学家用扎实的实验数据驳斥了这一理论。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "rebut",
+      "ipa": "riˈbət",
+      "zh": "反驳，提出相反理由回应质疑",
+      "en": "answer a claim with counterarguments",
+      "phrase": "rebut an allegation",
+      "parts": [
+        [
+          "re",
+          "回"
+        ],
+        [
+          "but",
+          "推击"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "affirm",
+        "确认"
+      ],
+      "example": [
+        "She used the original letters to rebut the accusation.",
+        "她用信件原件反驳了这项指控。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "contest",
+      "ipa": "kənˈtest",
+      "zh": "质疑，正式对有效性提出异议",
+      "en": "challenge the validity of",
+      "phrase": "contest a ruling",
+      "parts": [
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "test",
+          "作证"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "accept",
+        "接受"
+      ],
+      "example": [
+        "Two candidates decided to contest the result.",
+        "两名候选人决定对结果提出异议。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "dispute",
+      "ipa": "dɪˈspjut",
+      "zh": "争议，对说法真实性表示不同意见",
+      "en": "question the truth or accuracy of",
+      "phrase": "dispute a figure",
+      "parts": [
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "pute",
+          "考虑"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "concede",
+        "承认"
+      ],
+      "example": [
+        "I do not dispute the figures, only their interpretation.",
+        "我质疑的只是对数字的解读。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "gainsay",
+      "ipa": "ˈɡeɪnˌseɪ",
+      "zh": "否认，正式语体中常用于否定句",
+      "en": "deny or contradict",
+      "phrase": "hard to gainsay",
+      "parts": [
+        [
+          "gain",
+          "反对"
+        ],
+        [
+          "say",
+          "说"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "affirm",
+        "确认"
+      ],
+      "example": [
+        "No one dared to gainsay the king's decree.",
+        "无人敢反驳国王的法令。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "impugn",
+      "ipa": "ˌɪmˈpjun",
+      "zh": "攻击动机、诚信或可信度",
+      "en": "challenge integrity or credibility",
+      "phrase": "impugn someone's motives",
+      "parts": [
+        [
+          "im",
+          "向着"
+        ],
+        [
+          "pugn",
+          "作战"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "vouch for",
+        "担保"
+      ],
+      "example": [
+        "She did not impugn his ability to lead, but questioned his decision-making process.",
+        "她并未质疑他的领导能力，但对他的决策过程提出了疑问。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "refute",
+  "distinction": "rebut 是提出反驳，refute 在严谨写作里通常暗示已经证明对方错误。contest 或 dispute 只表示提出异议。"
+}

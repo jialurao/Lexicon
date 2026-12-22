@@ -1,0 +1,175 @@
+{
+  "category": "论述",
+  "topic": "贬低名誉",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "disparage",
+      "ipa": "dɪˈspɛrɪdʒ",
+      "zh": "贬低价值，使人显得不重要",
+      "en": "speak slightingly of someone's worth",
+      "phrase": "disparage rivals",
+      "parts": [
+        [
+          "dis",
+          "否定"
+        ],
+        [
+          "par",
+          "同等"
+        ],
+        [
+          "age",
+          "源自古法语parage·同等身份"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "extol",
+        "盛赞"
+      ],
+      "example": [
+        "She refused to disparage her opponent during the debate.",
+        "她在辩论中拒绝贬低对手。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "belittle",
+      "ipa": "bɪˈlɪtəl",
+      "zh": "小看成就，让努力显得微不足道",
+      "en": "make an achievement seem trivial",
+      "phrase": "belittle an achievement",
+      "parts": [
+        [
+          "be",
+          "使"
+        ],
+        [
+          "little",
+          "小的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "magnify",
+        "放大重要性"
+      ],
+      "example": [
+        "She felt belittled by his sarcastic remarks.",
+        "他的讽刺言论让她感到被轻视。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "denigrate",
+      "ipa": "ˈdɛnəˌɡreɪt",
+      "zh": "抹黑，以不公评价损害名誉",
+      "en": "unfairly attack a reputation",
+      "phrase": "denigrate a colleague",
+      "parts": [
+        [
+          "de",
+          "彻底"
+        ],
+        [
+          "nigr",
+          "黑"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "extol",
+        "盛赞"
+      ],
+      "example": [
+        "The article unfairly denigrates his achievements.",
+        "这篇文章不公正地贬低了他的成就。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "vilify",
+      "ipa": "ˈvɪlɪˌfaɪ",
+      "zh": "丑化，将人描绘成恶徒",
+      "en": "portray as wicked or contemptible",
+      "phrase": "vilify an opponent",
+      "parts": [
+        [
+          "vil",
+          "低贱"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "extol",
+        "盛赞"
+      ],
+      "example": [
+        "The politician was vilified by the media for his controversial statements.",
+        "这位政治家因争议性言论遭到媒体诋毁。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "malign",
+      "ipa": "məˈlaɪn",
+      "zh": "恶意中伤，常暗示内容失实",
+      "en": "speak harmful untruths about",
+      "phrase": "unfairly malign someone",
+      "parts": [
+        [
+          "mal",
+          "坏"
+        ],
+        [
+          "ign",
+          "拉丁语中表示本性的成分"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "commend",
+        "称赞"
+      ],
+      "example": [
+        "She felt the need to malign his character in order to get the promotion.",
+        "她觉得有必要诋毁他的人品以获得晋升。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "disparage",
+  "distinction": "disparage 贬低价值，belittle 轻看能力或重要性，vilify 和 malign 则常涉及恶意毁坏名誉。"
+}

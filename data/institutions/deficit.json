@@ -1,0 +1,147 @@
+{
+  "category": "政经",
+  "topic": "财务短缺",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "deficit",
+      "ipa": "ˈdɛfəsət",
+      "zh": "赤字，一段时期内支出超过收入的差额",
+      "en": "an excess of spending over income",
+      "phrase": "a budget deficit",
+      "parts": [
+        [
+          "de",
+          "向下、离开，引出不足之意"
+        ],
+        [
+          "fic",
+          "来自 facere，做、完成"
+        ],
+        [
+          "it",
+          "拉丁语第三人称单数动词结尾"
+        ]
+      ],
+      "note": "拉丁语 deficit 是动词 deficere 的变位，意为“还缺少”。英语保留了这个完整形式作名词。",
+      "contrast": [
+        "surplus",
+        "盈余"
+      ],
+      "example": [
+        "The government is struggling to reduce the budget deficit.",
+        "政府正努力减少预算赤字。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "shortfall",
+      "ipa": "ˈʃɔrtˌfɔl",
+      "zh": "缺口，实际数低于所需或预期",
+      "en": "the amount by which a target is missed",
+      "phrase": "a funding shortfall",
+      "parts": [
+        [
+          "short",
+          "不足"
+        ],
+        [
+          "fall",
+          "落差"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "surplus",
+        "盈余"
+      ],
+      "example": [
+        "The project was delayed due to a funding shortfall.",
+        "该项目因资金短缺而延误。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "arrears",
+      "ipa": "ɝˈɪrz",
+      "zh": "拖欠款，指逾期未付的部分",
+      "en": "payments that remain overdue",
+      "phrase": "rent arrears",
+      "parts": [
+        [
+          "arrear",
+          "来自古法语ariere·落后"
+        ],
+        [
+          "s",
+          "复数"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "advance payment",
+        "预付款"
+      ],
+      "example": [
+        "The tenant fell into arrears after losing his job.",
+        "租客失业后开始拖欠房租。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "additional": [
+        [
+          "outstanding balance",
+          "指全部未结余额，其中可能包括还没到期的款项",
+          "an outstanding balance"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "liability",
+      "ipa": "ˌlaɪəˈbɪlɪti",
+      "zh": "负债，已有偿付义务但未必逾期",
+      "en": "a financial obligation owed to another party",
+      "phrase": "a tax liability",
+      "parts": [
+        [
+          "liable",
+          "负有责任"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "会计语境中强调现有义务。一般英语里的 a liability 还可指会给团队带来麻烦的人或事。",
+      "contrast": [
+        "asset",
+        "资产"
+      ],
+      "example": [
+        "The lease creates a long-term liability.",
+        "这份租约产生了一笔长期负债。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "additional": [
+        [
+          "obligation",
+          "强调必须履行的责任，未必能用金钱衡量",
+          "a contractual obligation"
+        ]
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "deficit",
+  "distinction": "deficit 比较一段时期的收支，shortfall 比较实际与所需，arrears 指逾期未付款，liability 可以尚未到期。"
+}

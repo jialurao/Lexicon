@@ -1,0 +1,181 @@
+{
+  "category": "通识",
+  "topic": "善意关怀",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "benevolent",
+      "ipa": "bəˈnɛvələnt",
+      "zh": "仁慈，有帮助他人的善意",
+      "en": "well meaning and kindly",
+      "phrase": "a benevolent donor",
+      "parts": [
+        [
+          "bene",
+          "好"
+        ],
+        [
+          "vol",
+          "意愿"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "malevolent",
+        "恶意的"
+      ],
+      "example": [
+        "The benevolent old man donated his entire fortune to the orphanage.",
+        "这位仁慈的老人将全部财产捐给了孤儿院。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "altruistic",
+      "ipa": "ˌɔltruˈɪstɪk",
+      "zh": "利他，关注他人利益胜过自身",
+      "en": "concerned selflessly with others' welfare",
+      "phrase": "altruistic behavior",
+      "parts": [
+        [
+          "autrui",
+          "法语·他人"
+        ],
+        [
+          "istic",
+          "具有…倾向的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "selfish",
+        "自私的"
+      ],
+      "example": [
+        "Her altruistic actions inspired everyone in the community.",
+        "她的无私行为激励了社区的每一个人。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "compassionate",
+      "ipa": "kəmˈpæʃənət",
+      "zh": "有同情心，见人受苦想帮助",
+      "en": "feeling sympathy and a desire to help",
+      "phrase": "compassionate care",
+      "parts": [
+        [
+          "com",
+          "共同"
+        ],
+        [
+          "pass",
+          "受苦"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ],
+        [
+          "ate",
+          "形容词尾，表示具有这种性质"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "callous",
+        "冷酷的"
+      ],
+      "example": [
+        "She gave him a compassionate smile.",
+        "她向他投以同情的微笑。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "empathetic",
+      "ipa": "ˌɛmpəˈθɛtɪk",
+      "zh": "有共情能力，能体会他人处境",
+      "en": "able to understand another person's feelings",
+      "phrase": "an empathetic listener",
+      "parts": [
+        [
+          "em",
+          "在内"
+        ],
+        [
+          "path",
+          "感受"
+        ],
+        [
+          "etic",
+          "形容词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "callous",
+        "冷酷的"
+      ],
+      "example": [
+        "An empathetic interviewer can put a nervous guest at ease.",
+        "有同理心的采访者能让紧张的嘉宾放松。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "solicitous",
+      "ipa": "səˈlɪsətəs",
+      "zh": "关切，细心照料且带担忧",
+      "en": "showing attentive concern",
+      "phrase": "solicitous about her health",
+      "parts": [
+        [
+          "sollicit",
+          "挂心"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "callous",
+        "冷酷的"
+      ],
+      "example": [
+        "She was solicitous about her friend's health after the accident.",
+        "她在事故后对朋友的健康十分关切。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "benevolent",
+  "distinction": "benevolent 有善意，altruistic 以他人利益为先，empathetic 能体会他人感受，compassionate 还含关怀。"
+}

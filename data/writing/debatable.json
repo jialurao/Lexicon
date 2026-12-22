@@ -1,0 +1,129 @@
+{
+  "category": "论述",
+  "topic": "论证可质疑",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "debatable",
+      "ipa": "dəˈbeɪtəbəl",
+      "zh": "可争论，双方均可给出理由",
+      "en": "open to reasonable disagreement",
+      "phrase": "a debatable point",
+      "parts": [
+        [
+          "debate",
+          "辩论"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "indisputable",
+        "不容置疑的"
+      ],
+      "example": [
+        "The effectiveness of this policy is highly debatable.",
+        "这项政策的有效性极具争议性。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "moot",
+      "ipa": "ˈmut",
+      "zh": "有争议，美式英语中常指已无实际意义",
+      "en": "open to debate or no longer practically relevant",
+      "phrase": "a moot question",
+      "parts": [
+        [
+          "moot",
+          "古英语·集会议事"
+        ]
+      ],
+      "note": "古英语里指议事集会。英式用法常说一个问题有争议，美式用法也常说问题已无实际影响。",
+      "contrast": [
+        "relevant",
+        "仍有实际意义的"
+      ],
+      "example": [
+        "Once the lease expired, the rent dispute became moot.",
+        "租约到期后，这场租金争议就失去了实际意义。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "questionable",
+      "ipa": "ˈkwɛstʃənəbəl",
+      "zh": "可疑，暗示质量或道德有问题",
+      "en": "of doubtful merit or propriety",
+      "phrase": "questionable motives",
+      "parts": [
+        [
+          "question",
+          "质疑"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "sound",
+        "可靠的"
+      ],
+      "example": [
+        "The results depend on a questionable assumption.",
+        "结果取决于一条值得怀疑的假设。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "untenable",
+      "ipa": "ənˈtɛnəbəl",
+      "zh": "站不住脚，面对证据无法坚持",
+      "en": "impossible to defend or maintain",
+      "phrase": "an untenable position",
+      "parts": [
+        [
+          "un",
+          "否定，表示不、无"
+        ],
+        [
+          "ten",
+          "持有"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "defensible",
+        "可辩护的"
+      ],
+      "example": [
+        "His argument was logically untenable and quickly dismissed.",
+        "他的论点逻辑上站不住脚，很快被驳斥。"
+      ],
+      "source": "OE/tem",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "debatable",
+  "distinction": "debatable 仍可讨论，questionable 已带怀疑，untenable 更强，表示无法坚持。美式英语中 moot 常指已无实际意义。"
+}

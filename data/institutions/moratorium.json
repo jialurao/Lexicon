@@ -1,0 +1,138 @@
+{
+  "category": "政经",
+  "topic": "暂停与缓冲",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "moratorium",
+      "ipa": "ˌmɔrəˈtɔriəm",
+      "zh": "暂停令，约定一段时间不实施某事",
+      "en": "an officially agreed temporary halt",
+      "phrase": "a moratorium on lending",
+      "parts": [
+        [
+          "mor",
+          "延迟"
+        ],
+        [
+          "atorium",
+          "表示安排"
+        ]
+      ],
+      "note": "可联系拉丁语 mora（拖延）。语境常交代暂停的行为以及有效期。",
+      "contrast": [
+        "resumption",
+        "恢复进行"
+      ],
+      "example": [
+        "The government declared a moratorium on new oil drilling permits.",
+        "政府宣布暂停发放新的石油钻探许可。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "hiatus",
+      "ipa": "haɪˈeɪtəs",
+      "zh": "中断，连续过程中的空档",
+      "en": "a gap in an ongoing sequence",
+      "phrase": "a brief hiatus",
+      "parts": [
+        [
+          "hia",
+          "张口"
+        ],
+        [
+          "tus",
+          "拉丁名词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "resumption",
+        "恢复进行"
+      ],
+      "example": [
+        "The TV series will go on a three-month hiatus after this season.",
+        "该电视剧本季结束后将停播三个月。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "respite",
+      "ipa": "ˈrɛspɪt",
+      "zh": "喘息，暂时摆脱压力",
+      "en": "a short break from difficulty",
+      "phrase": "a respite from inflation",
+      "parts": [
+        [
+          "re",
+          "回"
+        ],
+        [
+          "spite",
+          "看或考虑"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "continued strain",
+        "持续压力"
+      ],
+      "example": [
+        "The rain brought a welcome respite from the summer heat.",
+        "雨水为炎夏带来了难得的清凉。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "abeyance",
+      "ipa": "əˈbeɪəns",
+      "zh": "搁置，常用 in abeyance 表示悬而待决",
+      "en": "a state of temporary suspension",
+      "phrase": "hold in abeyance",
+      "parts": [
+        [
+          "a",
+          "朝向"
+        ],
+        [
+          "bey",
+          "张口等待"
+        ],
+        [
+          "ance",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "resumption",
+        "恢复进行"
+      ],
+      "example": [
+        "The project is held in abeyance until further funding is secured.",
+        "该项目被暂时搁置，直到获得进一步资金。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "moratorium",
+  "distinction": "moratorium 常由政策正式规定暂停，hiatus 只表示中断，respite 强调短暂喘息，in abeyance 表示搁置。"
+}

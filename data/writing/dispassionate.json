@@ -1,0 +1,154 @@
+{
+  "category": "论述",
+  "topic": "不偏不倚",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "dispassionate",
+      "ipa": "dɪsˈpæʃənət",
+      "zh": "冷静客观，克制感情色彩",
+      "en": "free from the influence of strong emotion",
+      "phrase": "a dispassionate appraisal",
+      "parts": [
+        [
+          "dis",
+          "去除"
+        ],
+        [
+          "passion",
+          "激情"
+        ],
+        [
+          "ate",
+          "具有这种状态"
+        ]
+      ],
+      "note": "dis-（去除、否定）+ passion（强烈感情），并非缺乏关心，而是克制情绪影响。",
+      "contrast": [
+        "emotional",
+        "情绪化的"
+      ],
+      "example": [
+        "A dispassionate assessment is needed before revising the policy.",
+        "修订政策前需要冷静客观地评估。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "impartial",
+      "ipa": "ˌɪmˈpɑrʃəl",
+      "zh": "公正，不偏袒争议中的任一方",
+      "en": "not favoring either side",
+      "phrase": "an impartial judge",
+      "parts": [
+        [
+          "im",
+          "否定"
+        ],
+        [
+          "part",
+          "一方"
+        ],
+        [
+          "ial",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "biased",
+        "有偏见的"
+      ],
+      "example": [
+        "The judge remained impartial throughout the trial.",
+        "法官在整个审判过程中保持公正。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "disinterested",
+      "ipa": "dɪˈsɪnrɪstɪd",
+      "zh": "无私，没有个人利益牵涉其中",
+      "en": "free from personal stake or self-interest",
+      "phrase": "disinterested advice",
+      "parts": [
+        [
+          "dis",
+          "没有"
+        ],
+        [
+          "interest",
+          "利害关系"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "self-interested",
+        "有私利的"
+      ],
+      "example": [
+        "We asked a disinterested expert to assess the bids.",
+        "我们请了一位没有利害关系的专家评估投标。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "evenhanded",
+      "ipa": "ˈivənˈhændɪd",
+      "zh": "一碗水端平，强调采用相同尺度",
+      "en": "fair in the treatment of different sides",
+      "phrase": "an evenhanded approach",
+      "parts": [
+        [
+          "even",
+          "均衡"
+        ],
+        [
+          "hand",
+          "手"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "biased",
+        "有偏见的"
+      ],
+      "example": [
+        "The judge was known for his evenhanded treatment of all defendants.",
+        "这位法官以对所有被告一视同仁而闻名。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "dispassionate",
+  "distinction": "dispassionate 强调不被情绪左右，disinterested 在这里指无利害关系。表达没兴趣通常用 uninterested。"
+}

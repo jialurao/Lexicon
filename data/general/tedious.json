@@ -1,0 +1,166 @@
+{
+  "category": "通识",
+  "topic": "引人厌倦",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "tedious",
+      "ipa": "ˈtidiəs",
+      "zh": "冗长乏味，耗费耐心",
+      "en": "tiresome through length or repetition",
+      "phrase": "a tedious task",
+      "parts": [
+        [
+          "tedi",
+          "厌倦"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "engaging",
+        "引人入胜的"
+      ],
+      "example": [
+        "The lecture was so tedious that half the audience fell asleep.",
+        "这场讲座冗长乏味，半数听众都睡着了。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "monotonous",
+      "ipa": "məˈnɑtənəs",
+      "zh": "单调，缺少任何变化",
+      "en": "dull through lack of variation",
+      "phrase": "a monotonous voice",
+      "parts": [
+        [
+          "mono",
+          "单一"
+        ],
+        [
+          "ton",
+          "音调"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "varied",
+        "多样的"
+      ],
+      "example": [
+        "The lecturer's monotonous voice made the students drowsy.",
+        "讲师单调的声音让学生们昏昏欲睡。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "insipid",
+      "ipa": "ˌɪnˈsɪpəd",
+      "zh": "索然无味，缺乏特色或活力",
+      "en": "lacking flavor or interest",
+      "phrase": "an insipid story",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "sip",
+          "尝味"
+        ],
+        [
+          "id",
+          "形容词尾，表示处于某种状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "engaging",
+        "引人入胜的"
+      ],
+      "example": [
+        "The soup was rather insipid and needed more seasoning.",
+        "这汤相当淡而无味，需要多加些调料。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "vapid",
+      "ipa": "ˈvæpɪd",
+      "zh": "空洞乏味，思想内容贫乏",
+      "en": "dull because lacking substance",
+      "phrase": "vapid conversation",
+      "parts": [
+        [
+          "vapidus",
+          "拉丁语，酒走了味的"
+        ]
+      ],
+      "note": "酒失去了滋味，谈话也会失去内容。现代常形容评论或娱乐节目空洞乏味。",
+      "contrast": [
+        "stimulating",
+        "有启发性的"
+      ],
+      "example": [
+        "The critic dismissed the film as vapid and uninspired.",
+        "评论家认为这部电影乏味无趣，缺乏灵感。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "jejune",
+      "ipa": "ˌdʒɛˈdʒun",
+      "zh": "幼稚浅薄，常批评评论缺乏深度",
+      "en": "naive or intellectually thin",
+      "phrase": "a jejune remark",
+      "parts": [
+        [
+          "ieiunus",
+          "拉丁语，空腹的、贫乏的"
+        ]
+      ],
+      "note": "由缺少食物引申为内容空洞。它也可形容想法不成熟，具体要看上下文。",
+      "contrast": [
+        "substantial",
+        "有内容的"
+      ],
+      "example": [
+        "The lecture was so jejune that half the audience fell asleep.",
+        "这场讲座枯燥至极，半数听众都睡着了。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "tedious",
+  "distinction": "tedious 让人感觉耗时又无聊，monotonous 缺少变化，vapid 与 jejune 常批评内容空洞。"
+}

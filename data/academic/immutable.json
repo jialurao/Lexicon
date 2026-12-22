@@ -1,0 +1,206 @@
+{
+  "category": "学术",
+  "topic": "无法改变",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "immutable",
+      "ipa": "ˌɪmˈjutəbəl",
+      "zh": "不变，本性或规则无法改变",
+      "en": "incapable of change",
+      "phrase": "an immutable law",
+      "parts": [
+        [
+          "im",
+          "否定"
+        ],
+        [
+          "mut",
+          "改变"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "mutable",
+        "可变化的"
+      ],
+      "example": [
+        "The laws of physics are considered immutable in classical mechanics.",
+        "经典力学中，物理定律被视为不可改变的。"
+      ],
+      "source": "OE/toefl",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "irrevocable",
+      "ipa": "ˌɪˈrɛvəkəbəl",
+      "zh": "不可撤回，针对决定或承诺",
+      "en": "impossible to cancel or withdraw",
+      "phrase": "an irrevocable decision",
+      "parts": [
+        [
+          "ir",
+          "否定"
+        ],
+        [
+          "re",
+          "回"
+        ],
+        [
+          "voc",
+          "召唤"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "revocable",
+        "可撤销的"
+      ],
+      "example": [
+        "The judge’s decision is irrevocable.",
+        "法官的判决不可撤销。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "irreversible",
+      "ipa": "ˌɪrɪˈvɝsəbəl",
+      "zh": "不可逆，无法恢复原状",
+      "en": "impossible to undo or reverse",
+      "phrase": "irreversible damage",
+      "parts": [
+        [
+          "ir",
+          "否定"
+        ],
+        [
+          "re",
+          "向回"
+        ],
+        [
+          "vers",
+          "转动"
+        ],
+        [
+          "ible",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reversible",
+        "可逆的"
+      ],
+      "example": [
+        "Climate change may soon reach an irreversible tipping point.",
+        "气候变化可能很快达到不可逆转的临界点。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "inviolable",
+      "ipa": "ˌɪnˈvaɪələbəl",
+      "zh": "不可侵犯，带规范性保护",
+      "en": "never to be violated",
+      "phrase": "an inviolable right",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "viol",
+          "侵犯"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "violable",
+        "可侵犯的"
+      ],
+      "example": [
+        "The privacy of personal correspondence is considered inviolable in many legal systems.",
+        "个人通信隐私在许多法律体系中被视为不可侵犯。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "additional": [
+        [
+          "sacrosanct",
+          "强调神圣不可质疑，语气更有感情色彩",
+          "a sacrosanct principle"
+        ]
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "inalienable",
+      "ipa": "ˌɪˈneɪljənəbəl",
+      "zh": "不可剥夺或转让，常说基本权利",
+      "en": "incapable of rightful transfer or removal",
+      "phrase": "inalienable rights",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "alien",
+          "转让"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "alienable",
+        "可转让的"
+      ],
+      "example": [
+        "The Declaration of Independence asserts that all people have certain inalienable rights.",
+        "《独立宣言》断言所有人都拥有某些不可剥夺的权利。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "additional": [
+        [
+          "nontransferable",
+          "强调不能交给别人，未必带天赋权利的价值判断",
+          "a nontransferable right"
+        ]
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "immutable",
+  "distinction": "immutable 不能改变，irrevocable 不能撤销，irreversible 不能恢复原状。权利不可剥夺用 inalienable。"
+}

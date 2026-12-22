@@ -1,0 +1,173 @@
+{
+  "category": "论述",
+  "topic": "言辞夸张",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "grandiloquent",
+      "ipa": "ɡrænˈdɪləkwənt",
+      "zh": "夸夸其谈，刻意使用华丽大词",
+      "en": "using pompously elaborate language",
+      "phrase": "a grandiloquent speech",
+      "parts": [
+        [
+          "grand",
+          "宏大"
+        ],
+        [
+          "i",
+          "连接音"
+        ],
+        [
+          "loqu",
+          "说话"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "plain",
+        "朴实的"
+      ],
+      "example": [
+        "His grandiloquent speech contained few concrete proposals.",
+        "他那番夸夸其谈里几乎没有具体建议。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "bombastic",
+      "ipa": "bɑmˈbæstɪk",
+      "zh": "夸大空洞，声势远超实际内容",
+      "en": "inflated in language but thin in substance",
+      "phrase": "bombastic rhetoric",
+      "parts": [
+        [
+          "bombast",
+          "棉花填料"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "plain",
+        "朴实的"
+      ],
+      "example": [
+        "The politician's bombastic speech was full of grandiose promises but lacked any concrete plans.",
+        "这位政客浮夸的演讲充满了不切实际的承诺，却没有任何具体的计划。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "pompous",
+      "ipa": "ˈpɑmpəs",
+      "zh": "自命不凡，说话和举止故作庄严",
+      "en": "affectedly dignified and self-important",
+      "phrase": "a pompous manner",
+      "parts": [
+        [
+          "pomp",
+          "排场"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unassuming",
+        "谦逊的"
+      ],
+      "example": [
+        "His pompous speech bored the audience.",
+        "他浮夸的演讲让听众感到无聊。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "turgid",
+      "ipa": "ˈtɝdʒɪd",
+      "zh": "浮夸臃肿，行文令人读得吃力",
+      "en": "swollen and laborious in style",
+      "phrase": "turgid prose",
+      "parts": [
+        [
+          "turg",
+          "膨胀"
+        ],
+        [
+          "id",
+          "形容词尾，表示处于某种状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "lucid",
+        "明晰的"
+      ],
+      "example": [
+        "The author's turgid prose made the novel difficult to finish.",
+        "作者浮夸的散文风格使得这部小说难以读完。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "florid",
+      "ipa": "ˈflɔrəd",
+      "zh": "辞藻华丽，修饰可能过多",
+      "en": "ornate and heavily embellished",
+      "phrase": "florid language",
+      "parts": [
+        [
+          "flor",
+          "花"
+        ],
+        [
+          "id",
+          "形容词尾，表示处于某种状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "plain",
+        "朴实的"
+      ],
+      "example": [
+        "The ballroom was decorated in a florid style, with ornate gilded carvings and frescoed ceilings.",
+        "舞厅装饰华丽，有镀金的华丽雕刻和壁画天花板。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "grandiloquent",
+  "distinction": "grandiloquent 措辞宏大，bombastic 暗示空洞夸张，pompous 显得自命不凡，florid 偏重修饰过多。"
+}

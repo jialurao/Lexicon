@@ -1,0 +1,160 @@
+{
+  "category": "通识",
+  "topic": "机敏能干",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "adroit",
+      "ipa": "əˈdrɔɪt",
+      "zh": "熟练机敏，善处理微妙局面",
+      "en": "skillful in handling difficult situations",
+      "phrase": "adroit diplomacy",
+      "parts": [
+        [
+          "a",
+          "朝向"
+        ],
+        [
+          "droit",
+          "法语·右或正"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "inept",
+        "笨拙无能的"
+      ],
+      "example": [
+        "She is adroit at handling difficult situations.",
+        "她善于处理棘手的情况。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "deft",
+      "ipa": "ˈdɛft",
+      "zh": "灵巧，动作轻快又准确",
+      "en": "neatly skillful and quick",
+      "phrase": "a deft touch",
+      "parts": [
+        [
+          "dæfte",
+          "古英语，温和合宜的"
+        ]
+      ],
+      "note": "词义后来转向动作娴熟利落，如 a deft touch。加上 -ly 可构成副词 deftly。",
+      "contrast": [
+        "inept",
+        "笨拙无能的"
+      ],
+      "example": [
+        "The chef's deft fingers shaped the dumplings in seconds.",
+        "厨师灵巧的手指几秒内就包好了饺子。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "dexterous",
+      "ipa": "ˈdekstərəs",
+      "zh": "手巧，强调精细操作能力",
+      "en": "skillful with the hands",
+      "phrase": "dexterous fingers",
+      "parts": [
+        [
+          "dexter",
+          "右手"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "clumsy",
+        "笨拙的"
+      ],
+      "example": [
+        "The dexterous surgeon completed the intricate procedure with ease.",
+        "这位手法娴熟的外科医生轻松地完成了这项复杂的手术。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "adept",
+      "ipa": "əˈdɛpt",
+      "zh": "精通，搭配 at 或 in 指明技能",
+      "en": "highly skilled at something",
+      "phrase": "adept at negotiation",
+      "parts": [
+        [
+          "ad",
+          "朝向、接近"
+        ],
+        [
+          "ept",
+          "取得"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "inept",
+        "笨拙无能的"
+      ],
+      "example": [
+        "She is adept at solving complex problems under pressure.",
+        "她擅长在压力下解决复杂问题。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "resourceful",
+      "ipa": "riˈsɔrsfəl",
+      "zh": "足智多谋，能就地找到解决办法",
+      "en": "good at devising solutions with limited means",
+      "phrase": "a resourceful team",
+      "parts": [
+        [
+          "resource",
+          "可用办法"
+        ],
+        [
+          "ful",
+          "富有…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "helpless",
+        "束手无策的"
+      ],
+      "example": [
+        "She was resourceful enough to turn a broken ladder into a bookshelf.",
+        "她足智多谋，把坏掉的梯子改成了书架。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "adroit",
+  "distinction": "谈判手腕高明用 adroit，动作熟练利落用 deft，手指灵巧用 dexterous，善于想办法用 resourceful。"
+}

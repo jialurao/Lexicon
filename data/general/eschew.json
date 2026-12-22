@@ -1,0 +1,158 @@
+{
+  "category": "通识",
+  "topic": "躲避退缩",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "eschew",
+      "ipa": "ɛsˈtʃu",
+      "zh": "有意避用，常表达原则性的选择",
+      "en": "deliberately avoid a practice",
+      "phrase": "eschew jargon",
+      "parts": [
+        [
+          "eschiver",
+          "古法语·避开"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "embrace",
+        "欣然接受"
+      ],
+      "example": [
+        "He eschews social media to focus on his studies.",
+        "他回避社交媒体以专注学业。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "shun",
+      "ipa": "ˈʃən",
+      "zh": "刻意疏远人群或远离某事",
+      "en": "keep away from deliberately",
+      "phrase": "shun publicity",
+      "parts": [
+        [
+          "shun",
+          "古英语·避开"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "embrace",
+        "欣然接受"
+      ],
+      "example": [
+        "She shuns social media to protect her privacy.",
+        "她避开社交媒体以保护隐私。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "evade",
+      "ipa": "iˈveɪd",
+      "zh": "规避，常带逃避义务或追查之意",
+      "en": "escape a duty or pursuer by cleverness",
+      "phrase": "evade responsibility",
+      "parts": [
+        [
+          "e",
+          "向外"
+        ],
+        [
+          "vade",
+          "走"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "face",
+        "面对"
+      ],
+      "example": [
+        "The suspect tried to evade arrest by hiding in a warehouse.",
+        "嫌疑人试图躲在仓库里逃避逮捕。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "elude",
+      "ipa": "ɪˈlud",
+      "zh": "逃脱，主语常是抓不住的目标或答案",
+      "en": "escape capture or understanding",
+      "phrase": "elude detection",
+      "parts": [
+        [
+          "e",
+          "离开"
+        ],
+        [
+          "lude",
+          "玩弄"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "be caught by",
+        "被…抓住"
+      ],
+      "example": [
+        "The fugitive managed to elude capture for months.",
+        "逃犯成功躲避追捕长达数月。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "recoil",
+      "ipa": "riˈkɔɪl",
+      "zh": "退缩，因厌恶或恐惧而本能避开",
+      "en": "draw back in fear or disgust",
+      "phrase": "recoil from the idea",
+      "parts": [
+        [
+          "re",
+          "回"
+        ],
+        [
+          "coil",
+          "收拢"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "approach",
+        "接近"
+      ],
+      "example": [
+        "She recoiled in horror when she saw the spider.",
+        "她看到蜘蛛时吓得往后一缩。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "eschew",
+  "distinction": "eschew 是主动不用，shun 常指刻意疏远，evade 可能带逃避责任的贬义。答案难以想到时常说 it eludes me。"
+}

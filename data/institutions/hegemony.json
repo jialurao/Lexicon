@@ -1,0 +1,176 @@
+{
+  "category": "政经",
+  "topic": "主导地位",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "hegemony",
+      "ipa": "hɪˈdʒeməni",
+      "zh": "霸权，一个集团对其他集团的支配",
+      "en": "dominance of one group over others",
+      "phrase": "cultural hegemony",
+      "parts": [
+        [
+          "hegemon",
+          "希腊语·领袖"
+        ],
+        [
+          "y",
+          "名词尾"
+        ]
+      ],
+      "note": "希腊语 hēgemōn 指带头者。现代用法更常强调某一集团拥有主导或支配地位。",
+      "contrast": [
+        "subordination",
+        "从属"
+      ],
+      "example": [
+        "The country sought to establish cultural hegemony over its neighbors.",
+        "该国试图对邻国建立文化霸权。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "ascendancy",
+      "ipa": "əˈsɛndənsi",
+      "zh": "优势，突出力量上升后占上风",
+      "en": "a position of rising dominance",
+      "phrase": "gain ascendancy",
+      "parts": [
+        [
+          "a",
+          "向上"
+        ],
+        [
+          "scend",
+          "攀登"
+        ],
+        [
+          "ancy",
+          "状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "subordination",
+        "从属"
+      ],
+      "example": [
+        "The party gained political ascendancy after the election.",
+        "该政党在选举后获得了政治主导权。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "primacy",
+      "ipa": "ˈpraɪməsi",
+      "zh": "首要地位，强调排序或优先权",
+      "en": "the state of ranking first",
+      "phrase": "the primacy of law",
+      "parts": [
+        [
+          "prim",
+          "第一"
+        ],
+        [
+          "acy",
+          "地位"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "secondary status",
+        "次要地位"
+      ],
+      "example": [
+        "The constitution affirms the primacy of civilian rule.",
+        "宪法确认文官治国的首要地位。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "supremacy",
+      "ipa": "səˈprɛməsi",
+      "zh": "至高地位，强调超过一切竞争者",
+      "en": "unrivaled power or superiority",
+      "phrase": "naval supremacy",
+      "parts": [
+        [
+          "suprem",
+          "最高"
+        ],
+        [
+          "acy",
+          "地位"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "subordination",
+        "从属"
+      ],
+      "example": [
+        "The country fought to maintain its naval supremacy.",
+        "该国为保持其海上霸权而战。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "preeminence",
+      "ipa": "priˈɛmənəns",
+      "zh": "卓越地位，常凭专业成就领先",
+      "en": "recognized superiority in a field",
+      "phrase": "scientific preeminence",
+      "parts": [
+        [
+          "pre",
+          "在前"
+        ],
+        [
+          "e",
+          "向外"
+        ],
+        [
+          "min",
+          "突出"
+        ],
+        [
+          "ence",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obscurity",
+        "默默无闻"
+      ],
+      "example": [
+        "The port owed its commercial preeminence to its location.",
+        "这个港口的商业优势得益于其地理位置。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "hegemony",
+  "distinction": "hegemony 常指支配别国或主导秩序的力量，primacy 只需位居第一，preeminence 还可凭成就赢得。"
+}

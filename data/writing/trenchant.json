@@ -1,0 +1,193 @@
+{
+  "category": "论述",
+  "topic": "言辞锋利",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "trenchant",
+      "ipa": "ˈtrentʃənt",
+      "zh": "犀利有力，评论直击问题",
+      "en": "forcefully clear and effective",
+      "phrase": "a trenchant critique",
+      "parts": [
+        [
+          "trench",
+          "切开"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "源于古法语 trenchier（切割），形象地表示言辞锋利。",
+      "contrast": [
+        "bland",
+        "平淡无力的"
+      ],
+      "example": [
+        "The referee delivered a trenchant critique of the identification strategy.",
+        "审稿人对识别策略作出了犀利的批评。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "vague",
+          "含糊的"
+        ]
+      ]
+    },
+    {
+      "word": "incisive",
+      "ipa": "ˌɪnˈsaɪsɪv",
+      "zh": "一针见血，尤其强调分析透彻",
+      "en": "penetrating and sharply focused",
+      "phrase": "an incisive analysis",
+      "parts": [
+        [
+          "in",
+          "向内"
+        ],
+        [
+          "cis",
+          "切割"
+        ],
+        [
+          "ive",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "superficial",
+        "肤浅的"
+      ],
+      "example": [
+        "She asked an incisive question that got to the heart of the issue.",
+        "她提出了一个一针见血的问题，直指问题的核心。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "acerbic",
+      "ipa": "əˈsɜːrbɪk",
+      "zh": "尖酸，常带机智的嘲讽",
+      "en": "sharp and bitter in tone",
+      "phrase": "acerbic wit",
+      "parts": [
+        [
+          "acerb",
+          "苦涩"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "拉丁语 acerbus（苦涩、尖厉），与 exacerbate 的词源相关。",
+      "contrast": [
+        "gentle",
+        "温和的"
+      ],
+      "example": [
+        "Her acerbic wit made the debate uncomfortable.",
+        "她尖刻的机智让辩论气氛尴尬。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "affable",
+          "和蔼的"
+        ]
+      ]
+    },
+    {
+      "word": "caustic",
+      "ipa": "ˈkɑstɪk",
+      "zh": "刻薄伤人，像腐蚀物灼伤皮肤",
+      "en": "cuttingly sarcastic or critical",
+      "phrase": "a caustic remark",
+      "parts": [
+        [
+          "caust",
+          "灼烧"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "bland",
+        "平淡无力的"
+      ],
+      "example": [
+        "The reviewer made a caustic remark about the title.",
+        "评论者对标题作了一句尖刻的点评。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "vitriolic",
+      "ipa": "ˌvɪtriˈɑːlɪk",
+      "zh": "恶毒，愤怒和敌意显著强于一般讽刺",
+      "en": "filled with bitter hostility",
+      "phrase": "a vitriolic attack",
+      "parts": [
+        [
+          "vitriol",
+          "硫酸或矾"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "vitriol 曾用于称硫酸盐、硫酸等腐蚀性物质，词源与拉丁语 vitrum（玻璃）有关。",
+      "contrast": [
+        "measured",
+        "克制的"
+      ],
+      "example": [
+        "The exchange deteriorated into vitriolic personal attacks.",
+        "交流恶化为尖刻恶毒的人身攻击。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "conciliatory",
+          "调和的"
+        ]
+      ]
+    }
+  ],
+  "id": "trenchant",
+  "distinction": "trenchant 与 incisive 都可赞评论直切要害，acerbic 和 caustic 多说措辞刻薄，vitriolic 的恶意更强。"
+}

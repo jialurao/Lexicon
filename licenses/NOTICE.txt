@@ -1,0 +1,35 @@
+Lexicon 本地版 · 数据与第三方材料
+
+词库及其整理成果按 CC BY-SA 4.0 许可共享。
+https://creativecommons.org/licenses/by-sa/4.0/
+以当前学习义项为单位撰写中英文短释义、辨析和构词讲解，保留初版选词。词源和构词属于学习提示。异形词根有时按来源语言拼写，语义联想不等于完整的历史演变。无严格反义的词提供语境对照。
+
+例句标记 OE/* 的部分选自词源英语 OpenEtymology 开放词书，原作者 OpenEtymology。
+https://github.com/openetymology/OpenEtymology/tree/7d89f3697abf26e305fe2627f181b692c2c10b28
+原许可 CC BY-SA 4.0，链接同上。按词选取例句、整理标点与格式，部分调整译法，与自编卡片合并。gre 对应 GRE8000，tem 对应 TEM8，toefl 对应 TOEFL，cet4 和 cet6 对应大学英语四、六级。Lexicon 1 和 Lexicon 分别标识初版和本版自编例句。
+
+选词时还参考 Magoosh GRE 1000 Words 的词目。词书标签仅标记词目交集，可重叠，未收录该书释义或例句。
+https://s3.amazonaws.com/magoosh.resources/magoosh-gre-1000-words_oct01.pdf
+
+部分历史词形复核参考 Douglas Harper, Online Etymology Dictionary。例见
+https://www.etymonline.com/word/misgiving
+https://www.etymonline.com/word/debacle
+https://www.etymonline.com/word/reprieve
+
+美式音标参考 ipa-dict、CMU Pronouncing Dictionary 并按义项修订。
+https://github.com/open-dict-data/ipa-dict
+https://github.com/cmusphinx/cmudict
+
+语音经 Piper 离线合成，逐词生成并编码为 MP3。模型未随程序分发。
+US · LJ Speech / Keith Ito and Linda Johnson (public domain)
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/ljspeech/medium
+GB · Alba, University of Edinburgh, with Hi-Fi TTS reader Cori Samuel as base
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/alba/medium
+https://datashare.ed.ac.uk/handle/10283/3270
+https://creativecommons.org/licenses/by/4.0/
+
+图标字体 Remix Icon v4.6.0 © RemixIcon.com (Apache-2.0)
+https://github.com/Remix-Design/RemixIcon
+二维码生成器 qrcode-generator © Kazuhiko Arase (MIT)
+https://github.com/kazuhikoarase/qrcode-generator
+下列原始许可与模型说明保留其原文。

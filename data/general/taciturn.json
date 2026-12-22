@@ -1,0 +1,153 @@
+{
+  "category": "通识",
+  "topic": "不爱开口",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "taciturn",
+      "ipa": "ˈtæsɪtɜːrn",
+      "zh": "寡言，强调一贯的话少",
+      "en": "habitually speaking very little",
+      "phrase": "a taciturn colleague",
+      "parts": [
+        [
+          "tacit",
+          "沉默"
+        ],
+        [
+          "urnus",
+          "拉丁形容词尾"
+        ]
+      ],
+      "note": "拉丁语 taciturnus，来自 tacere（保持沉默），与 tacit 同源。",
+      "contrast": [
+        "talkative",
+        "健谈的"
+      ],
+      "example": [
+        "The normally taciturn professor spoke at length on this occasion.",
+        "一向沉默寡言的教授这次谈了很久。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "garrulous",
+          "喋喋不休的"
+        ]
+      ]
+    },
+    {
+      "word": "reticent",
+      "ipa": "ˈretɪsənt",
+      "zh": "缄默，对某个话题不愿透露",
+      "en": "reluctant to reveal thoughts or information",
+      "phrase": "reticent about the deal",
+      "parts": [
+        [
+          "re",
+          "向后"
+        ],
+        [
+          "tic",
+          "沉默"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "拉丁语 reticere（保持沉默）：re- + tacere（沉默）。",
+      "contrast": [
+        "forthcoming",
+        "愿意透露的"
+      ],
+      "example": [
+        "The officials remained reticent about the negotiations.",
+        "官员们对谈判情况仍三缄其口。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "outspoken",
+          "直言不讳的"
+        ]
+      ]
+    },
+    {
+      "word": "reserved",
+      "ipa": "riˈzɝvd",
+      "zh": "矜持，不轻易流露感情",
+      "en": "restrained in showing feelings",
+      "phrase": "a reserved manner",
+      "parts": [
+        [
+          "re",
+          "向后"
+        ],
+        [
+          "serv",
+          "保留"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "forthcoming",
+        "愿意透露的"
+      ],
+      "example": [
+        "He was reserved in public but lively among friends.",
+        "他在公众面前很矜持，和朋友相处时却很活泼。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "guarded",
+      "ipa": "ˈɡɑrdəd",
+      "zh": "有戒心，谨慎控制说出口的内容",
+      "en": "careful to avoid revealing too much",
+      "phrase": "a guarded response",
+      "parts": [
+        [
+          "guard",
+          "守卫"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "candid",
+        "坦率的"
+      ],
+      "example": [
+        "She gave a guarded answer to the press.",
+        "她谨慎地回答了记者的提问。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "taciturn",
+  "distinction": "taciturn 多指一贯寡言，reticent about 是不愿谈某件事，guarded 表示刻意斟酌以免透露太多。"
+}

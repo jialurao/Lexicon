@@ -1,0 +1,168 @@
+{
+  "category": "论述",
+  "topic": "规劝与批评",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "admonish",
+      "ipa": "ædˈmɑnɪʃ",
+      "zh": "告诫，批评中带劝人改正的意思",
+      "en": "warn or reprimand firmly",
+      "phrase": "admonish a student",
+      "parts": [
+        [
+          "ad",
+          "朝向、接近"
+        ],
+        [
+          "mon",
+          "提醒"
+        ],
+        [
+          "ish",
+          "动词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "commend",
+        "称赞"
+      ],
+      "example": [
+        "The teacher admonished the students for neglecting their homework.",
+        "老师因学生忽视作业而告诫他们。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "reprimand",
+      "ipa": "ˈrɛprəˌmænd",
+      "zh": "正式训斥，通常上级对下级",
+      "en": "rebuke officially for misconduct",
+      "phrase": "reprimand an employee",
+      "parts": [
+        [
+          "reprimenda",
+          "拉丁语·应受制止之事"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "commend",
+        "称赞"
+      ],
+      "example": [
+        "The board voted to reprimand the director.",
+        "董事会表决决定训诫该董事。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "rebuke",
+      "ipa": "ribˈjuk",
+      "zh": "严厉斥责，直接表示不满",
+      "en": "express sharp disapproval",
+      "phrase": "rebuke a colleague",
+      "parts": [
+        [
+          "re",
+          "反向"
+        ],
+        [
+          "buke",
+          "古法语·击打"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "commend",
+        "称赞"
+      ],
+      "example": [
+        "The teacher rebuked the student for cheating.",
+        "老师因作弊严厉批评了那名学生。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "reproach",
+      "ipa": "riˈproʊtʃ",
+      "zh": "责备，常表达失望，接 for",
+      "en": "express disappointment or blame",
+      "phrase": "reproach oneself for failing",
+      "parts": [
+        [
+          "re",
+          "回"
+        ],
+        [
+          "proche",
+          "接近"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "praise",
+        "赞扬"
+      ],
+      "example": [
+        "She reproached him for forgetting their anniversary.",
+        "她责备他忘记了他们的纪念日。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "upbraid",
+      "ipa": "ˈəpˌbreɪd",
+      "zh": "痛斥，历数对方做错的事",
+      "en": "scold severely for wrongdoing",
+      "phrase": "upbraid someone for negligence",
+      "parts": [
+        [
+          "up",
+          "向上"
+        ],
+        [
+          "braid",
+          "挥动"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "applaud",
+        "称赞"
+      ],
+      "example": [
+        "The manager upbraided the team for their lack of preparation.",
+        "经理因团队准备不足而严厉斥责了他们。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "admonish",
+  "distinction": "admonish 常有告诫用意，reprimand 多由上级正式批评，reproach 流露失望，upbraid 语气强烈。"
+}

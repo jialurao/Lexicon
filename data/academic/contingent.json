@@ -1,0 +1,118 @@
+{
+  "category": "学术",
+  "topic": "取决于条件",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "contingent",
+      "ipa": "kənˈtɪndʒənt",
+      "zh": "取决于尚不确定的事件，常接 on",
+      "en": "dependent on an uncertain event",
+      "phrase": "contingent on approval",
+      "parts": [
+        [
+          "con",
+          "一起"
+        ],
+        [
+          "ting",
+          "触及或碰上"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "拉丁语 contingere（碰到、发生）：con- + tangere（触碰）。",
+      "contrast": [
+        "unconditional",
+        "无条件的"
+      ],
+      "example": [
+        "Payment is contingent upon successful completion.",
+        "付款取决于是否成功完成。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "additional": [
+        [
+          "dependent",
+          "依赖关系更宽，不一定存在尚未满足的条件",
+          "dependent on imports"
+        ]
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "conditional",
+      "ipa": "kənˈdɪʃənəl",
+      "zh": "附有明定条件，满足才生效",
+      "en": "subject to a specified requirement",
+      "phrase": "conditional support",
+      "parts": [
+        [
+          "condition",
+          "条件"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unconditional",
+        "无条件的"
+      ],
+      "example": [
+        "The offer is conditional on board approval.",
+        "该要约以董事会批准为条件。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "provisional",
+      "ipa": "prəˈvɪʒənəl",
+      "zh": "暂定，待确认或修订后才作准",
+      "en": "arranged for now pending a final decision",
+      "phrase": "provisional estimates",
+      "parts": [
+        [
+          "provis",
+          "预先安排"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "final",
+        "最终确定的"
+      ],
+      "example": [
+        "The government issued a provisional license for the new drug.",
+        "政府为这种新药颁发了临时许可证。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "contingent",
+  "distinction": "contingent on 强调有待某事发生，conditional on 常列明条件。provisional 只保证安排暂时有效。"
+}

@@ -1,0 +1,175 @@
+{
+  "category": "论述",
+  "topic": "话太多",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "prolix",
+      "ipa": "ˈproʊlɪks",
+      "zh": "冗长，正式批评文章篇幅失控",
+      "en": "tediously long in speech or writing",
+      "phrase": "a prolix introduction",
+      "parts": [
+        [
+          "prolixus",
+          "拉丁语·伸展得很长"
+        ]
+      ],
+      "note": "原义有拉长、延展的意味。prolixity 是表示冗长的名词，词尾 -ity 表性质。",
+      "contrast": [
+        "succinct",
+        "简明的"
+      ],
+      "example": [
+        "The report's prolix introduction obscures its central contribution.",
+        "报告冗长的引言掩盖了核心贡献。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "concise",
+          "简洁的"
+        ]
+      ]
+    },
+    {
+      "word": "verbose",
+      "ipa": "vɝˈboʊs",
+      "zh": "啰嗦，本可少用许多字词",
+      "en": "using more words than necessary",
+      "phrase": "a verbose description",
+      "parts": [
+        [
+          "verb",
+          "词语"
+        ],
+        [
+          "ose",
+          "多…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "succinct",
+        "简明的"
+      ],
+      "example": [
+        "The professor's verbose lecture made students lose focus.",
+        "这位教授冗长的讲座让学生们走神了。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "diffuse",
+      "ipa": "dɪˈfjuːs",
+      "zh": "散漫，论述铺得太开而缺少焦点",
+      "en": "wordy and lacking focus",
+      "phrase": "a diffuse essay",
+      "parts": [
+        [
+          "dif",
+          "分开"
+        ],
+        [
+          "fuse",
+          "倾倒散布"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "focused",
+        "集中的"
+      ],
+      "example": [
+        "The draft is too diffuse to sustain a single argument.",
+        "草稿行文过于散漫，难以贯穿一个论点。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "garrulous",
+      "ipa": "ˈɡærələs",
+      "zh": "喋喋不休，常围绕无关紧要的小事",
+      "en": "excessively talkative about trivial matters",
+      "phrase": "a garrulous guest",
+      "parts": [
+        [
+          "garr",
+          "闲聊"
+        ],
+        [
+          "ulous",
+          "有…倾向的"
+        ]
+      ],
+      "note": "拉丁语 garrulus，来自 garrire（闲聊、喋喋不休）。",
+      "contrast": [
+        "taciturn",
+        "寡言的"
+      ],
+      "example": [
+        "A garrulous guest monopolized the conversation.",
+        "一个喋喋不休的客人占据了整个谈话。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "laconic",
+          "简短的"
+        ]
+      ]
+    },
+    {
+      "word": "loquacious",
+      "ipa": "loʊˈkweɪʃəs",
+      "zh": "健谈，话多但贬意较弱",
+      "en": "inclined to talk a great deal",
+      "phrase": "a loquacious host",
+      "parts": [
+        [
+          "loqu",
+          "说话"
+        ],
+        [
+          "acious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reticent",
+        "寡言的"
+      ],
+      "example": [
+        "The loquacious parrot could mimic entire conversations.",
+        "这只健谈的鹦鹉能模仿整段对话。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "prolix",
+  "distinction": "prolix 和 verbose 都嫌冗长，diffuse 还指结构散漫，garrulous 常嫌人絮叨，loquacious 可以中性地说健谈。"
+}

@@ -1,0 +1,189 @@
+{
+  "category": "政经",
+  "topic": "取得控制",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "usurp",
+      "ipa": "ˌjuˈsɝp",
+      "zh": "非法夺取他人的地位或权力",
+      "en": "seize a position without right",
+      "phrase": "usurp the throne",
+      "parts": [
+        [
+          "us",
+          "使用"
+        ],
+        [
+          "urp",
+          "取走"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "relinquish",
+        "放弃"
+      ],
+      "example": [
+        "The general attempted to usurp the throne by force.",
+        "将军试图武力篡夺王位。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "additional": [
+        [
+          "seize",
+          "强调夺取动作本身，未必原本就无权取得",
+          "seize control"
+        ]
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "arrogate",
+      "ipa": "ˈæroʊˌɡeɪt",
+      "zh": "擅取本无权享有的权力，常接 to oneself",
+      "en": "claim an unwarranted right for oneself",
+      "phrase": "arrogate power to oneself",
+      "parts": [
+        [
+          "ar",
+          "表示“属于或涉及…的”"
+        ],
+        [
+          "rog",
+          "要求"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "relinquish",
+        "放弃"
+      ],
+      "example": [
+        "The dictator arrogated the power to dissolve parliament.",
+        "独裁者僭越了解散议会的权力。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "appropriate",
+      "ipa": "əˈproʊprieɪt",
+      "zh": "挪用，将他人之物据为己有",
+      "en": "take something for one's own use",
+      "phrase": "appropriate public funds",
+      "parts": [
+        [
+          "ap",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "propri",
+          "自己的"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "relinquish",
+        "放弃"
+      ],
+      "example": [
+        "The company tried to appropriate an independent designer's work.",
+        "公司试图把一位独立设计师的作品据为己有。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "confiscate",
+      "ipa": "ˈkɑnfəˌskeɪt",
+      "zh": "没收，由权威机构强制收走",
+      "en": "seize property by authority",
+      "phrase": "confiscate contraband",
+      "parts": [
+        [
+          "con",
+          "归入"
+        ],
+        [
+          "fisc",
+          "国库"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "return",
+        "归还"
+      ],
+      "example": [
+        "The government can confiscate property used in criminal activities.",
+        "政府可没收用于犯罪活动的财产。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "expropriate",
+      "ipa": "ɛksˈproʊpriˌeɪt",
+      "zh": "征收，由政府取走私有财产",
+      "en": "take private property for public use",
+      "phrase": "expropriate land",
+      "parts": [
+        [
+          "ex",
+          "拿走"
+        ],
+        [
+          "propri",
+          "自己的"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "restore ownership",
+        "恢复所有权"
+      ],
+      "example": [
+        "The government expropriated the land to build a highway.",
+        "政府征用这片土地用于修建高速公路。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "usurp",
+  "distinction": "usurp 常指夺取职位，arrogate 指擅自给自己权力，confiscate 常指没收，expropriate 常指政府征收财产。"
+}

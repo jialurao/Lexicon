@@ -1,0 +1,124 @@
+{
+  "category": "政经",
+  "topic": "社会纽带断裂",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "anomie",
+      "ipa": "ˈænəmi",
+      "zh": "失范，共同规范削弱使人失去准绳",
+      "en": "social instability from a breakdown of norms",
+      "phrase": "social anomie",
+      "parts": [
+        [
+          "a",
+          "无"
+        ],
+        [
+          "nom",
+          "规范"
+        ],
+        [
+          "ie",
+          "名词尾"
+        ]
+      ],
+      "note": "法语 anomie，来自希腊语 anomia（无法律）：a-（无）+ nomos（法、规范）。",
+      "contrast": [
+        "cohesion",
+        "凝聚力"
+      ],
+      "example": [
+        "Rapid social change may contribute to a sense of anomie.",
+        "快速社会变迁可能导致失范感。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "additional": [
+        [
+          "normlessness",
+          "直接强调缺少共同规范，不强调个体的疏离体验",
+          "a state of normlessness"
+        ],
+        [
+          "social disintegration",
+          "社会关系与组织的瓦解，范围比规范失效更广",
+          "a period of social disintegration"
+        ]
+      ],
+      "kind": "context",
+      "extraContrasts": [
+        [
+          "social cohesion",
+          "社会凝聚力"
+        ]
+      ]
+    },
+    {
+      "word": "alienation",
+      "ipa": "ˌeɪliəˈneɪʃən",
+      "zh": "异化或疏离，个人失去归属感",
+      "en": "a feeling of estrangement or disconnection",
+      "phrase": "political alienation",
+      "parts": [
+        [
+          "alien",
+          "他者或陌生"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "belonging",
+        "归属感"
+      ],
+      "example": [
+        "The survey revealed a deep sense of political alienation.",
+        "调查揭示出深重的政治疏离感。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "estrangement",
+      "ipa": "ɪˈstreɪndʒmənt",
+      "zh": "疏远，从曾有联系到关系破裂",
+      "en": "loss of a former close relationship",
+      "phrase": "family estrangement",
+      "parts": [
+        [
+          "e",
+          "向外"
+        ],
+        [
+          "strange",
+          "陌生"
+        ],
+        [
+          "ment",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reconciliation",
+        "和解"
+      ],
+      "example": [
+        "The dispute led to years of estrangement between the brothers.",
+        "这场争执让兄弟俩疏远了多年。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "anomie",
+  "distinction": "社会规范失效用 anomie，个人与社会疏离用 alienation，曾经亲近的双方失和用 estrangement。"
+}

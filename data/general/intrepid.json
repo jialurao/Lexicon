@@ -1,0 +1,164 @@
+{
+  "category": "通识",
+  "topic": "勇敢冒险",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "intrepid",
+      "ipa": "ɪnˈtrɛpəd",
+      "zh": "无畏，面对危险依然前进",
+      "en": "fearless in the face of danger",
+      "phrase": "an intrepid explorer",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "trepid",
+          "发抖"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "timorous",
+        "胆怯的"
+      ],
+      "example": [
+        "The intrepid explorer ventured into the uncharted jungle.",
+        "这位无畏的探险家深入了未知的丛林。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "audacious",
+      "ipa": "ɑˈdeɪʃəs",
+      "zh": "大胆，敢越常规，褒贬皆可",
+      "en": "bold enough to challenge convention",
+      "phrase": "an audacious plan",
+      "parts": [
+        [
+          "aud",
+          "敢于"
+        ],
+        [
+          "acious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "timid",
+        "胆小的"
+      ],
+      "example": [
+        "His audacious plan to cross the desert alone amazed everyone.",
+        "他独自穿越沙漠的大胆计划让所有人惊叹。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "dauntless",
+      "ipa": "ˈdɔntləs",
+      "zh": "无惧，困难不足以使其退缩",
+      "en": "not discouraged by danger or difficulty",
+      "phrase": "dauntless courage",
+      "parts": [
+        [
+          "daunt",
+          "威吓"
+        ],
+        [
+          "less",
+          "不受…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "timorous",
+        "胆怯的"
+      ],
+      "example": [
+        "Her dauntless pursuit of the truth impressed her colleagues.",
+        "她无畏地追求真相，令同事们印象深刻。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "valiant",
+      "ipa": "ˈvæljənt",
+      "zh": "英勇，常赞扬奋力而为即使失败",
+      "en": "showing courage in a difficult effort",
+      "phrase": "a valiant attempt",
+      "parts": [
+        [
+          "val",
+          "强健或有力"
+        ],
+        [
+          "iant",
+          "形容词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "cowardly",
+        "怯懦的"
+      ],
+      "example": [
+        "The valiant knight charged into battle without fear.",
+        "那位英勇的骑士毫无畏惧地冲向战场。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "plucky",
+      "ipa": "ˈpləki",
+      "zh": "有胆量，口语中常赞弱者勇敢",
+      "en": "brave and determined despite disadvantages",
+      "phrase": "a plucky underdog",
+      "parts": [
+        [
+          "pluck",
+          "勇气"
+        ],
+        [
+          "y",
+          "表示具有某种特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "timorous",
+        "胆怯的"
+      ],
+      "example": [
+        "The plucky newcomer held the champion to a draw.",
+        "这名勇敢的新人逼平了冠军。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "intrepid",
+  "distinction": "intrepid 常赞冒险者无畏，audacious 可能赞大胆也可能批评放肆，plucky 常赞弱者有勇气。"
+}

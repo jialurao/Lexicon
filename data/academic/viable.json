@@ -1,0 +1,162 @@
+{
+  "category": "学术",
+  "topic": "可行与有效",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "viable",
+      "ipa": "ˈvaɪəbəl",
+      "zh": "可行，强调能持续运作或生存",
+      "en": "capable of continuing successfully",
+      "phrase": "a viable business",
+      "parts": [
+        [
+          "vi",
+          "生命"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unviable",
+        "不可持续的"
+      ],
+      "example": [
+        "The project is economically viable.",
+        "该项目在经济上是可行的。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "feasible",
+      "ipa": "ˈfizəbəl",
+      "zh": "可实现，现有条件容许实施",
+      "en": "possible with the resources available",
+      "phrase": "a feasible plan",
+      "parts": [
+        [
+          "fais",
+          "法语·做"
+        ],
+        [
+          "ible",
+          "可…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "infeasible",
+        "不可行的"
+      ],
+      "example": [
+        "The plan sounds feasible, but we need more data to confirm.",
+        "这个计划听起来可行，但我们需要更多数据来确认。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "practicable",
+      "ipa": "ˈpræktəkəbəl",
+      "zh": "可操作，能在现实中付诸实施",
+      "en": "capable of being put into practice",
+      "phrase": "a practicable alternative",
+      "parts": [
+        [
+          "practic",
+          "实践"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "impracticable",
+        "无法实行的"
+      ],
+      "example": [
+        "The committee is evaluating whether the proposed plan is practicable.",
+        "委员会正在评估所提出的计划是否可行。"
+      ],
+      "source": "OE/cet6",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "efficacious",
+      "ipa": "ˌɛfəˈkeɪʃəs",
+      "zh": "有效，能产生预期效果，偏正式",
+      "en": "producing the intended effect",
+      "phrase": "an efficacious remedy",
+      "parts": [
+        [
+          "effic",
+          "达成"
+        ],
+        [
+          "acious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "ineffective",
+        "无效的"
+      ],
+      "example": [
+        "The new filter proved efficacious in removing dust.",
+        "新过滤器经证明能有效去除灰尘。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "workable",
+      "ipa": "ˈwɝkəbəl",
+      "zh": "行得通，虽非最优但足够实用",
+      "en": "practical enough to function",
+      "phrase": "a workable compromise",
+      "parts": [
+        [
+          "work",
+          "运作"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unworkable",
+        "行不通的"
+      ],
+      "example": [
+        "Both sides accepted the plan as a workable compromise.",
+        "双方都认为这个方案是可行的折中办法。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "viable",
+  "distinction": "viable 强调长久行得通，feasible 看现实条件是否允许，efficacious 关注是否产生预期效果。"
+}

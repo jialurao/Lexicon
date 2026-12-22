@@ -1,0 +1,191 @@
+{
+  "category": "通识",
+  "topic": "勤勉投入",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "assiduous",
+      "ipa": "əˈsɪdʒuəs",
+      "zh": "勤勉的，长久专注于一项任务",
+      "en": "applying sustained effort and care",
+      "phrase": "an assiduous researcher",
+      "parts": [
+        [
+          "as",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "sid",
+          "坐"
+        ],
+        [
+          "uous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "源于拉丁语 assiduus，与 assidere（坐在旁边）相关：ad- + sedere（坐）。",
+      "contrast": [
+        "negligent",
+        "疏忽的"
+      ],
+      "example": [
+        "Her assiduous archival work uncovered previously neglected evidence.",
+        "她持之以恒的档案研究发现了此前被忽视的证据。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "indolent",
+          "懒惰的"
+        ]
+      ]
+    },
+    {
+      "word": "diligent",
+      "ipa": "ˈdɪlɪdʒənt",
+      "zh": "勤奋尽责的，重视完成职责",
+      "en": "careful and persistent in carrying out duties",
+      "phrase": "a diligent student",
+      "parts": [
+        [
+          "di",
+          "分开"
+        ],
+        [
+          "lig",
+          "挑选与珍视"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "indolent",
+        "懒散的"
+      ],
+      "example": [
+        "She is a diligent student who always completes her assignments ahead of time.",
+        "她是个勤奋的学生，总提前完成作业。"
+      ],
+      "source": "OE/toefl",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "industrious",
+      "ipa": "ˌɪnˈdəstriəs",
+      "zh": "勤劳的，干活多而不懈怠",
+      "en": "habitually hard-working and productive",
+      "phrase": "an industrious team",
+      "parts": [
+        [
+          "industri",
+          "勤奋"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "indolent",
+        "懒散的"
+      ],
+      "example": [
+        "She is known for being industrious and always completes her tasks ahead of time.",
+        "她以勤奋著称，总能提前完成任务。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "sedulous",
+      "ipa": "ˈsedʒələs",
+      "zh": "孜孜不倦的，书面语中突出持续用心",
+      "en": "showing persistent attention and effort",
+      "phrase": "sedulous attention",
+      "parts": [
+        [
+          "sedul",
+          "专心勤恳"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "indolent",
+        "懒散的"
+      ],
+      "example": [
+        "Her sedulous efforts finally earned her a promotion.",
+        "她孜孜不倦的努力最终赢得了晋升。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "indefatigable",
+      "ipa": "ˌɪndɪˈfætɪɡəbəl",
+      "zh": "不知疲倦的，精力似乎不会耗尽",
+      "en": "apparently never tired by sustained effort",
+      "phrase": "an indefatigable campaigner",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "de",
+          "彻底"
+        ],
+        [
+          "fatig",
+          "疲劳"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "in-（不）+ defatigare（使疲劳），拉丁语 fatigare 与 fatigue 相关。",
+      "contrast": [
+        "easily tired",
+        "容易疲劳的"
+      ],
+      "example": [
+        "She was an indefatigable advocate for institutional reform.",
+        "她是不知疲倦的制度改革倡导者。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "assiduous",
+  "distinction": "diligent 强调认真尽责，industrious 强调勤劳多产，indefatigable 强调长时间不知疲倦。"
+}

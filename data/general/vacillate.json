@@ -1,0 +1,155 @@
+{
+  "category": "通识",
+  "topic": "犹豫动摇",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "vacillate",
+      "ipa": "ˈvæsəˌleɪt",
+      "zh": "反复摇摆，在选项间来回改变主意",
+      "en": "waver repeatedly between alternatives",
+      "phrase": "vacillate between two plans",
+      "parts": [
+        [
+          "vacill",
+          "摇摆"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "decide",
+        "作决定"
+      ],
+      "example": [
+        "She vacillated between accepting the job offer and pursuing further studies.",
+        "她在接受工作邀请和继续深造之间犹豫不决。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "waver",
+      "ipa": "ˈweɪvɝ",
+      "zh": "动摇，信心或决心变得不稳",
+      "en": "lose firmness of purpose",
+      "phrase": "waver in one's resolve",
+      "parts": [
+        [
+          "wave",
+          "波动"
+        ],
+        [
+          "er",
+          "反复动作"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "stand firm",
+        "坚定不移"
+      ],
+      "example": [
+        "His resolve began to waver after the second defeat.",
+        "第二次失利后，他的决心开始动摇。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "falter",
+      "ipa": "ˈfɔltɝ",
+      "zh": "迟疑，信心减退使行动或声音停顿",
+      "en": "lose confidence or momentum",
+      "phrase": "falter under pressure",
+      "parts": [
+        [
+          "falter",
+          "来源未定·踉跄"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "persevere",
+        "坚持下去"
+      ],
+      "example": [
+        "His voice began to falter as he spoke about the accident.",
+        "当他谈起那场事故时，声音开始颤抖。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "hesitate",
+      "ipa": "ˈhɛzəˌteɪt",
+      "zh": "犹豫，行动前因不确定而暂停",
+      "en": "pause before acting from uncertainty",
+      "phrase": "hesitate to speak",
+      "parts": [
+        [
+          "haes",
+          "黏住或停滞"
+        ],
+        [
+          "itate",
+          "反复动作"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "act promptly",
+        "立刻行动"
+      ],
+      "example": [
+        "She hesitated before answering the difficult question.",
+        "她在回答这个难题前犹豫了一下。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "dither",
+      "ipa": "ˈdɪðɝ",
+      "zh": "磨蹭不决，偏口语且略带责备",
+      "en": "delay a decision through indecision",
+      "phrase": "dither over details",
+      "parts": [
+        [
+          "dither",
+          "旧义·颤抖"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "decide",
+        "作决定"
+      ],
+      "example": [
+        "Stop dithering and make a decision!",
+        "别再犹豫了，做个决定吧！"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "vacillate",
+  "distinction": "vacillate between 在选项间反复摇摆，hesitate 只指迟疑，falter 可说信心动摇，dither 常批评犹豫太久。"
+}

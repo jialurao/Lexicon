@@ -1,0 +1,162 @@
+{
+  "category": "学术",
+  "topic": "变化与调整",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "modify",
+      "ipa": "ˈmɑdəˌfaɪ",
+      "zh": "修改，保留基本结构而调整细节",
+      "en": "make limited changes to",
+      "phrase": "modify a specification",
+      "parts": [
+        [
+          "mod",
+          "尺度"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "preserve",
+        "维持"
+      ],
+      "example": [
+        "The software allows users to modify images easily.",
+        "该软件允许用户轻松修改图片。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "revise",
+      "ipa": "riˈvaɪz",
+      "zh": "修订，依据新信息重新检查并改变",
+      "en": "reconsider and correct",
+      "phrase": "revise a forecast",
+      "parts": [
+        [
+          "re",
+          "再次"
+        ],
+        [
+          "vise",
+          "看"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "preserve",
+        "维持"
+      ],
+      "example": [
+        "The author decided to revise the manuscript before publication.",
+        "作者决定在出版前修订手稿。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "refine",
+      "ipa": "rəˈfaɪn",
+      "zh": "改进，使方法或估计更精确",
+      "en": "improve through careful small changes",
+      "phrase": "refine an estimate",
+      "parts": [
+        [
+          "re",
+          "更加"
+        ],
+        [
+          "fine",
+          "精细"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "preserve",
+        "维持"
+      ],
+      "example": [
+        "We used additional observations to refine the estimate.",
+        "我们用额外观测值改进估计。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "adapt",
+      "ipa": "əˈdæpt",
+      "zh": "适配，针对新环境改变原方案",
+      "en": "adjust to suit new conditions",
+      "phrase": "adapt a framework",
+      "parts": [
+        [
+          "ad",
+          "朝向、接近"
+        ],
+        [
+          "apt",
+          "适合"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "preserve",
+        "维持"
+      ],
+      "example": [
+        "The novel was adapted into a popular film.",
+        "这部小说被改编成了一部热门电影。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "amend",
+      "ipa": "əˈmɛnd",
+      "zh": "修正，正式修改文本或法规",
+      "en": "alter a text to improve or correct it",
+      "phrase": "amend a bill",
+      "parts": [
+        [
+          "a",
+          "去除"
+        ],
+        [
+          "mend",
+          "缺点"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "leave unchanged",
+        "维持原文"
+      ],
+      "example": [
+        "The committee voted to amend the proposal.",
+        "委员会投票修改提案。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "modify",
+  "distinction": "modify 泛指改动，revise 常指修订文本或预测，refine 表示改得更精细，amend 常用于正式条款。"
+}

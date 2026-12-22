@@ -1,0 +1,145 @@
+{
+  "category": "通识",
+  "topic": "慷慨给予",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "munificent",
+      "ipa": "mjuːˈnɪfɪsənt",
+      "zh": "出手阔绰，尤指金额很大的捐赠",
+      "en": "exceptionally generous in giving",
+      "phrase": "a munificent gift",
+      "parts": [
+        [
+          "muni",
+          "礼物"
+        ],
+        [
+          "fic",
+          "做出"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "拉丁语 munus（礼物、职责）+ facere（做、给予）。",
+      "contrast": [
+        "stingy",
+        "小气的"
+      ],
+      "example": [
+        "A munificent donation established the research fund.",
+        "一笔非常慷慨的捐赠建立了研究基金。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "miserly",
+          "吝啬的"
+        ]
+      ]
+    },
+    {
+      "word": "bountiful",
+      "ipa": "ˈbaʊnɪfəl",
+      "zh": "丰盛慷慨，强调供应充足",
+      "en": "given or available in abundance",
+      "phrase": "a bountiful harvest",
+      "parts": [
+        [
+          "bounty",
+          "丰厚馈赠"
+        ],
+        [
+          "ful",
+          "充满…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "meager",
+        "贫乏的"
+      ],
+      "example": [
+        "The bountiful harvest ensured no one went hungry that winter.",
+        "丰收的粮食确保了那年冬天无人挨饿。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "unstinting",
+      "ipa": "ənˈstɪntɪŋ",
+      "zh": "毫不吝惜，常形容支持、时间和赞扬",
+      "en": "given without holding back",
+      "phrase": "unstinting support",
+      "parts": [
+        [
+          "un",
+          "否定，表示不、无"
+        ],
+        [
+          "stint",
+          "限制供给"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "grudging",
+        "勉强给出的"
+      ],
+      "example": [
+        "She was unstinting in her efforts to help the community.",
+        "她毫不吝啬地努力帮助社区。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "liberal",
+      "ipa": "ˈlɪˌbɝəl",
+      "zh": "大方宽裕，强调给出的数量多",
+      "en": "generous in amount",
+      "phrase": "a liberal allowance",
+      "parts": [
+        [
+          "liber",
+          "自由"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "stingy",
+        "小气的"
+      ],
+      "example": [
+        "The recipe calls for a liberal amount of olive oil.",
+        "食谱要求多放橄榄油。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "munificent",
+  "distinction": "munificent 常赞大笔捐赠，bountiful 常形容丰收，unstinting 可指毫无保留地支持别人。"
+}

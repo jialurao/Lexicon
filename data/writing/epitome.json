@@ -1,0 +1,139 @@
+{
+  "category": "论述",
+  "topic": "典型体现",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "epitome",
+      "ipa": "ɪˈpɪtəmi",
+      "zh": "典范，一个例子浓缩了某种特质",
+      "en": "a perfect example of a quality",
+      "phrase": "the epitome of elegance",
+      "parts": [
+        [
+          "epi",
+          "在…之上"
+        ],
+        [
+          "tome",
+          "切分或摘录"
+        ]
+      ],
+      "note": "希腊语 epitomē（删节、摘要）：epi- + temnein（切割），由浓缩引申为典型。",
+      "contrast": [
+        "exception",
+        "例外"
+      ],
+      "example": [
+        "The policy is the epitome of incremental reform.",
+        "该政策是渐进改革的典型。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "archetype",
+      "ipa": "ˈɑrkɪˌtaɪp",
+      "zh": "原型，后续同类以它为模式",
+      "en": "an original or fundamental model",
+      "phrase": "the archetype of a hero",
+      "parts": [
+        [
+          "arche",
+          "最初"
+        ],
+        [
+          "type",
+          "印记或模型"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "copy",
+        "仿制品"
+      ],
+      "example": [
+        "The hero's journey is an archetype found in myths worldwide.",
+        "英雄之旅是世界各地神话中常见的原型。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "paragon",
+      "ipa": "ˈpɛrəˌɡɑn",
+      "zh": "典范，常用于高度赞扬美德",
+      "en": "a model of outstanding excellence",
+      "phrase": "a paragon of virtue",
+      "parts": [
+        [
+          "para",
+          "旁边"
+        ],
+        [
+          "akone",
+          "磨刀石，引申为试金石"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "bad example",
+        "反面例子"
+      ],
+      "example": [
+        "She is a paragon of virtue in the community.",
+        "她是社区中美德的典范。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "embodiment",
+      "ipa": "ɛmˈbɑdimənt",
+      "zh": "化身，抽象品质有了具体载体",
+      "en": "a concrete expression of an idea",
+      "phrase": "the embodiment of hope",
+      "parts": [
+        [
+          "em",
+          "使进入"
+        ],
+        [
+          "body",
+          "身体"
+        ],
+        [
+          "ment",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "exception",
+        "例外"
+      ],
+      "example": [
+        "She is the embodiment of kindness.",
+        "她是善良的化身。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "epitome",
+  "distinction": "epitome 是某特质最典型的体现，archetype 是原型，paragon 常称赞值得效仿的人。"
+}

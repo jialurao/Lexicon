@@ -1,0 +1,147 @@
+{
+  "category": "学术",
+  "topic": "把抽象事物具体化",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "reify",
+      "ipa": "ˈriːɪfaɪ",
+      "zh": "实体化，把概念误当独立实物",
+      "en": "treat an abstraction as a concrete entity",
+      "phrase": "reify a category",
+      "parts": [
+        [
+          "re",
+          "拉丁语res的词干·物"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "拉丁语 res（事物）+ -fy（使成为）。哲学与社科常用于批评。",
+      "contrast": [
+        "abstract",
+        "抽象化"
+      ],
+      "example": [
+        "The analysis risks reifying a purely statistical construct.",
+        "这种分析有将纯统计构造实体化的风险。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "additional": [
+        [
+          "concretize",
+          "使抽象想法具体化，常为中性，未必是概念错误",
+          "concretize an idea"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "objectify",
+      "ipa": "əbˈdʒektɪfaɪ",
+      "zh": "客体化，将人视为可支配的物件",
+      "en": "reduce a person or idea to an object",
+      "phrase": "objectify people",
+      "parts": [
+        [
+          "ob",
+          "在前"
+        ],
+        [
+          "ject",
+          "投放"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "humanize",
+        "赋予人性"
+      ],
+      "example": [
+        "The campaign drew criticism for using images that objectify women.",
+        "这场宣传因使用物化女性的图像而受到批评。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "additional": [
+        [
+          "dehumanize",
+          "强调剥夺人性与尊严，批评力度更强",
+          "dehumanize workers"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "personify",
+      "ipa": "pɝˈsɑnəˌfaɪ",
+      "zh": "人格化，让抽象事物具备人格",
+      "en": "represent a quality in human form",
+      "phrase": "personify justice",
+      "parts": [
+        [
+          "person",
+          "人或角色"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "depersonalize",
+        "去人格化"
+      ],
+      "example": [
+        "The poet personified death as a shadowy figure.",
+        "诗人将死亡拟人化为一个黑影。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "embody",
+      "ipa": "ɪmˈbɑdi",
+      "zh": "体现，以具体形式呈现原则",
+      "en": "give concrete form to an idea",
+      "phrase": "embody a principle",
+      "parts": [
+        [
+          "em",
+          "使进入"
+        ],
+        [
+          "body",
+          "身体"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "abstract",
+        "抽象化"
+      ],
+      "example": [
+        "The statue embodies the spirit of freedom.",
+        "这座雕像体现了自由的精神。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "reify",
+  "distinction": "reify 常批评把抽象概念当作实体，objectify 常批评把人当作物件，personify 则赋予人性或使人代表某种品质。"
+}

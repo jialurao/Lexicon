@@ -1,0 +1,108 @@
+{
+  "category": "通识",
+  "topic": "过渡位置",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "liminal",
+      "ipa": "ˈlɪmɪnəl",
+      "zh": "阈限的，介于两种身份或状态之间",
+      "en": "situated at a threshold between states",
+      "phrase": "a liminal space",
+      "parts": [
+        [
+          "limin",
+          "门槛"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "门槛连接两个空间。人类学里常形容已离开旧身份、尚未获得新身份的过渡状态。",
+      "contrast": [
+        "settled",
+        "已确定的"
+      ],
+      "example": [
+        "The territory occupied a liminal position between two political orders.",
+        "该地区处于两种政治秩序之间的阈限地带。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "transitional",
+      "ipa": "trænˈsɪʃənəl",
+      "zh": "过渡的，强调从一种状态走向另一种",
+      "en": "marking a change between stages",
+      "phrase": "a transitional period",
+      "parts": [
+        [
+          "trans",
+          "跨越"
+        ],
+        [
+          "it",
+          "走"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "stable",
+        "稳定的"
+      ],
+      "example": [
+        "A transitional council ran the city for six months.",
+        "过渡委员会管理了这座城市半年。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "interim",
+      "ipa": "ˈɪnɝəm",
+      "zh": "临时的，为填补正式安排前的空档",
+      "en": "serving until a permanent arrangement is made",
+      "phrase": "an interim government",
+      "parts": [
+        [
+          "inter",
+          "在…之间"
+        ],
+        [
+          "im",
+          "拉丁语副词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "permanent",
+        "固定长久的"
+      ],
+      "example": [
+        "She was appointed as the interim manager during the restructuring.",
+        "她在重组期间被任命为临时经理。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "liminal",
+  "distinction": "liminal 位于两种身份或状态之间，transitional 描述变化过程，interim 只管正式安排落实前的空档。"
+}

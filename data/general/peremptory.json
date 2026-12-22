@@ -1,0 +1,148 @@
+{
+  "category": "通识",
+  "topic": "盛气凌人",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "peremptory",
+      "ipa": "pəˈremptəri",
+      "zh": "断然，不容商量，要求立即服从",
+      "en": "allowing no refusal or discussion",
+      "phrase": "a peremptory order",
+      "parts": [
+        [
+          "per",
+          "彻底"
+        ],
+        [
+          "empt",
+          "拿走"
+        ],
+        [
+          "ory",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "拉丁语 peremptorius（决定性的、致命的），源自 perimere（彻底消除）。",
+      "contrast": [
+        "tentative",
+        "试探性的"
+      ],
+      "example": [
+        "The committee rejected the request in peremptory terms.",
+        "委员会以不容反驳的措辞拒绝了请求。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "imperious",
+      "ipa": "ˌɪmˈpɪriəs",
+      "zh": "专横，自认为有权支使别人",
+      "en": "expecting unquestioning obedience",
+      "phrase": "an imperious tone",
+      "parts": [
+        [
+          "imper",
+          "命令或统治"
+        ],
+        [
+          "ious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "deferential",
+        "恭敬的"
+      ],
+      "example": [
+        "She dismissed him with an imperious wave of her hand.",
+        "她专横地挥了挥手打发他离开。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "overbearing",
+      "ipa": "ˈoʊvɝˈbɛrɪŋ",
+      "zh": "霸道，以强势作风压制别人",
+      "en": "unpleasantly domineering",
+      "phrase": "an overbearing manager",
+      "parts": [
+        [
+          "over",
+          "过度"
+        ],
+        [
+          "bear",
+          "施加压力"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "deferential",
+        "恭敬的"
+      ],
+      "example": [
+        "His overbearing attitude made the team resent him.",
+        "他的专横态度让团队对他心生不满。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "authoritarian",
+      "ipa": "əˌθɔrəˈtɛriən",
+      "zh": "威权，强调制度或作风要求绝对服从",
+      "en": "favoring strict obedience over personal freedom",
+      "phrase": "an authoritarian regime",
+      "parts": [
+        [
+          "author",
+          "权威"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ],
+        [
+          "arian",
+          "持某种立场的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "democratic",
+        "民主的"
+      ],
+      "example": [
+        "The authoritarian regime suppressed all opposition.",
+        "威权主义政权镇压了一切反对声音。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "peremptory",
+  "distinction": "peremptory 的语气不容商量，imperious 像上级在发号施令，authoritarian 常用于权力结构或管理方式。"
+}

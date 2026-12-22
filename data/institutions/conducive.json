@@ -1,0 +1,158 @@
+{
+  "category": "政经",
+  "topic": "环境有利",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "conducive",
+      "ipa": "kənˈduːsɪv",
+      "zh": "有助于实现特定结果，后接 to",
+      "en": "helping a result come about",
+      "phrase": "conducive to innovation",
+      "parts": [
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "duc",
+          "引导"
+        ],
+        [
+          "ive",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "源于 conduce，拉丁语 con-（一起）+ ducere（引导）。",
+      "contrast": [
+        "detrimental",
+        "不利的"
+      ],
+      "example": [
+        "Stable institutions are conducive to long-term investment.",
+        "稳定的制度有助于长期投资。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "context",
+      "extraContrasts": [
+        [
+          "inimical",
+          "有害的"
+        ]
+      ]
+    },
+    {
+      "word": "propitious",
+      "ipa": "prəˈpɪʃəs",
+      "zh": "时机有利，适于着手行动",
+      "en": "offering good prospects for success",
+      "phrase": "a propitious moment",
+      "parts": [
+        [
+          "propitius",
+          "拉丁语·有利的"
+        ]
+      ],
+      "note": "源于拉丁语 propitius（有利的、仁慈的）。",
+      "contrast": [
+        "adverse",
+        "不利的"
+      ],
+      "example": [
+        "It was not a propitious moment for institutional reform.",
+        "那并不是制度改革的有利时机。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "context",
+      "extraContrasts": [
+        [
+          "inauspicious",
+          "不吉利的"
+        ]
+      ]
+    },
+    {
+      "word": "auspicious",
+      "ipa": "ɑˈspɪʃəs",
+      "zh": "吉祥，开端预示好结果",
+      "en": "suggesting future success",
+      "phrase": "an auspicious start",
+      "parts": [
+        [
+          "au",
+          "鸟"
+        ],
+        [
+          "spic",
+          "观察"
+        ],
+        [
+          "ious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "inauspicious",
+        "不吉利的"
+      ],
+      "example": [
+        "The clear blue sky was taken as an auspicious sign for the start of their journey.",
+        "晴朗的蓝天被视为他们旅程开始的一个吉祥征兆。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "opportune",
+      "ipa": "ˌɑpɝˈtun",
+      "zh": "适时，恰逢需要的时刻",
+      "en": "occurring at a particularly suitable time",
+      "phrase": "an opportune intervention",
+      "parts": [
+        [
+          "ob",
+          "向着"
+        ],
+        [
+          "port",
+          "港口"
+        ],
+        [
+          "unus",
+          "拉丁形容词形式"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "inopportune",
+        "时机不合适的"
+      ],
+      "example": [
+        "The rain came at an opportune moment, cooling the air after a long heatwave.",
+        "这场雨来得正是时候，在漫长的热浪之后清凉了空气。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "conducive",
+  "distinction": "conducive to 指条件有助于结果，auspicious 指开端有好兆头，opportune 指时机恰好。"
+}

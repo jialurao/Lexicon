@@ -1,0 +1,162 @@
+{
+  "category": "学术",
+  "topic": "减少缩小",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "abate",
+      "ipa": "əˈbeɪt",
+      "zh": "消退，常说风暴或疼痛减弱",
+      "en": "become less intense",
+      "phrase": "as tensions abate",
+      "parts": [
+        [
+          "a",
+          "向下"
+        ],
+        [
+          "bat",
+          "击打"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "intensify",
+        "加剧"
+      ],
+      "example": [
+        "The storm abated by dawn.",
+        "暴风雨在黎明前减弱了。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "diminish",
+      "ipa": "dɪˈmɪnɪʃ",
+      "zh": "减小，数量或重要性下降",
+      "en": "become smaller or less important",
+      "phrase": "diminish in value",
+      "parts": [
+        [
+          "di",
+          "分散"
+        ],
+        [
+          "min",
+          "小"
+        ],
+        [
+          "ish",
+          "使变得"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "increase",
+        "增加"
+      ],
+      "example": [
+        "The water supply will diminish if the drought continues.",
+        "如果干旱持续，供水将减少。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "dwindle",
+      "ipa": "ˈdwɪndəl",
+      "zh": "逐渐减少到所剩无几",
+      "en": "shrink gradually toward nothing",
+      "phrase": "reserves dwindle",
+      "parts": [
+        [
+          "dwine",
+          "衰减"
+        ],
+        [
+          "le",
+          "反复动作"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "grow",
+        "逐渐增多"
+      ],
+      "example": [
+        "The river's water supply began to dwindle after months of drought.",
+        "持续的干旱后，河流的水量开始减少。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "wane",
+      "ipa": "ˈweɪn",
+      "zh": "衰退，常指热情、影响力或月相",
+      "en": "gradually lose strength",
+      "phrase": "interest begins to wane",
+      "parts": [
+        [
+          "wane",
+          "古英语·减少"
+        ]
+      ],
+      "note": "与 wax 配对时，the moon waxes and wanes 指月亮有盈有亏。兴趣、势头和权势也都可以逐渐衰退。",
+      "contrast": [
+        "wax",
+        "渐强、渐盈"
+      ],
+      "example": [
+        "The moon wanes after the full moon.",
+        "满月之后，月亮逐渐亏缺。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "subside",
+      "ipa": "səbˈsaɪd",
+      "zh": "平息，回落到较平稳状态",
+      "en": "sink or settle back to a lower level",
+      "phrase": "fears subside",
+      "parts": [
+        [
+          "sub",
+          "向下"
+        ],
+        [
+          "side",
+          "坐下"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "rise",
+        "上升"
+      ],
+      "example": [
+        "The floodwaters gradually subsided after the storm.",
+        "洪水在暴风雨后逐渐退去。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "abate",
+  "distinction": "说风暴减弱用 abate，洪水退去用 subside，可用资金一点点耗尽用 dwindle，公众热情消退用 wane。"
+}

@@ -1,0 +1,125 @@
+{
+  "category": "学术",
+  "topic": "估计计量",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "gauge",
+      "ipa": "ˈɡeɪdʒ",
+      "zh": "估量程度，常凭间接迹象",
+      "en": "estimate the extent of something",
+      "phrase": "gauge public sentiment",
+      "parts": [
+        [
+          "gauge",
+          "量具"
+        ]
+      ],
+      "note": "量具让人想到测量。动词 gauge 也可以凭借观察或调查，估量公众反应等难以直接测量的事物。",
+      "contrast": [
+        "misjudge",
+        "误判"
+      ],
+      "example": [
+        "We used surveys to gauge demand.",
+        "我们通过调查估量需求。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "quantify",
+      "ipa": "ˈkwɑntɪˌfaɪ",
+      "zh": "量化，把影响表示为数字",
+      "en": "express in numerical terms",
+      "phrase": "quantify a loss",
+      "parts": [
+        [
+          "quant",
+          "多少"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "describe qualitatively",
+        "作定性描述"
+      ],
+      "example": [
+        "Scientists strive to quantify the effects of climate change.",
+        "科学家努力量化气候变化的影响。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "calibrate",
+      "ipa": "ˈkæləˌbreɪt",
+      "zh": "校准，按参照数据设定参数或仪器",
+      "en": "adjust against a reference standard",
+      "phrase": "calibrate a model",
+      "parts": [
+        [
+          "calibr",
+          "口径"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "miscalibrate",
+        "错误校准"
+      ],
+      "example": [
+        "The technician needs to calibrate the microscope before the experiment.",
+        "技术人员需在实验前校准显微镜。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "benchmark",
+      "ipa": "ˈbɛntʃˌmɑrk",
+      "zh": "对标，以基准比较绩效",
+      "en": "compare against a chosen standard",
+      "phrase": "benchmark performance",
+      "parts": [
+        [
+          "bench",
+          "基准台"
+        ],
+        [
+          "mark",
+          "标记"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "evaluate in isolation",
+        "孤立评估"
+      ],
+      "example": [
+        "We benchmark each forecast against a simple average.",
+        "我们将每项预测与简单平均值作对比。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "gauge",
+  "distinction": "gauge 可以凭迹象判断，quantify 必须用数量表达。calibrate 调整参数或仪器，benchmark 则与参照对象比。"
+}

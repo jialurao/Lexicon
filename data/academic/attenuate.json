@@ -1,0 +1,141 @@
+{
+  "category": "学术",
+  "topic": "减弱力度",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "attenuate",
+      "ipa": "əˈtenjueɪt",
+      "zh": "使衰减，适合信号、效应和系数",
+      "en": "reduce the strength of a signal or effect",
+      "phrase": "attenuate a signal",
+      "parts": [
+        [
+          "at",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "tenu",
+          "细薄"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "拉丁语 attenuare：ad-（使）+ tenuis（薄、弱），与 tenuous 同源。",
+      "contrast": [
+        "amplify",
+        "放大"
+      ],
+      "example": [
+        "Measurement error may attenuate the estimated coefficient.",
+        "测量误差可能削弱估计系数。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "intensify",
+          "加强"
+        ]
+      ]
+    },
+    {
+      "word": "dampen",
+      "ipa": "ˈdæmpən",
+      "zh": "抑制热情、需求或波动",
+      "en": "reduce the intensity of a response",
+      "phrase": "dampen demand",
+      "parts": [
+        [
+          "damp",
+          "潮湿或压抑"
+        ],
+        [
+          "en",
+          "使变得"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "stimulate",
+        "刺激、激发"
+      ],
+      "example": [
+        "Higher fees may dampen demand.",
+        "更高的收费可能抑制需求。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "dilute",
+      "ipa": "daɪˈlut",
+      "zh": "稀释，常比喻降低浓度、控制权或影响力",
+      "en": "make less concentrated or effective",
+      "phrase": "dilute ownership",
+      "parts": [
+        [
+          "di",
+          "分散"
+        ],
+        [
+          "lute",
+          "冲洗"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "concentrate",
+        "浓缩"
+      ],
+      "example": [
+        "The chemist will dilute the acid with water before use.",
+        "化学家会在使用前用水稀释这种酸。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "blunt",
+      "ipa": "ˈblənt",
+      "zh": "削弱锐利程度，常指缓冲冲击或批评",
+      "en": "reduce the force or sharpness of something",
+      "phrase": "blunt the impact",
+      "parts": [
+        [
+          "blunt",
+          "钝的"
+        ]
+      ],
+      "note": "blunt 可以形容刀刃钝。用作动词时，blunt the impact 像把冲击的锋芒磨掉。",
+      "contrast": [
+        "sharpen",
+        "使锋利"
+      ],
+      "example": [
+        "The rebate helped blunt the impact of higher prices.",
+        "返利有助于缓冲涨价的影响。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "attenuate",
+  "distinction": "attenuate 常见于信号、效应和统计关系变弱。dampen 可接波动或热情，blunt 则像把锋刃磨钝。"
+}

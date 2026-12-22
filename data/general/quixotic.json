@@ -1,0 +1,145 @@
+{
+  "category": "通识",
+  "topic": "脱离实际",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "quixotic",
+      "ipa": "kwɪkˈsɑːtɪk",
+      "zh": "不切实际却有崇高理想，略带敬意",
+      "en": "nobly idealistic but impractical",
+      "phrase": "a quixotic quest",
+      "parts": [
+        [
+          "Quixote",
+          "堂吉诃德"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "小说人物 Don Quixote 的名字加形容词后缀。英语形容词的开头读作 /kwɪk/。",
+      "contrast": [
+        "pragmatic",
+        "务实的"
+      ],
+      "example": [
+        "The plan was admirable but quixotic.",
+        "这一计划值得敬佩，却不切实际。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "realistic",
+          "现实的"
+        ]
+      ]
+    },
+    {
+      "word": "utopian",
+      "ipa": "juˈtoʊpiən",
+      "zh": "乌托邦式，常指完美社会蓝图",
+      "en": "imagining an ideal society or condition",
+      "phrase": "a utopian vision",
+      "parts": [
+        [
+          "u",
+          "希腊语ou·无"
+        ],
+        [
+          "top",
+          "地方"
+        ],
+        [
+          "ian",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "pragmatic",
+        "务实的"
+      ],
+      "example": [
+        "His utopian vision of world peace inspired many.",
+        "他对世界和平的空想愿景激励了许多人。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "impractical",
+      "ipa": "ˌɪmˈpræktəkəl",
+      "zh": "难实行，现实条件不允许",
+      "en": "unlikely to work in practice",
+      "phrase": "an impractical proposal",
+      "parts": [
+        [
+          "im",
+          "否定"
+        ],
+        [
+          "pract",
+          "实践"
+        ],
+        [
+          "ical",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "practical",
+        "切实可行的"
+      ],
+      "example": [
+        "Daily interviews proved impractical in remote areas.",
+        "在偏远地区，每天访谈被证明难以实行。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "fanciful",
+      "ipa": "ˈfænsɪfəl",
+      "zh": "异想天开，想象成分多过事实",
+      "en": "guided more by imagination than fact",
+      "phrase": "a fanciful theory",
+      "parts": [
+        [
+          "fancy",
+          "想象"
+        ],
+        [
+          "ful",
+          "充满…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "realistic",
+        "现实的"
+      ],
+      "example": [
+        "His theory sounded fanciful until the letters surfaced.",
+        "在那些信件出现之前，他的理论听来像是异想天开。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "quixotic",
+  "distinction": "quixotic 常含理想可敬却难实现的双重意味。impractical 只说不可行，utopian 则常涉及理想社会。"
+}

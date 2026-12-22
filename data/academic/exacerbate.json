@@ -1,0 +1,150 @@
+{
+  "category": "学术",
+  "topic": "使问题恶化",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "exacerbate",
+      "ipa": "ɪɡˈzæsərbeɪt",
+      "zh": "加剧已有的矛盾、危机或病情",
+      "en": "make an existing problem more severe",
+      "phrase": "exacerbate inequality",
+      "parts": [
+        [
+          "ex",
+          "加强"
+        ],
+        [
+          "acerb",
+          "苦涩、尖锐"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "源自拉丁语 exacerbāre，ex-（加强）+ acerbus（苦涩、严厉）。",
+      "contrast": [
+        "ameliorate",
+        "改善"
+      ],
+      "example": [
+        "Rising borrowing costs exacerbated the firm's financial distress.",
+        "借贷成本上升加剧了企业的财务困境。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "alleviate",
+          "缓解"
+        ]
+      ]
+    },
+    {
+      "word": "aggravate",
+      "ipa": "ˈæɡrəˌveɪt",
+      "zh": "使伤势或问题变重，也可指惹恼人",
+      "en": "make a bad situation worse",
+      "phrase": "aggravate an injury",
+      "parts": [
+        [
+          "ag",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "grav",
+          "沉重"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "ameliorate",
+        "改善"
+      ],
+      "example": [
+        "Smoking can aggravate respiratory conditions.",
+        "吸烟会加重呼吸系统疾病。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "compound",
+      "ipa": "kəmˈpaʊnd",
+      "zh": "叠加新因素，让原问题更加严重",
+      "en": "worsen a problem by adding to it",
+      "phrase": "compound an error",
+      "parts": [
+        [
+          "com",
+          "共同"
+        ],
+        [
+          "pound",
+          "源于ponere·放置"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "mitigate",
+        "减轻"
+      ],
+      "example": [
+        "Missing records compound the problem of selection bias.",
+        "记录缺失让选择偏误问题雪上加霜。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "intensify",
+      "ipa": "ɪnˈtɛnsəˌfaɪ",
+      "zh": "增强强度，既可指冲突也可指努力",
+      "en": "increase in strength or degree",
+      "phrase": "intensify competition",
+      "parts": [
+        [
+          "intens",
+          "紧张或强烈"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "weaken",
+        "减弱"
+      ],
+      "example": [
+        "The government plans to intensify efforts to reduce pollution.",
+        "政府计划加大力度减少污染。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "exacerbate",
+  "distinction": "exacerbate 与 aggravate 都要求已有不利状况。compound 常表示另一重因素雪上加霜，intensify 也能指好事。"
+}

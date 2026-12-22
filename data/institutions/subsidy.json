@@ -1,0 +1,166 @@
+{
+  "category": "政经",
+  "topic": "资金来源",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "subsidy",
+      "ipa": "ˈsəbsɪdi",
+      "zh": "补贴，支持特定活动或降低成本",
+      "en": "a payment supporting an activity or lowering costs",
+      "phrase": "a farm subsidy",
+      "parts": [
+        [
+          "sub",
+          "在下"
+        ],
+        [
+          "sid",
+          "坐守或支援"
+        ],
+        [
+          "y",
+          "名词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "tax",
+        "税收"
+      ],
+      "example": [
+        "The government offers a subsidy to farmers during droughts.",
+        "干旱期间政府向农民提供补贴。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "grant",
+      "ipa": "ˈɡrænt",
+      "zh": "补助金，按特定用途发放",
+      "en": "money awarded for a stated purpose",
+      "phrase": "a research grant",
+      "parts": [
+        [
+          "grant",
+          "授予"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "loan",
+        "贷款"
+      ],
+      "example": [
+        "A small grant covered the survey costs.",
+        "一笔小额资助支付了调查费。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "endowment",
+      "ipa": "ɛnˈdaʊmənt",
+      "zh": "捐赠基金，常以本金收益长期资助",
+      "en": "assets donated to provide continuing income",
+      "phrase": "a university endowment",
+      "parts": [
+        [
+          "en",
+          "使"
+        ],
+        [
+          "dow",
+          "赋予财产"
+        ],
+        [
+          "ment",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "donate 表示作出捐赠，endowment 更常指留下来、持续产生收入的那笔资产。",
+      "contrast": [
+        "current spending",
+        "当期支出"
+      ],
+      "example": [
+        "The library draws income from an endowment.",
+        "图书馆依靠捐赠基金获得收入。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "stipend",
+      "ipa": "ˈstaɪpənd",
+      "zh": "津贴，定期给付生活或学习费用",
+      "en": "a regular allowance for living expenses",
+      "phrase": "a doctoral stipend",
+      "parts": [
+        [
+          "stip",
+          "钱币、报酬"
+        ],
+        [
+          "pend",
+          "称量或支付"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unpaid service",
+        "无偿服务"
+      ],
+      "example": [
+        "She receives a modest stipend for her research work.",
+        "她因研究工作获得一笔微薄的津贴。"
+      ],
+      "source": "OE/tem",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "allowance",
+      "ipa": "əˈlaʊəns",
+      "zh": "定额，规定用途下可用的钱",
+      "en": "an amount regularly provided or permitted",
+      "phrase": "a travel allowance",
+      "parts": [
+        [
+          "allow",
+          "准许"
+        ],
+        [
+          "ance",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "deduction",
+        "扣减"
+      ],
+      "example": [
+        "She receives a monthly allowance from her parents.",
+        "她每月从父母那里得到一笔零用钱。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "subsidy",
+  "distinction": "subsidy 是政策性补贴，grant 常指定项目用途，endowment 是长期基金，stipend 通常定期发给个人。"
+}

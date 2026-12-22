@@ -1,0 +1,172 @@
+{
+  "category": "通识",
+  "topic": "行动鲁莽",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "rash",
+      "ipa": "ˈræʃ",
+      "zh": "轻率，未想清后果就决定",
+      "en": "acting without considering consequences",
+      "phrase": "a rash decision",
+      "parts": [
+        [
+          "rash",
+          "来源未明·急进"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "prudent",
+        "谨慎的"
+      ],
+      "example": [
+        "Don't make rash decisions without thinking.",
+        "不要在未思考的情况下轻率做决定。"
+      ],
+      "source": "OE/toefl",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "impetuous",
+      "ipa": "ˌɪmˈpɛtʃwəs",
+      "zh": "冲动，受一时情绪驱使",
+      "en": "acting suddenly on strong impulses",
+      "phrase": "an impetuous move",
+      "parts": [
+        [
+          "im",
+          "向内"
+        ],
+        [
+          "pet",
+          "冲向"
+        ],
+        [
+          "uous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "prudent",
+        "谨慎的"
+      ],
+      "example": [
+        "His impetuous decision led to unexpected consequences.",
+        "他冲动的决定导致了意想不到的后果。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "reckless",
+      "ipa": "ˈrɛkləs",
+      "zh": "鲁莽，明知风险仍不顾后果",
+      "en": "disregarding obvious danger",
+      "phrase": "reckless disregard",
+      "parts": [
+        [
+          "reck",
+          "顾及"
+        ],
+        [
+          "less",
+          "不…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "cautious",
+        "谨慎的"
+      ],
+      "example": [
+        "His reckless driving caused a serious accident.",
+        "他的鲁莽驾驶导致了一场严重事故。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "foolhardy",
+      "ipa": "ˈfulˌhɑrdi",
+      "zh": "蛮干，勇气超过了理智",
+      "en": "foolishly daring",
+      "phrase": "a foolhardy venture",
+      "parts": [
+        [
+          "fool",
+          "愚人"
+        ],
+        [
+          "hardy",
+          "大胆的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "prudent",
+        "谨慎的"
+      ],
+      "example": [
+        "It would be foolhardy to ignore the warnings.",
+        "无视这些警告未免太鲁莽。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "improvident",
+      "ipa": "ɪmˈprɑvɪdənt",
+      "zh": "不顾将来，常批评财务上欠缺远虑",
+      "en": "failing to provide for the future",
+      "phrase": "improvident spending",
+      "parts": [
+        [
+          "im",
+          "否定"
+        ],
+        [
+          "pro",
+          "向前"
+        ],
+        [
+          "vid",
+          "看"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "provident",
+        "有远见的"
+      ],
+      "example": [
+        "His improvident spending habits left him in debt.",
+        "他挥霍无度的习惯让他负债累累。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "rash",
+  "distinction": "rash 是考虑不足，impetuous 多受冲动驱使，reckless 明知危险仍不顾后果，improvident 缺少长远打算。"
+}

@@ -1,0 +1,147 @@
+{
+  "category": "政经",
+  "topic": "独立自主",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "autonomy",
+      "ipa": "əˈtɑnəmi",
+      "zh": "自治，可在更大体系内自行决策",
+      "en": "the power to govern one's own affairs",
+      "phrase": "regional autonomy",
+      "parts": [
+        [
+          "auto",
+          "自己"
+        ],
+        [
+          "nom",
+          "规则"
+        ],
+        [
+          "y",
+          "名词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "external control",
+        "外部控制"
+      ],
+      "example": [
+        "The region fought for autonomy from central government control.",
+        "该地区为脱离中央政府控制争取自治权。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "sovereignty",
+      "ipa": "ˈsɑvrənti",
+      "zh": "主权，指一国的最高统治权",
+      "en": "supreme authority over a territory",
+      "phrase": "national sovereignty",
+      "parts": [
+        [
+          "sovereign",
+          "最高统治者"
+        ],
+        [
+          "ty",
+          "状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "subjection",
+        "受支配"
+      ],
+      "example": [
+        "The treaty recognized the island's full sovereignty.",
+        "该条约承认了该岛的完全主权。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "independence",
+      "ipa": "ˌɪndɪˈpɛndəns",
+      "zh": "独立，不受外部势力控制",
+      "en": "freedom from outside control",
+      "phrase": "judicial independence",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "de",
+          "向下"
+        ],
+        [
+          "pend",
+          "悬挂"
+        ],
+        [
+          "ence",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dependence",
+        "依附"
+      ],
+      "example": [
+        "India gained independence from Britain in 1947.",
+        "印度于1947年脱离英国获得独立。"
+      ],
+      "source": "OE/cet6",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "discretion",
+      "ipa": "dɪsˈkrɛʃən",
+      "zh": "裁量权，在法定范围内自行判断",
+      "en": "freedom to decide in a particular case",
+      "phrase": "administrative discretion",
+      "parts": [
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "cret",
+          "辨别"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obligation",
+        "强制义务"
+      ],
+      "example": [
+        "The manager used her discretion to approve the unusual request.",
+        "经理行使自由裁量权，批准了这项特殊请求。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "autonomy",
+  "distinction": "地方自治是 autonomy，国家主权是 sovereignty，能够自行裁量某件事是 discretion。"
+}

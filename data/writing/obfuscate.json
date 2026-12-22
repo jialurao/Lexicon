@@ -1,0 +1,137 @@
+{
+  "category": "论述",
+  "topic": "遮蔽含义",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "obfuscate",
+      "ipa": "ˈɑːbfəskeɪt",
+      "zh": "故意说得晦涩，让别人难以理解",
+      "en": "make something unnecessarily hard to understand",
+      "phrase": "obfuscate the issue",
+      "parts": [
+        [
+          "ob",
+          "使笼罩"
+        ],
+        [
+          "fusc",
+          "暗色"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "拉丁语 ob-（使、向）+ fuscus（暗色的），原意为使变暗。",
+      "contrast": [
+        "clarify",
+        "澄清"
+      ],
+      "example": [
+        "Technical terminology should clarify rather than obfuscate an argument.",
+        "技术术语应当阐明而非混淆论点。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "elucidate",
+          "解释清楚"
+        ]
+      ]
+    },
+    {
+      "word": "obscure",
+      "ipa": "əbˈskjʊr",
+      "zh": "掩盖重点，可能只是无意造成",
+      "en": "keep something from being seen or understood",
+      "phrase": "obscure the distinction",
+      "parts": [
+        [
+          "obscur",
+          "幽暗或遮蔽"
+        ],
+        [
+          "e",
+          "拼写结尾，不单独表义"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "illuminate",
+        "阐明"
+      ],
+      "example": [
+        "Averages can obscure large regional differences.",
+        "平均数会掩盖显著的地区差异。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "cloud",
+      "ipa": "ˈklaʊd",
+      "zh": "干扰判断，常以情绪或偏见作主语",
+      "en": "make judgment or perception less clear",
+      "phrase": "cloud one's judgment",
+      "parts": [
+        [
+          "cloud",
+          "云雾"
+        ]
+      ],
+      "note": "云遮住视线。动词引申为让判断变得不清楚，常见主语有 anger、fear 和 bias。",
+      "contrast": [
+        "clarify",
+        "澄清"
+      ],
+      "example": [
+        "Anger can cloud even a careful reader's judgment.",
+        "愤怒会干扰判断，连细心的读者也不例外。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "befog",
+      "ipa": "bɪˈfɑɡ",
+      "zh": "使人迷糊，像雾气遮住视线",
+      "en": "make a matter confusing or obscure",
+      "phrase": "befog the debate",
+      "parts": [
+        [
+          "be",
+          "使覆盖"
+        ],
+        [
+          "fog",
+          "雾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "clarify",
+        "澄清"
+      ],
+      "example": [
+        "Too many qualifications befog the central issue.",
+        "过多的限定条件让核心问题变得模糊。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "obfuscate",
+  "distinction": "obfuscate 常暗示故意把话说复杂，obscure 可以是无意遮住重点，cloud 常接 judgment 或 issue。"
+}

@@ -1,0 +1,110 @@
+{
+  "category": "通识",
+  "topic": "引人困倦",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "soporific",
+      "ipa": "ˌsɑːpəˈrɪfɪk",
+      "zh": "催人入睡，常调侃讲授无聊",
+      "en": "inducing sleep or drowsiness",
+      "phrase": "a soporific lecture",
+      "parts": [
+        [
+          "sopor",
+          "睡眠"
+        ],
+        [
+          "ific",
+          "产生…的"
+        ]
+      ],
+      "note": "拉丁语 sopor 指沉睡，和构成词尾的 facere（使、做）相连，表达使人想睡的作用。可以形容药物或无聊的讲座。",
+      "contrast": [
+        "stimulating",
+        "使人振奋的"
+      ],
+      "example": [
+        "The lecture's soporific delivery contrasted with its fascinating subject.",
+        "讲座的催眠式讲授与有趣主题形成反差。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "invigorating",
+          "令人振奋的"
+        ]
+      ]
+    },
+    {
+      "word": "sedative",
+      "ipa": "ˈsɛdətɪv",
+      "zh": "起镇静作用，偏医学语境",
+      "en": "calming or inducing sleep",
+      "phrase": "a sedative effect",
+      "parts": [
+        [
+          "sed",
+          "安定"
+        ],
+        [
+          "ative",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "stimulating",
+        "使人振奋的"
+      ],
+      "example": [
+        "The medicine had a mild sedative effect.",
+        "这种药物具有轻微的镇静作用。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "somnolent",
+      "ipa": "ˈsɑmnələnt",
+      "zh": "昏昏欲睡，常描写人或地方的状态",
+      "en": "sleepy or lacking activity",
+      "phrase": "a somnolent village",
+      "parts": [
+        [
+          "somn",
+          "睡眠"
+        ],
+        [
+          "olent",
+          "充满…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "alert",
+        "清醒的"
+      ],
+      "example": [
+        "The warm breeze and quiet hum of the fan made the room feel somnolent.",
+        "温暖的风和风扇的低鸣让房间显得令人昏昏欲睡。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "soporific",
+  "distinction": "soporific 使人想睡，sedative 强调镇静作用。somnolent 通常形容人已经昏昏欲睡。"
+}

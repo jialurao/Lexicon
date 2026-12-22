@@ -1,0 +1,161 @@
+{
+  "category": "学术",
+  "topic": "充裕繁多",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "copious",
+      "ipa": "ˈkoʊpiəs",
+      "zh": "丰富，尤形容笔记、细节或液体",
+      "en": "supplied in large amounts",
+      "phrase": "copious notes",
+      "parts": [
+        [
+          "copi",
+          "丰盛"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "scant",
+        "少量的"
+      ],
+      "example": [
+        "She took copious notes during the seminar.",
+        "研讨会上她记了大量笔记。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "ample",
+      "ipa": "ˈæmpəl",
+      "zh": "充分，比实际需要还多",
+      "en": "more than enough for a purpose",
+      "phrase": "ample time",
+      "parts": [
+        [
+          "ample",
+          "宽大"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "insufficient",
+        "不足的"
+      ],
+      "example": [
+        "The hotel room was ample enough for our family of four.",
+        "酒店房间足够宽敞，容纳我们四口之家。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "plentiful",
+      "ipa": "ˈplɛnəfəl",
+      "zh": "充足，强调随处能得到",
+      "en": "available in generous quantities",
+      "phrase": "plentiful supplies",
+      "parts": [
+        [
+          "plenty",
+          "丰足"
+        ],
+        [
+          "ful",
+          "充满…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "scarce",
+        "稀少的"
+      ],
+      "example": [
+        "The harvest was plentiful this year, with fields overflowing with grain.",
+        "今年丰收，田里谷物满溢。"
+      ],
+      "source": "OE/cet4",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "profuse",
+      "ipa": "prəfˈjus",
+      "zh": "大量涌出，常说感谢、道歉或汗水",
+      "en": "given or produced lavishly",
+      "phrase": "profuse apologies",
+      "parts": [
+        [
+          "pro",
+          "向外"
+        ],
+        [
+          "fuse",
+          "倾泻"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "sparse",
+        "稀疏的"
+      ],
+      "example": [
+        "The author's profuse use of metaphors made the novel rich and immersive.",
+        "作者大量使用隐喻，使小说内容丰沛，引人入胜。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "replete",
+      "ipa": "riˈplit",
+      "zh": "充满，常接 with 后指出所含事物",
+      "en": "filled with a particular thing",
+      "phrase": "replete with examples",
+      "parts": [
+        [
+          "re",
+          "完全"
+        ],
+        [
+          "plete",
+          "填满"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "devoid",
+        "毫无…的"
+      ],
+      "example": [
+        "The report is replete with examples.",
+        "这份报告中例子俯拾皆是。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "copious",
+  "distinction": "copious notes 强调笔记量大，ample time 强调时间足够。replete 习惯接 with，再交代充满什么。"
+}

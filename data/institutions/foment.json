@@ -1,0 +1,134 @@
+{
+  "category": "政经",
+  "topic": "煽动局势",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "foment",
+      "ipa": "foʊˈment",
+      "zh": "煽动动乱，常含蓄意成分",
+      "en": "stir up unrest or trouble",
+      "phrase": "foment dissent",
+      "parts": [
+        [
+          "foment",
+          "热敷或加热"
+        ]
+      ],
+      "note": "早期指用暖敷处理身体不适，后来引申为给情绪或骚乱加温，通常带有负面色彩。",
+      "contrast": [
+        "quell",
+        "平息"
+      ],
+      "example": [
+        "The speech was designed to foment discontent among the voters.",
+        "这篇演讲意在煽动选民的不满情绪。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "incite",
+      "ipa": "ˌɪnˈsaɪt",
+      "zh": "煽动某人采取激烈行动",
+      "en": "urge others to take provocative action",
+      "phrase": "incite violence",
+      "parts": [
+        [
+          "in",
+          "向着"
+        ],
+        [
+          "cite",
+          "唤起"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dissuade",
+        "劝阻"
+      ],
+      "example": [
+        "His speech incited the crowd to protest against injustice.",
+        "他的演讲煽动人群抗议不公。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "instigate",
+      "ipa": "ˈɪnstəˌɡeɪt",
+      "zh": "挑起事端，侧重幕后发动",
+      "en": "set an action in motion",
+      "phrase": "instigate a revolt",
+      "parts": [
+        [
+          "in",
+          "向内"
+        ],
+        [
+          "stig",
+          "刺"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "常指让别人开始某个行动，带有挑起事端的意味。名词 instigator 指发起者或煽动者。",
+      "contrast": [
+        "quell",
+        "平息"
+      ],
+      "example": [
+        "The rebel leader was accused of instigating violence.",
+        "叛乱首领被指控煽动暴力。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "inflame",
+      "ipa": "ɪnˈfleɪm",
+      "zh": "激化本已存在的愤怒或冲突",
+      "en": "arouse or intensify strong feeling",
+      "phrase": "inflame tensions",
+      "parts": [
+        [
+          "in",
+          "使"
+        ],
+        [
+          "flame",
+          "火焰"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "calm",
+        "使平息"
+      ],
+      "example": [
+        "His harsh words only served to inflame the crowd.",
+        "他的尖锐言辞只会激怒人群。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "foment",
+  "distinction": "foment unrest 是持续煽动不安，incite 常直接鼓动人采取行动，inflame 指让已有情绪更激烈。"
+}

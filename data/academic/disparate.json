@@ -1,0 +1,167 @@
+{
+  "category": "学术",
+  "topic": "性质不一",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "disparate",
+      "ipa": "ˈdɪspərət",
+      "zh": "迥异，种类差距大到难以比较",
+      "en": "fundamentally different in kind",
+      "phrase": "disparate sources",
+      "parts": [
+        [
+          "dis",
+          "不"
+        ],
+        [
+          "par",
+          "相等"
+        ],
+        [
+          "ate",
+          "形容词尾，表示具有这种性质"
+        ]
+      ],
+      "note": "拉丁语 dispar（不相等）：dis-（不）+ par（相等）。",
+      "contrast": [
+        "similar",
+        "相似的"
+      ],
+      "example": [
+        "The analysis brings together disparate strands of research.",
+        "该分析汇集了性质迥异的研究脉络。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "homogeneous",
+          "同质的"
+        ]
+      ]
+    },
+    {
+      "word": "heterogeneous",
+      "ipa": "ˌhɛtɝəˈdʒinjəs",
+      "zh": "异质，强调总体由不同成分组成",
+      "en": "composed of unlike elements",
+      "phrase": "heterogeneous firms",
+      "parts": [
+        [
+          "hetero",
+          "不同"
+        ],
+        [
+          "gen",
+          "种类"
+        ],
+        [
+          "eous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "homogeneous",
+        "同质的"
+      ],
+      "example": [
+        "The population of New York City is highly heterogeneous.",
+        "纽约市的人口高度多样化。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "divergent",
+      "ipa": "daɪˈvɝdʒənt",
+      "zh": "分歧，强调发展方向或观点分开",
+      "en": "moving or pointing in different directions",
+      "phrase": "divergent views",
+      "parts": [
+        [
+          "di",
+          "分离"
+        ],
+        [
+          "verg",
+          "偏向"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "convergent",
+        "趋同的"
+      ],
+      "example": [
+        "Their opinions are increasingly divergent on this issue.",
+        "他们在这个问题上的分歧越来越大。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "incommensurable",
+      "ipa": "ˌɪnkəˈmenʃərəbəl",
+      "zh": "不可通约，缺少共同的衡量尺度",
+      "en": "lacking a common standard of measurement",
+      "phrase": "incommensurable values",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "com",
+          "共同"
+        ],
+        [
+          "mensur",
+          "衡量"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "in-（不）+ commensurable（可用共同尺度衡量），来自 mensurare（测量）。",
+      "contrast": [
+        "commensurable",
+        "可用同一尺度衡量的"
+      ],
+      "example": [
+        "The two welfare criteria are not necessarily incommensurable.",
+        "这两个福利准则不一定不可通约。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "comparable",
+          "可比较的"
+        ]
+      ]
+    }
+  ],
+  "id": "disparate",
+  "distinction": "heterogeneous 说集合内部不一致，divergent 说方向渐行渐远，incommensurable 说没有共同尺度。"
+}

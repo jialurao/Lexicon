@@ -1,0 +1,204 @@
+{
+  "category": "通识",
+  "topic": "顽固不让步",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "intransigent",
+      "ipa": "ɪnˈtrænzɪdʒənt",
+      "zh": "强硬，谈判中拒绝妥协",
+      "en": "unwilling to compromise",
+      "phrase": "an intransigent stance",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "trans",
+          "越过"
+        ],
+        [
+          "ig",
+          "办理或达成"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "经西班牙语 intransigente，in-（不）+ transigir（妥协），源自拉丁语 transigere（处理、达成）。",
+      "contrast": [
+        "conciliatory",
+        "愿和解的"
+      ],
+      "example": [
+        "The opposing parties became increasingly intransigent.",
+        "对立双方变得愈发不愿妥协。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "flexible",
+          "灵活的"
+        ]
+      ]
+    },
+    {
+      "word": "obdurate",
+      "ipa": "ˈɑːbdərət",
+      "zh": "顽固冷硬，恳求也不能打动",
+      "en": "stubbornly unmoved by appeals",
+      "phrase": "an obdurate refusal",
+      "parts": [
+        [
+          "ob",
+          "加强"
+        ],
+        [
+          "dur",
+          "硬"
+        ],
+        [
+          "ate",
+          "具有这种状态"
+        ]
+      ],
+      "note": "拉丁语 obdurare（使硬化、坚持），ob- + durus（硬）。",
+      "contrast": [
+        "flexible",
+        "灵活的"
+      ],
+      "example": [
+        "He remained obdurate in the face of repeated criticism.",
+        "面对反复批评，他仍然固执不改。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "yielding",
+          "愿意让步的"
+        ]
+      ]
+    },
+    {
+      "word": "obstinate",
+      "ipa": "ˈɑbstənət",
+      "zh": "固执，坚持己见不听劝",
+      "en": "stubbornly adhering to one's own view",
+      "phrase": "an obstinate child",
+      "parts": [
+        [
+          "ob",
+          "与…对立"
+        ],
+        [
+          "sta",
+          "站立"
+        ],
+        [
+          "inate",
+          "保持某种状态的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "flexible",
+        "灵活的"
+      ],
+      "example": [
+        "Despite all the evidence, he remained obstinate in his beliefs.",
+        "尽管证据确凿，他仍然固执己见。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "adamant",
+      "ipa": "ˈædəmənt",
+      "zh": "坚决，立场不变，未必是贬义",
+      "en": "firmly refusing to be persuaded",
+      "phrase": "adamant about leaving",
+      "parts": [
+        [
+          "a",
+          "不"
+        ],
+        [
+          "dam",
+          "驯服"
+        ],
+        [
+          "ant",
+          "源自希腊语分词，意为不可征服"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "hesitant",
+        "犹豫的"
+      ],
+      "example": [
+        "She was adamant about refusing the offer.",
+        "她坚决拒绝了这个提议。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "unyielding",
+      "ipa": "ənˈjildɪŋ",
+      "zh": "不松动，压力下仍不退让",
+      "en": "not giving way under pressure",
+      "phrase": "unyielding resistance",
+      "parts": [
+        [
+          "un",
+          "否定，表示不、无"
+        ],
+        [
+          "yield",
+          "让步"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "yielding",
+        "肯让步的"
+      ],
+      "example": [
+        "The proposal met with unyielding resistance.",
+        "提议遭到了坚决抵制。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "intransigent",
+  "distinction": "拒绝政治妥协用 intransigent，固执己见用 obstinate，adamant 常与 that 或 about 连用来强调决心。"
+}

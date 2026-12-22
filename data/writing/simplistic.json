@@ -1,0 +1,131 @@
+{
+  "category": "论述",
+  "topic": "简单得失真",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "simplistic",
+      "ipa": "sɪmˈplɪstɪk",
+      "zh": "过于简单，忽视关键复杂性",
+      "en": "treating a complex matter too simply",
+      "phrase": "a simplistic model",
+      "parts": [
+        [
+          "simpl",
+          "简单"
+        ],
+        [
+          "istic",
+          "具有…倾向的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "nuanced",
+        "层次细腻的"
+      ],
+      "example": [
+        "The usual explanation is too simplistic.",
+        "常见的解释过于简单。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "reductive",
+      "ipa": "rɪˈdʌktɪv",
+      "zh": "过度化约，把多个原因归为一个",
+      "en": "explaining complexity in overly narrow terms",
+      "phrase": "a reductive account",
+      "parts": [
+        [
+          "re",
+          "向回"
+        ],
+        [
+          "duct",
+          "引导"
+        ],
+        [
+          "ive",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "nuanced",
+        "层次细腻的"
+      ],
+      "example": [
+        "Explaining the conflict solely in terms of income is reductive.",
+        "单用收入解释这场冲突过于片面。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "facile",
+      "ipa": "ˈfæsəl",
+      "zh": "轻率肤浅，答案来得太容易",
+      "en": "apparently easy but lacking depth",
+      "phrase": "a facile explanation",
+      "parts": [
+        [
+          "fac",
+          "做"
+        ],
+        [
+          "ile",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "well-considered",
+        "审慎考虑的"
+      ],
+      "example": [
+        "That is a facile answer to a very complex problem.",
+        "那是针对一个非常复杂的问题的肤浅回答。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "glib",
+      "ipa": "ˈɡlɪb",
+      "zh": "圆滑，话说得顺却未经深思",
+      "en": "fluent but superficial or insincere",
+      "phrase": "a glib answer",
+      "parts": [
+        [
+          "glib",
+          "来源不确定·流利"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "thoughtful",
+        "深思熟虑的"
+      ],
+      "example": [
+        "His glib answers failed to address the real concerns.",
+        "他油嘴滑舌的回答并未解决真正的担忧。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "simplistic",
+  "distinction": "simplistic 把问题想得过于简单，reductive 把复杂现象归为单一因素，glib 暗批答得流利却不走心。"
+}

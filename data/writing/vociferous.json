@@ -1,0 +1,142 @@
+{
+  "category": "论述",
+  "topic": "强烈发声",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "vociferous",
+      "ipa": "voʊˈsɪfərəs",
+      "zh": "大声疾呼，常公开表达抗议",
+      "en": "loud and forceful in expressing an opinion",
+      "phrase": "vociferous opposition",
+      "parts": [
+        [
+          "voc",
+          "声音"
+        ],
+        [
+          "i",
+          "连接音"
+        ],
+        [
+          "fer",
+          "携带"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "拉丁语 vox（声音）+ ferre（携带、发出），与 vociferari（喊叫）相关。",
+      "contrast": [
+        "muted",
+        "克制低调的"
+      ],
+      "example": [
+        "The proposal faced vociferous opposition.",
+        "该提案遭到强烈反对。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "reticent",
+          "缄默的"
+        ]
+      ]
+    },
+    {
+      "word": "strident",
+      "ipa": "ˈstraɪdənt",
+      "zh": "尖锐刺耳，批评语气咄咄逼人",
+      "en": "forceful in a harsh, grating way",
+      "phrase": "strident criticism",
+      "parts": [
+        [
+          "strid",
+          "刺耳地响"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "subdued",
+        "柔和的"
+      ],
+      "example": [
+        "The strident alarm woke everyone in the building.",
+        "刺耳的警报声吵醒了楼里的所有人。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "clamorous",
+      "ipa": "ˈklæmərəs",
+      "zh": "喧闹，强调一群人高声要求",
+      "en": "noisily demanding attention",
+      "phrase": "a clamorous crowd",
+      "parts": [
+        [
+          "clamor",
+          "叫喊"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "quiet",
+        "安静的"
+      ],
+      "example": [
+        "The proposal won clamorous support from the gallery.",
+        "提案引来看台上一片高声支持。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "vehement",
+      "ipa": "ˈviəmənt",
+      "zh": "激烈，着重感情和信念的强度",
+      "en": "showing intense feeling or conviction",
+      "phrase": "a vehement denial",
+      "parts": [
+        [
+          "vehement",
+          "拉丁语vehemens·猛烈的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "mild",
+        "温和的"
+      ],
+      "example": [
+        "She expressed vehement opposition to the new policy.",
+        "她对这项新政策表示了强烈的反对。"
+      ],
+      "source": "OE/tem",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "vociferous",
+  "distinction": "vociferous 高声表达立场，strident 刺耳强硬，clamorous 常说众声喧嚷，vehement 只强调情绪或态度强烈。"
+}

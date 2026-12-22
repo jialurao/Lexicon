@@ -1,0 +1,142 @@
+{
+  "category": "学术",
+  "topic": "易于处理",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "tractable",
+      "ipa": "ˈtræktəbəl",
+      "zh": "易处理，尤指数学上易求解",
+      "en": "amenable to analysis or control",
+      "phrase": "analytically tractable",
+      "parts": [
+        [
+          "tract",
+          "拉动或处理"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "拉丁语 tractare（处理、操纵），来自 trahere（拉）。",
+      "contrast": [
+        "intractable",
+        "难处理的"
+      ],
+      "example": [
+        "The simplifying assumption renders the model analytically tractable.",
+        "该简化假设使模型在解析上易于处理。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "unmanageable",
+          "难管理的"
+        ]
+      ]
+    },
+    {
+      "word": "manageable",
+      "ipa": "ˈmænɪdʒəbəl",
+      "zh": "可控，负担在能力范围之内",
+      "en": "within one's capacity to handle",
+      "phrase": "a manageable workload",
+      "parts": [
+        [
+          "manage",
+          "管理"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unmanageable",
+        "难以应付的"
+      ],
+      "example": [
+        "The project was complex but ultimately manageable.",
+        "这个项目很复杂，但最终是可完成的。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "amenable",
+      "ipa": "əˈmɛnəbəl",
+      "zh": "易接受，接 to 表示人愿听劝或方法可适用",
+      "en": "receptive to influence or suitable for treatment",
+      "phrase": "amenable to analysis",
+      "parts": [
+        [
+          "a",
+          "朝向"
+        ],
+        [
+          "men",
+          "引领"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "resistant",
+        "抗拒的"
+      ],
+      "example": [
+        "She was amenable to changing the schedule after hearing the reasons.",
+        "在听取理由后，她愿意调整日程。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "solvable",
+      "ipa": "ˈsɑlvəbəl",
+      "zh": "可解，未必有简单或高效的解法",
+      "en": "capable of being solved",
+      "phrase": "a solvable equation",
+      "parts": [
+        [
+          "solv",
+          "解开"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "insoluble",
+        "无法解决的"
+      ],
+      "example": [
+        "This equation is solvable only under additional assumptions.",
+        "只有加入额外假设，这个方程才有解。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "tractable",
+  "distinction": "tractable 常说模型便于分析，manageable 说负担可应付，solvable 只承诺存在解。"
+}

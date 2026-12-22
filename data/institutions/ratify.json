@@ -1,0 +1,170 @@
+{
+  "category": "政经",
+  "topic": "批准授权",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "ratify",
+      "ipa": "ˈrætəˌfaɪ",
+      "zh": "批准，履行程序使协议正式有效",
+      "en": "give formal approval to an agreement",
+      "phrase": "ratify a treaty",
+      "parts": [
+        [
+          "rat",
+          "确定的"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "拉丁语 ratus 指已经确定或有效，和“使成为”结合，便是让先前的决定正式生效。",
+      "contrast": [
+        "reject",
+        "否决"
+      ],
+      "example": [
+        "The senate voted to ratify the new environmental treaty.",
+        "参议院投票批准了新的环境条约。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "additional": [
+        [
+          "approve",
+          "泛指认可，未必经过条约所需的法定程序",
+          "approve a proposal"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "endorse",
+      "ipa": "ɛnˈdɔrs",
+      "zh": "背书，公开表达支持",
+      "en": "declare public support for",
+      "phrase": "endorse a candidate",
+      "parts": [
+        [
+          "en",
+          "在上"
+        ],
+        [
+          "dorse",
+          "背面"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "oppose",
+        "反对"
+      ],
+      "example": [
+        "The celebrity endorsed the new eco-friendly product.",
+        "这位名人为新款环保产品代言。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "sanction",
+      "ipa": "ˈsæŋkʃən",
+      "zh": "正式准许，另有制裁的相反义项",
+      "en": "give official permission for",
+      "phrase": "sanction a merger",
+      "parts": [
+        [
+          "sanct",
+          "神圣或确立"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "forbid",
+        "禁止（就批准义而言）"
+      ],
+      "example": [
+        "The board refused to sanction the merger.",
+        "董事会拒绝批准这项合并交易。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "authorize",
+      "ipa": "ˈɔθɝˌaɪz",
+      "zh": "授权，赋予行动资格",
+      "en": "give legal or official permission",
+      "phrase": "authorize payment",
+      "parts": [
+        [
+          "author",
+          "权威"
+        ],
+        [
+          "ize",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "forbid",
+        "禁止"
+      ],
+      "example": [
+        "The manager will authorize the payment once the project is completed.",
+        "项目完成后，经理将批准付款。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "license",
+      "ipa": "ˈlaɪsəns",
+      "zh": "发许可证，常针对受监管的活动",
+      "en": "grant formal permission to operate",
+      "phrase": "license a business",
+      "parts": [
+        [
+          "lic",
+          "允许、合法"
+        ],
+        [
+          "entia",
+          "拉丁语名词结尾，表示状态或资格"
+        ]
+      ],
+      "note": "拉丁语 licentia 指许可或自由。英语先借入名词，再用它作动词，表示给某人正式许可。",
+      "contrast": [
+        "ban",
+        "禁止"
+      ],
+      "example": [
+        "Only the state can license these operators.",
+        "只有州政府能向这些经营者发放许可证。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "ratify",
+  "distinction": "endorse 可以公开支持而无批准权，authorize 正式授权，ratify 常指依正式程序确认已有协议。"
+}

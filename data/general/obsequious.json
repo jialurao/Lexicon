@@ -1,0 +1,154 @@
+{
+  "category": "通识",
+  "topic": "讨好上级",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "obsequious",
+      "ipa": "əbˈsiːkwiəs",
+      "zh": "过分顺从，处处讨好权威",
+      "en": "excessively eager to please a superior",
+      "phrase": "an obsequious servant",
+      "parts": [
+        [
+          "ob",
+          "依照或朝向"
+        ],
+        [
+          "sequ",
+          "跟随"
+        ],
+        [
+          "ious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "拉丁语 obsequi（顺从）：ob- + sequi（跟随）。",
+      "contrast": [
+        "assertive",
+        "敢于表达的"
+      ],
+      "example": [
+        "The court encouraged obsequious behavior among its officials.",
+        "宫廷激励官员表现出谄媚顺从的行为。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "independent",
+          "独立的"
+        ]
+      ]
+    },
+    {
+      "word": "sycophantic",
+      "ipa": "ˌsɪkəˈfæntɪk",
+      "zh": "谄媚，为谋私利而吹捧权势者",
+      "en": "flattering powerful people to gain favor",
+      "phrase": "sycophantic praise",
+      "parts": [
+        [
+          "sycophant",
+          "谄媚者，古希腊语曾指告密者"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "源自希腊语 sykophantēs（告密者、诽谤者）；其早期字面构词与无花果有关，确切缘由有争议。",
+      "contrast": [
+        "assertive",
+        "敢于表达的"
+      ],
+      "example": [
+        "The leader surrounded himself with sycophantic advisers.",
+        "领导者身边围绕着阿谀奉承的顾问。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "servile",
+      "ipa": "ˈsɝvəl",
+      "zh": "卑躬屈膝，失去独立和尊严",
+      "en": "submissive to a degrading degree",
+      "phrase": "servile obedience",
+      "parts": [
+        [
+          "serv",
+          "奴仆"
+        ],
+        [
+          "ile",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "independent",
+        "独立自主的"
+      ],
+      "example": [
+        "She refused to accept his servile admiration, craving instead a relationship of equals.",
+        "她拒绝接受他卑躬屈膝的崇拜，而是渴望一段平等的关系。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "deferential",
+      "ipa": "ˌdɛfɝˈɛnʃəl",
+      "zh": "恭敬，出于尊重而礼让，通常中性",
+      "en": "showing respectful submission to another",
+      "phrase": "a deferential manner",
+      "parts": [
+        [
+          "de",
+          "向下"
+        ],
+        [
+          "fer",
+          "带去或让步"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ],
+        [
+          "ial",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disrespectful",
+        "不尊敬的"
+      ],
+      "example": [
+        "The young intern was always deferential to the senior surgeons, addressing them as \"sir\" or \"ma'am.\"",
+        "这位年轻的实习生对资深外科医生总是毕恭毕敬，称呼他们为“先生”或“女士”。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "obsequious",
+  "distinction": "obsequious 和 sycophantic 含贬义，后者常含谋利动机。deferential 可以只是尊重别人的身份或经验。"
+}

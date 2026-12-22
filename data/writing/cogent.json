@@ -1,0 +1,144 @@
+{
+  "category": "论述",
+  "topic": "令人信服",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "cogent",
+      "ipa": "ˈkoʊdʒənt",
+      "zh": "有说服力的，理由严密且有力",
+      "en": "persuasive through clear and forceful reasoning",
+      "phrase": "a cogent argument",
+      "parts": [
+        [
+          "co",
+          "共同"
+        ],
+        [
+          "agere",
+          "驱使，词形缩合为g"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "词源上是把东西驱到一起。缜密的证据将人一步步引向某个结论，所以形容论证有力量。",
+      "contrast": [
+        "unconvincing",
+        "缺乏说服力的"
+      ],
+      "example": [
+        "She offered a cogent explanation of the discrepancy.",
+        "她对这一差异给出了有说服力的解释。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "compelling",
+      "ipa": "kəmˈpɛlɪŋ",
+      "zh": "令人难以忽略的，证据或情感力量很强",
+      "en": "so powerful as to demand acceptance or attention",
+      "phrase": "compelling evidence",
+      "parts": [
+        [
+          "com",
+          "加强"
+        ],
+        [
+          "pel",
+          "推动"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unconvincing",
+        "缺乏说服力的"
+      ],
+      "example": [
+        "The documentary presents compelling evidence of climate change.",
+        "这部纪录片提供了关于气候变化的有力证据。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "plausible",
+      "ipa": "ˈplɔːzəbəl",
+      "zh": "貌似合理的，尚待验证",
+      "en": "apparently reasonable or believable",
+      "phrase": "a plausible explanation",
+      "parts": [
+        [
+          "plaus",
+          "鼓掌认可"
+        ],
+        [
+          "ible",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "源于拉丁语 plausibilis（值得赞许的），来自 plaudere（鼓掌）。",
+      "contrast": [
+        "implausible",
+        "难以置信的"
+      ],
+      "example": [
+        "The proposed mechanism is plausible but has not been tested.",
+        "该机制看似合理，但尚未经过检验。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "credible",
+      "ipa": "ˈkrɛdəbəl",
+      "zh": "可信的，常基于来源或证人的可靠性",
+      "en": "worthy of being believed",
+      "phrase": "a credible witness",
+      "parts": [
+        [
+          "cred",
+          "相信"
+        ],
+        [
+          "ible",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unreliable",
+        "不可靠的"
+      ],
+      "example": [
+        "The witness provided a credible account of the incident.",
+        "目击者对事件提供了可信的描述。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "cogent",
+  "distinction": "plausible 只是听来讲得通，credible 值得相信，cogent 着重论证严密有力，compelling 还可靠情感打动人。"
+}

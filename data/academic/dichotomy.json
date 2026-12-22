@@ -1,0 +1,110 @@
+{
+  "category": "学术",
+  "topic": "两分与对立",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "dichotomy",
+      "ipa": "daɪˈkɑːtəmi",
+      "zh": "二分，强调划为两个互斥类别",
+      "en": "a division into two contrasting categories",
+      "phrase": "a false dichotomy",
+      "parts": [
+        [
+          "dicho",
+          "一分为二"
+        ],
+        [
+          "tomy",
+          "切分"
+        ]
+      ],
+      "note": "与 anatomy 共享表示切分的希腊语成分。false dichotomy 指把实际不止两种可能的问题硬分成两类。",
+      "contrast": [
+        "continuum",
+        "连续谱"
+      ],
+      "example": [
+        "The dichotomy between theory and evidence is overstated.",
+        "理论与证据之间的二元对立被夸大了。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "kind": "context",
+      "extraContrasts": [
+        [
+          "spectrum",
+          "连续范围"
+        ]
+      ]
+    },
+    {
+      "word": "duality",
+      "ipa": "duˈæləti",
+      "zh": "双重性，强调同一事物兼具两面",
+      "en": "the quality of having two aspects",
+      "phrase": "the duality of light",
+      "parts": [
+        [
+          "du",
+          "二"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unity",
+        "统一性"
+      ],
+      "example": [
+        "The lecture explored the duality of light as wave and particle.",
+        "讲座探讨了光的波粒二象性。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "polarity",
+      "ipa": "poʊˈlɛrəti",
+      "zh": "两极性，强调两个极端相对",
+      "en": "the presence of two opposing tendencies",
+      "phrase": "ideological polarity",
+      "parts": [
+        [
+          "polar",
+          "两极"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "neutrality",
+        "中性"
+      ],
+      "example": [
+        "The polarity between the two camps grew sharper.",
+        "两派之间的对立日益鲜明。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "dichotomy",
+  "distinction": "把选择分成非此即彼的两类叫 dichotomy，同一事物兼有两面叫 duality，两端相对叫 polarity。"
+}

@@ -1,0 +1,153 @@
+{
+  "category": "政经",
+  "topic": "快速增长",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "burgeon",
+      "ipa": "ˈbɝdʒən",
+      "zh": "萌发后迅速发展，常说产业",
+      "en": "begin to grow rapidly",
+      "phrase": "businesses burgeon",
+      "parts": [
+        [
+          "bourgeon",
+          "法语·嫩芽"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "contract",
+        "收缩"
+      ],
+      "example": [
+        "The tech industry continues to burgeon with innovations.",
+        "科技行业因创新持续蓬勃发展。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "proliferate",
+      "ipa": "proʊˈlɪfɝˌeɪt",
+      "zh": "激增，数量迅速繁衍",
+      "en": "multiply rapidly",
+      "phrase": "rumors proliferate",
+      "parts": [
+        [
+          "prol",
+          "后代"
+        ],
+        [
+          "ifer",
+          "产生"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dwindle",
+        "逐渐减少"
+      ],
+      "example": [
+        "The cells began to proliferate rapidly under optimal conditions.",
+        "在最佳条件下，细胞开始快速增殖。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "mushroom",
+      "ipa": "ˈməʃrum",
+      "zh": "像蘑菇般突然大量出现",
+      "en": "spring up or expand suddenly",
+      "phrase": "costs mushroom",
+      "parts": [
+        [
+          "mushroom",
+          "蘑菇"
+        ]
+      ],
+      "note": "蘑菇在合适的条件下会成片冒出来。名词转作动词时，强调事物迅速出现或数量急增。",
+      "contrast": [
+        "shrink",
+        "缩减"
+      ],
+      "example": [
+        "Expenses can mushroom as the project grows.",
+        "随着项目扩大，费用可能迅速膨胀。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "surge",
+      "ipa": "ˈsɝdʒ",
+      "zh": "猛涨，突出短期大幅跳升",
+      "en": "rise sharply and suddenly",
+      "phrase": "prices surge",
+      "parts": [
+        [
+          "surge",
+          "升起"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "plunge",
+        "猛跌"
+      ],
+      "example": [
+        "Orders tend to surge before the holidays.",
+        "假期前订单往往猛增。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "soar",
+      "ipa": "ˈsɔr",
+      "zh": "飙升，强调升到很高水平",
+      "en": "climb to a great height",
+      "phrase": "profits soar",
+      "parts": [
+        [
+          "soar",
+          "古法语·飞升"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "plummet",
+        "暴跌"
+      ],
+      "example": [
+        "Rents continued to soar despite the slowdown.",
+        "尽管经济放缓，租金仍在飙升。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "burgeon",
+  "distinction": "burgeon 写蓬勃发展，proliferate 强调数量激增，surge 突出短期猛涨，soar 突出升得很高。"
+}

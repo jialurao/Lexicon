@@ -1,0 +1,143 @@
+{
+  "category": "学术",
+  "topic": "同时出现",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "concomitant",
+      "ipa": "kənˈkɑːmətənt",
+      "zh": "伴生的，暗示两个现象有关联",
+      "en": "associated with something and occurring alongside it",
+      "phrase": "a concomitant increase",
+      "parts": [
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "comit",
+          "陪伴"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "拉丁语 com-（共同）+ comitari（陪伴），来自 comes（同伴）。",
+      "contrast": [
+        "unrelated",
+        "不相关的"
+      ],
+      "example": [
+        "The policy raised output with a concomitant increase in leverage.",
+        "该政策提高了产出，同时伴随着杠杆上升。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "concurrent",
+      "ipa": "kənˈkɝənt",
+      "zh": "同期的，只要求时间上有重叠",
+      "en": "taking place during the same period",
+      "phrase": "concurrent sessions",
+      "parts": [
+        [
+          "con",
+          "一起"
+        ],
+        [
+          "curr",
+          "奔跑"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "consecutive",
+        "接连发生的"
+      ],
+      "example": [
+        "The two events were concurrent but unrelated.",
+        "这两件事同时发生，但并无关联。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "simultaneous",
+      "ipa": "ˌsaɪməlˈteɪniəs",
+      "zh": "同时的，强调发生在同一时刻",
+      "en": "happening at the same moment",
+      "phrase": "simultaneous announcements",
+      "parts": [
+        [
+          "simul",
+          "同时"
+        ],
+        [
+          "aneous",
+          "形容词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "sequential",
+        "依次发生的"
+      ],
+      "example": [
+        "The two explosions were nearly simultaneous.",
+        "两次爆炸几乎同时发生。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "attendant",
+      "ipa": "əˈtɛndənt",
+      "zh": "随之而来的，常指风险和后果",
+      "en": "occurring as an accompanying circumstance",
+      "phrase": "attendant risks",
+      "parts": [
+        [
+          "at",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "tend",
+          "伸向或留意"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unrelated",
+        "不相关的"
+      ],
+      "example": [
+        "The paper examines growth and its attendant risks.",
+        "论文考察了增长及其伴随的风险。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "concomitant",
+  "distinction": "concurrent 可指时间段重叠，simultaneous 更强调同一时刻。concomitant 常引出伴随某变化而来的另一变化。"
+}

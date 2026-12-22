@@ -1,0 +1,132 @@
+{
+  "category": "学术",
+  "topic": "牢靠稳健",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "robust",
+      "ipa": "roʊˈbəst",
+      "zh": "稳健，改变假设或样本后结果依旧",
+      "en": "remaining reliable under varying conditions",
+      "phrase": "robust results",
+      "parts": [
+        [
+          "robur",
+          "拉丁语，橡木、力气"
+        ],
+        [
+          "ustus",
+          "拉丁语形容词尾，表示具有相应特质"
+        ]
+      ],
+      "note": "词源形式为 robustus。robust to changes in assumptions 常指改变假设后结论依然成立。",
+      "contrast": [
+        "fragile",
+        "脆弱的"
+      ],
+      "example": [
+        "The coefficient is robust to alternative controls.",
+        "换用其他控制变量后，系数依然稳健。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "resilient",
+      "ipa": "rɪˈzɪljənt",
+      "zh": "有韧性，受冲击后能够恢复",
+      "en": "able to recover after disruption",
+      "phrase": "a resilient economy",
+      "parts": [
+        [
+          "re",
+          "向后"
+        ],
+        [
+          "sil",
+          "跳"
+        ],
+        [
+          "ient",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "vulnerable",
+        "脆弱易受冲击的"
+      ],
+      "example": [
+        "Rubber is a highly resilient material.",
+        "橡胶是一种弹性极强的材料。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "durable",
+      "ipa": "ˈdʊrəbəl",
+      "zh": "耐久，强调长期保持作用",
+      "en": "able to last over time",
+      "phrase": "a durable settlement",
+      "parts": [
+        [
+          "dur",
+          "持续"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "short-lived",
+        "不持久的"
+      ],
+      "example": [
+        "This fabric is highly durable and resistant to wear.",
+        "这种面料非常耐用，抗磨损。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "sturdy",
+      "ipa": "ˈstɝdi",
+      "zh": "结实，侧重实物结构经得起使用",
+      "en": "strongly built and difficult to damage",
+      "phrase": "a sturdy frame",
+      "parts": [
+        [
+          "estourdi",
+          "古法语·鲁莽大胆"
+        ]
+      ],
+      "note": "经古法语进入英语。重在结构结实耐用，形容观点时也能表示坚定。",
+      "contrast": [
+        "flimsy",
+        "不结实的"
+      ],
+      "example": [
+        "The sturdy oak tree withstood the storm.",
+        "这棵结实的橡树经受住了暴风雨。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "robust",
+  "distinction": "robust 在条件变化时仍表现稳定，resilient 经受冲击后能恢复，durable 强调经久耐用。"
+}

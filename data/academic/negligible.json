@@ -1,0 +1,192 @@
+{
+  "category": "学术",
+  "topic": "无关紧要",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "negligible",
+      "ipa": "ˈnɛɡlədʒəbəl",
+      "zh": "微不足道，小到可以忽略",
+      "en": "too small to matter",
+      "phrase": "a negligible effect",
+      "parts": [
+        [
+          "neg",
+          "不"
+        ],
+        [
+          "lig",
+          "留心"
+        ],
+        [
+          "ible",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "substantial",
+        "不可忽视的"
+      ],
+      "example": [
+        "The difference in performance was negligible.",
+        "性能差异微不足道。"
+      ],
+      "source": "OE/tem",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "trivial",
+      "ipa": "ˈtrɪviəl",
+      "zh": "琐碎，不值得花时间讨论",
+      "en": "of little importance",
+      "phrase": "a trivial detail",
+      "parts": [
+        [
+          "tri",
+          "三"
+        ],
+        [
+          "vi",
+          "道路"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "important",
+        "重要的"
+      ],
+      "example": [
+        "Don’t waste time on trivial details.",
+        "别把时间浪费在琐碎的细节上。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "inconsequential",
+      "ipa": "ˌɪŋˌkɑnsəˈkwɛntʃəl",
+      "zh": "无足轻重，不产生重要后果",
+      "en": "having little effect or importance",
+      "phrase": "an inconsequential error",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "sequ",
+          "跟随"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ],
+        [
+          "ial",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "crucial",
+        "关键的"
+      ],
+      "example": [
+        "The typo was inconsequential to the overall report.",
+        "这个小错误对整篇报告无足轻重。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "immaterial",
+      "ipa": "ˌɪməˈtɪriəl",
+      "zh": "不相干，对当前结论没有影响",
+      "en": "irrelevant to the matter at hand",
+      "phrase": "immaterial to the decision",
+      "parts": [
+        [
+          "im",
+          "否定"
+        ],
+        [
+          "materi",
+          "物质或事项"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "material",
+        "有实质影响的"
+      ],
+      "example": [
+        "The timing is immaterial to our conclusion.",
+        "时间先后不影响我们的结论。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "peripheral",
+      "ipa": "pɝˈɪfɝəl",
+      "zh": "边缘，只涉及次要方面",
+      "en": "of secondary importance to a main issue",
+      "phrase": "a peripheral concern",
+      "parts": [
+        [
+          "peri",
+          "周围"
+        ],
+        [
+          "pher",
+          "携带"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "central",
+        "核心的"
+      ],
+      "example": [
+        "We set aside questions peripheral to the main argument.",
+        "我们暂不讨论与核心论点关系不大的问题。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "negligible",
+  "distinction": "negligible 小到可以忽略，immaterial 对结论没有影响，peripheral 则处于问题的边缘。"
+}

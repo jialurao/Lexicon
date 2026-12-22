@@ -1,0 +1,143 @@
+{
+  "category": "学术",
+  "topic": "区分分类",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "differentiate",
+      "ipa": "ˌdɪfɝˈɛnʃiˌeɪt",
+      "zh": "辨别差异，指出事物赖以区分的特点",
+      "en": "identify distinguishing features",
+      "phrase": "differentiate causes from symptoms",
+      "parts": [
+        [
+          "differ",
+          "不同"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ],
+        [
+          "iate",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "conflate",
+        "混为一谈"
+      ],
+      "example": [
+        "The microscope helps differentiate between bacterial and viral infections.",
+        "显微镜有助于区分细菌性和病毒性感染。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "discriminate",
+      "ipa": "dɪsˈkrɪməˌneɪt",
+      "zh": "辨别，强调感知细小差异，常接 between",
+      "en": "detect fine differences",
+      "phrase": "discriminate between signals",
+      "parts": [
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "crimin",
+          "判断或区分"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "conflate",
+        "混为一谈"
+      ],
+      "example": [
+        "The test is designed to discriminate between different levels of ability.",
+        "这项测试旨在区分不同能力水平。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "stratify",
+      "ipa": "ˈstrætəˌfaɪ",
+      "zh": "分层，按属性把样本分成层次",
+      "en": "arrange into distinct layers",
+      "phrase": "stratify by income",
+      "parts": [
+        [
+          "strat",
+          "层"
+        ],
+        [
+          "ify",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "pool",
+        "汇到一起"
+      ],
+      "example": [
+        "Researchers often stratify the sample by age.",
+        "研究人员常按年龄对样本分层。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "partition",
+      "ipa": "pɑrˈtɪʃən",
+      "zh": "分割，数学上指分成互不重叠的子集",
+      "en": "divide into separate nonoverlapping parts",
+      "phrase": "partition a set",
+      "parts": [
+        [
+          "part",
+          "部分"
+        ],
+        [
+          "ition",
+          "划分动作"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "combine",
+        "合并"
+      ],
+      "example": [
+        "We partition the data into three disjoint sets.",
+        "我们将数据划分为三个互不重叠的集合。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "differentiate",
+  "distinction": "辨认两种信号用 discriminate between。把样本按收入分层用 stratify，把集合分成互斥部分用 partition。"
+}

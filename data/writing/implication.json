@@ -1,0 +1,176 @@
+{
+  "category": "论述",
+  "topic": "言外之意",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "implication",
+      "ipa": "ˌɪmpləˈkeɪʃən",
+      "zh": "含义，由陈述可推出的后果或暗示",
+      "en": "a consequence or meaning indirectly conveyed",
+      "phrase": "a policy implication",
+      "parts": [
+        [
+          "im",
+          "向内"
+        ],
+        [
+          "plic",
+          "折叠"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "explicit statement",
+        "明说的内容"
+      ],
+      "example": [
+        "His smile carried an implication of mockery.",
+        "他的微笑带着嘲弄的意味。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "connotation",
+      "ipa": "ˌkɑnəˈteɪʃən",
+      "zh": "联想义，词语附带的情感和文化色彩",
+      "en": "an association beyond a word's literal sense",
+      "phrase": "a negative connotation",
+      "parts": [
+        [
+          "con",
+          "共同"
+        ],
+        [
+          "not",
+          "标记"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "denotation",
+        "字面指称"
+      ],
+      "example": [
+        "The word \"home\" carries connotations of warmth and safety.",
+        "“家”一词隐含着温暖与安全的联想。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "innuendo",
+      "ipa": "ˌɪnjuˈɛndoʊ",
+      "zh": "影射，常含贬损或暧昧意图",
+      "en": "an indirect and usually disparaging suggestion",
+      "phrase": "political innuendo",
+      "parts": [
+        [
+          "in",
+          "朝向"
+        ],
+        [
+          "nu",
+          "点头示意"
+        ],
+        [
+          "endo",
+          "拉丁动名词形式"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "literal meaning",
+        "字面义"
+      ],
+      "example": [
+        "His speech was full of sexual innuendoes.",
+        "他的演讲充满性暗示。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "insinuation",
+      "ipa": "ˌɪnˌsɪnjuˈeɪʃən",
+      "zh": "暗指，迂回地提出令人不快的指控",
+      "en": "a veiled suggestion of something unpleasant",
+      "phrase": "a malicious insinuation",
+      "parts": [
+        [
+          "in",
+          "进入"
+        ],
+        [
+          "sinu",
+          "弯曲"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "literal meaning",
+        "字面义"
+      ],
+      "example": [
+        "She rejected the insinuation that the figures were invented.",
+        "她驳斥了有关数据系捏造的影射。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "undertone",
+      "ipa": "ˈəndɝˌtoʊn",
+      "zh": "弦外之音，隐藏在话语中的情绪",
+      "en": "a subtle underlying feeling or quality",
+      "phrase": "an undertone of anxiety",
+      "parts": [
+        [
+          "under",
+          "在下"
+        ],
+        [
+          "tone",
+          "声调"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "literal meaning",
+        "字面义"
+      ],
+      "example": [
+        "I heard an undertone of regret in his voice.",
+        "我在他的声音里听出一丝遗憾。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "implication",
+  "distinction": "implication 可从话里推得，connotation 是词语带出的联想，innuendo 多有影射，undertone 是隐约的情绪。"
+}

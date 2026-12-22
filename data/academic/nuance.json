@@ -1,0 +1,179 @@
+{
+  "category": "学术",
+  "topic": "细微不同",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "nuance",
+      "ipa": "ˈnuɑns",
+      "zh": "细微差别，常在语意或语气上",
+      "en": "a subtle difference in meaning or feeling",
+      "phrase": "a semantic nuance",
+      "parts": [
+        [
+          "nuer",
+          "法语·调出色阶"
+        ],
+        [
+          "ance",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "uniformity",
+        "一致性"
+      ],
+      "example": [
+        "The pianist mastered the nuances of the composer's style.",
+        "钢琴家把握了作曲家风格的微妙之处。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "distinction",
+      "ipa": "dɪˈstɪŋkʃən",
+      "zh": "区别，强调能清楚划出的界线",
+      "en": "a difference that sets things apart",
+      "phrase": "a conceptual distinction",
+      "parts": [
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "stinct",
+          "作标记"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "similarity",
+        "相似之处"
+      ],
+      "example": [
+        "The distinction between these two theories is subtle but significant.",
+        "这两种理论之间的差异微妙但重要。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "discrepancy",
+      "ipa": "dɪsˈkrɛpənsi",
+      "zh": "出入，本应一致的数字或说法不符",
+      "en": "a mismatch between things expected to agree",
+      "phrase": "a data discrepancy",
+      "parts": [
+        [
+          "dis",
+          "分离"
+        ],
+        [
+          "crep",
+          "发声"
+        ],
+        [
+          "ancy",
+          "性质"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "agreement",
+        "一致"
+      ],
+      "example": [
+        "There was a significant discrepancy between the two reports.",
+        "两份报告之间存在显著差异。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "disparity",
+      "ipa": "dɪˈspɛrəti",
+      "zh": "差距，常说群体间资源或待遇不同",
+      "en": "a marked difference, often an inequality",
+      "phrase": "income disparity",
+      "parts": [
+        [
+          "dis",
+          "不"
+        ],
+        [
+          "par",
+          "相等"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "parity",
+        "均等"
+      ],
+      "example": [
+        "The disparity between rich and poor is widening globally.",
+        "全球贫富差距正在扩大。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "divergence",
+      "ipa": "daɪˈvɝdʒəns",
+      "zh": "分化，原本相近的轨迹逐渐分开",
+      "en": "a movement or difference in separate directions",
+      "phrase": "regional divergence",
+      "parts": [
+        [
+          "di",
+          "分开"
+        ],
+        [
+          "verg",
+          "转向"
+        ],
+        [
+          "ence",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "convergence",
+        "趋同"
+      ],
+      "example": [
+        "The chart shows a divergence in wages after 2010.",
+        "图中显示工资水平在2010年后开始分化。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "nuance",
+  "distinction": "nuance 是细微差别，discrepancy 常指本应相符的数值对不上，disparity 常用于群体差距。"
+}

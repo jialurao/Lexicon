@@ -1,0 +1,152 @@
+{
+  "category": "学术",
+  "topic": "难以处理",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "intractable",
+      "ipa": "ɪnˈtræktəbəl",
+      "zh": "棘手的，常规方法无法处理",
+      "en": "very difficult to manage or solve",
+      "phrase": "an intractable problem",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "tract",
+          "处理或拉动"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "tract 与拉丁语 tractare（处理）有关。a tractable problem 容易着手求解，加上否定前缀就成了棘手的问题。",
+      "contrast": [
+        "tractable",
+        "易于处理的"
+      ],
+      "example": [
+        "An intractable optimization problem may require approximation.",
+        "棘手的优化问题可能需要近似方法。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "manageable",
+          "可管理的"
+        ]
+      ]
+    },
+    {
+      "word": "unwieldy",
+      "ipa": "ənˈwildi",
+      "zh": "笨重难驾驭的，常因规模或结构过大",
+      "en": "hard to handle because of size or complexity",
+      "phrase": "an unwieldy system",
+      "parts": [
+        [
+          "un",
+          "否定，表示不、无"
+        ],
+        [
+          "wield",
+          "操控"
+        ],
+        [
+          "y",
+          "表示具有某种特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "manageable",
+        "易于操控的"
+      ],
+      "example": [
+        "The unwieldy package barely fit through the doorway.",
+        "这个笨重的包裹几乎无法通过门框。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "insoluble",
+      "ipa": "ˌɪnˈsɑljəbəl",
+      "zh": "无解的，比难处理更绝对",
+      "en": "impossible to solve or resolve",
+      "phrase": "an insoluble dilemma",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "solu",
+          "解开"
+        ],
+        [
+          "ble",
+          "可…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "solvable",
+        "可解的"
+      ],
+      "example": [
+        "The conflict seemed insoluble without external mediation.",
+        "没有外部调解，这场冲突似乎无法解决。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "thorny",
+      "ipa": "ˈθɔrni",
+      "zh": "棘手的，暗含敏感或容易引起争论",
+      "en": "full of difficulties or sensitive issues",
+      "phrase": "a thorny question",
+      "parts": [
+        [
+          "thorn",
+          "刺"
+        ],
+        [
+          "y",
+          "表示具有某种特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "straightforward",
+        "容易处理的"
+      ],
+      "example": [
+        "Ownership remains a thorny question.",
+        "所有权仍是个棘手的问题。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "intractable",
+  "distinction": "intractable 表示很难处理，insoluble 在此义项断定无法解决，unwieldy 暗示规模或结构使它难以操作。"
+}

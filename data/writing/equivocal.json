@@ -1,0 +1,151 @@
+{
+  "category": "论述",
+  "topic": "不明朗",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "equivocal",
+      "ipa": "ɪˈkwɪvəkəl",
+      "zh": "模棱两可的，回答含糊或证据难下定论",
+      "en": "allowing conflicting interpretations",
+      "phrase": "an equivocal answer",
+      "parts": [
+        [
+          "equi",
+          "相等或同样"
+        ],
+        [
+          "voc",
+          "声音、言辞"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "两种说法听来同样说得通，所以听完仍不知该作何解释。equivocal evidence 也可以指证据指向不一。",
+      "contrast": [
+        "unequivocal",
+        "毫不含糊的"
+      ],
+      "example": [
+        "The results were equivocal, so the committee requested further tests.",
+        "结果并不明确，因此委员会要求进一步检验。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "unambiguous",
+          "清楚的"
+        ]
+      ]
+    },
+    {
+      "word": "ambiguous",
+      "ipa": "æmˈbɪɡjuəs",
+      "zh": "有歧义的，一个句子能读出两种意思",
+      "en": "having more than one possible meaning",
+      "phrase": "an ambiguous clause",
+      "parts": [
+        [
+          "ambi",
+          "两边"
+        ],
+        [
+          "agere",
+          "驱动"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "拉丁语 ambigere 原有“向两边驱动、犹疑”的意思。用来形容文字，一句话可以有两种读法。",
+      "contrast": [
+        "unambiguous",
+        "无歧义的"
+      ],
+      "example": [
+        "His reply was ambiguous, leaving us unsure of his true intentions.",
+        "他的回答模棱两可，让我们无法确定他的真实意图。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "vague",
+      "ipa": "ˈveɪɡ",
+      "zh": "含糊的，缺乏时间、范围等细节",
+      "en": "not clearly expressed or specified",
+      "phrase": "a vague promise",
+      "parts": [
+        [
+          "vagus",
+          "拉丁语，游移不定的"
+        ]
+      ],
+      "note": "意思像在游移，难以确定边界。a vague deadline 没有清楚交代期限，即使没有两种互相冲突的读法也能用。",
+      "contrast": [
+        "precise",
+        "精确明确的"
+      ],
+      "example": [
+        "His instructions were too vague to follow.",
+        "他的指示太模糊，无法遵循。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "inconclusive",
+      "ipa": "ˌɪnkənˈklusɪv",
+      "zh": "无定论的，现有证据还不够",
+      "en": "not sufficient to settle a question",
+      "phrase": "inconclusive evidence",
+      "parts": [
+        [
+          "in",
+          "否定，表示不能"
+        ],
+        [
+          "con",
+          "一起、合拢"
+        ],
+        [
+          "clus",
+          "关闭、结束"
+        ],
+        [
+          "ive",
+          "形容词尾，表示能产生某种作用"
+        ]
+      ],
+      "note": "conclude 有“使结束、作结论”之义。检验结果还无法给问题画上句号，便是 inconclusive。",
+      "contrast": [
+        "conclusive",
+        "有定论的"
+      ],
+      "example": [
+        "The second test was also inconclusive.",
+        "第二次检验也没有得出明确结论。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "equivocal",
+  "distinction": "没说清时间是 vague，一句话有两种读法是 ambiguous，回答让人摸不清立场是 equivocal，证据不足以下结论是 inconclusive。"
+}

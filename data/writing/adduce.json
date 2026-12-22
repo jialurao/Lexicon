@@ -1,0 +1,132 @@
+{
+  "category": "论述",
+  "topic": "援引依据",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "adduce",
+      "ipa": "əˈduːs",
+      "zh": "提出具体理由或证据支持论点，正式用语",
+      "en": "put forward as evidence or justification",
+      "phrase": "adduce evidence",
+      "parts": [
+        [
+          "ad",
+          "朝向、接近"
+        ],
+        [
+          "duce",
+          "引领"
+        ]
+      ],
+      "note": "拉丁语 ad-（向）+ ducere（引导），即把证据引入论证之中。",
+      "contrast": [
+        "withhold",
+        "保留不提供"
+      ],
+      "example": [
+        "The authors adduce several examples in support of their interpretation.",
+        "作者提出多个例子支持其解释。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "context",
+      "extraContrasts": [
+        [
+          "suppress",
+          "压下不公开（语境反义）"
+        ]
+      ]
+    },
+    {
+      "word": "cite",
+      "ipa": "ˈsaɪt",
+      "zh": "引用某篇文献、判例或例子",
+      "en": "refer to a source as support",
+      "phrase": "cite a precedent",
+      "parts": [
+        [
+          "cite",
+          "召唤或引述"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "omit",
+        "略去不引"
+      ],
+      "example": [
+        "She cited three studies to support her argument.",
+        "她引用三项研究来支持自己的论点。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "invoke",
+      "ipa": "ˌɪnˈvoʊk",
+      "zh": "援用法律、原则或权威来为行动辩护",
+      "en": "appeal to a rule or authority for support",
+      "phrase": "invoke a principle",
+      "parts": [
+        [
+          "in",
+          "向内"
+        ],
+        [
+          "voke",
+          "呼唤"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "withhold",
+        "保留不提供"
+      ],
+      "example": [
+        "The lawyer invoked a precedent to support her case.",
+        "律师援引先例支持她的论点。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "marshal",
+      "ipa": "ˈmɑrʃəl",
+      "zh": "调集整理多项事实，让它们支持同一论点",
+      "en": "arrange facts or resources in an effective order",
+      "phrase": "marshal the facts",
+      "parts": [
+        [
+          "marshal",
+          "统领队伍的官员"
+        ]
+      ],
+      "note": "从早期管理马匹的官员称谓发展到指统筹安排的人。用作动词时可表示把证据排好次序。",
+      "contrast": [
+        "withhold",
+        "保留不提供"
+      ],
+      "example": [
+        "She had to marshal the evidence before drafting the appeal.",
+        "起草上诉书前，她得先整理好证据。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "adduce",
+  "distinction": "adduce evidence 是提出证据，cite a study 是引述研究，invoke a principle 是援引原则，marshal 则有组织材料的动作。"
+}

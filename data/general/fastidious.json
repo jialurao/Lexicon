@@ -1,0 +1,192 @@
+{
+  "category": "通识",
+  "topic": "注重细节",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "fastidious",
+      "ipa": "fæˈstɪdiəs",
+      "zh": "讲究甚至挑剔，标准很难满足",
+      "en": "extremely particular about standards",
+      "phrase": "fastidious about cleanliness",
+      "parts": [
+        [
+          "fastidi",
+          "厌恶或挑剔"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "拉丁语 fastidiosus，来自 fastidium（厌恶、挑剔）。",
+      "contrast": [
+        "undemanding",
+        "不挑剔的"
+      ],
+      "example": [
+        "The archivist was fastidious about the accuracy of dates.",
+        "档案管理员对日期的准确性十分讲究。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "careless",
+          "粗心的"
+        ]
+      ]
+    },
+    {
+      "word": "punctilious",
+      "ipa": "pʌŋkˈtɪliəs",
+      "zh": "一丝不苟，尤其拘守礼节和程序",
+      "en": "strictly observant of formal details",
+      "phrase": "punctilious about protocol",
+      "parts": [
+        [
+          "punct",
+          "点或小节"
+        ],
+        [
+          "ilio",
+          "小称成分"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "源于意大利语 puntiglio（小点、礼节上的争执），与 point 词源相关。",
+      "contrast": [
+        "careless",
+        "粗心的"
+      ],
+      "example": [
+        "The negotiators were punctilious about diplomatic protocol.",
+        "谈判者严格遵守外交礼仪。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "slipshod",
+          "马虎的"
+        ]
+      ]
+    },
+    {
+      "word": "scrupulous",
+      "ipa": "ˈskruːpjələs",
+      "zh": "严谨守正，特别在乎准确或道德",
+      "en": "painstakingly honest or accurate",
+      "phrase": "scrupulous honesty",
+      "parts": [
+        [
+          "scrupul",
+          "小尖石或良心不安"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "拉丁语 scrupulus（小而尖的石子，亦指内心疑虑）；由良心的不安引申为严格谨慎。",
+      "contrast": [
+        "unscrupulous",
+        "不择手段的"
+      ],
+      "example": [
+        "The study demonstrates scrupulous attention to data provenance.",
+        "该研究对数据来源表现出严谨细致的关注。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "negligent",
+          "疏忽的"
+        ]
+      ]
+    },
+    {
+      "word": "meticulous",
+      "ipa": "məˈtɪkjələs",
+      "zh": "细致周到，关注每一个小细节",
+      "en": "extremely attentive to detail",
+      "phrase": "meticulous records",
+      "parts": [
+        [
+          "meticul",
+          "害怕或顾虑"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "careless",
+        "粗心的"
+      ],
+      "example": [
+        "She kept meticulous records of every transaction.",
+        "她一丝不苟地记录了每一笔交易。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "painstaking",
+      "ipa": "ˈpeɪnˌsteɪkɪŋ",
+      "zh": "不辞辛苦，为准确花大量工夫",
+      "en": "done with sustained care and effort",
+      "phrase": "painstaking research",
+      "parts": [
+        [
+          "pains",
+          "费心之处"
+        ],
+        [
+          "taking",
+          "承担"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "careless",
+        "粗心的"
+      ],
+      "example": [
+        "She did a painstaking job of restoring the ancient manuscript.",
+        "她一丝不苟地修复了这份古老的手稿。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "fastidious",
+  "distinction": "fastidious 对细节颇挑剔，punctilious 严守礼节规程，scrupulous 可强调道德操守，meticulous 强调细致。"
+}

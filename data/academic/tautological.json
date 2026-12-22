@@ -1,0 +1,130 @@
+{
+  "category": "学术",
+  "topic": "不依赖新观察的表述",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "tautological",
+      "ipa": "ˌtɔːtəˈlɑːdʒɪkəl",
+      "zh": "同义反复的，结论已含在定义里",
+      "en": "true by logical form or by repetition",
+      "phrase": "a tautological explanation",
+      "parts": [
+        [
+          "tauto",
+          "相同"
+        ],
+        [
+          "log",
+          "言辞"
+        ],
+        [
+          "ical",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "希腊语 tauto 表示同一件事。日常写作里可批评重复，逻辑里则指命题无论怎样赋值都为真。",
+      "contrast": [
+        "informative",
+        "提供新信息的"
+      ],
+      "example": [
+        "The explanation becomes tautological if the outcome defines the cause.",
+        "如果以结果定义原因，解释就变成同义反复。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "additional": [
+        [
+          "redundant",
+          "指文字重复多余，未必是逻辑恒真式",
+          "a redundant phrase"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "axiomatic",
+      "ipa": "ˌæksiəˈmætɪk",
+      "zh": "公理性的，被用作无须再证的起点",
+      "en": "accepted as a basic truth or postulate",
+      "phrase": "an axiomatic premise",
+      "parts": [
+        [
+          "axiom",
+          "公理"
+        ],
+        [
+          "atic",
+          "关于…的"
+        ]
+      ],
+      "note": "希腊语 axiōma（被认为值得接受的事物），来自 axios（值得的）。",
+      "contrast": [
+        "debatable",
+        "尚有争议的"
+      ],
+      "example": [
+        "Rationality is axiomatic in the simplest version of the model.",
+        "理性是模型最简单版本中的基本公理。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "原版"
+      ],
+      "additional": [
+        [
+          "self-evident",
+          "无需解释就能看出，未必在理论中被正式选为公理",
+          "a self-evident truth"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "analytic",
+      "ipa": "ˌænəˈlɪtɪk",
+      "zh": "分析的，哲学中指仅凭词义即可确定真值",
+      "en": "true solely by virtue of meaning",
+      "phrase": "an analytic truth",
+      "parts": [
+        [
+          "ana",
+          "分解"
+        ],
+        [
+          "lyt",
+          "松开"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "synthetic",
+        "综合的（判断）"
+      ],
+      "example": [
+        "In philosophy, “All bachelors are unmarried” is a standard example of an analytic truth.",
+        "在哲学中，“所有单身汉都未婚”是分析真理的典型例子。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "additional": [
+        [
+          "definitional",
+          "较窄，强调结论仅仅来自定义",
+          "a definitional identity"
+        ]
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "tautological",
+  "distinction": "tautological 可能批评结论只是重复前提。axiomatic 是视为公理，analytic 在哲学中指仅凭概念或意义就成立。"
+}

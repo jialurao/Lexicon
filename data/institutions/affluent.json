@@ -1,0 +1,144 @@
+{
+  "category": "政经",
+  "topic": "经济富足",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "affluent",
+      "ipa": "ˈæfluənt",
+      "zh": "富裕，有充足可支配收入",
+      "en": "having ample money and resources",
+      "phrase": "affluent households",
+      "parts": [
+        [
+          "af",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "flu",
+          "流动"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "destitute",
+        "赤贫的"
+      ],
+      "example": [
+        "The affluent neighborhood is known for its luxury villas.",
+        "这个富裕社区以豪华别墅闻名。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "prosperous",
+      "ipa": "ˈprɑspɝəs",
+      "zh": "兴旺，经济或事业发展顺利",
+      "en": "enjoying material or financial success",
+      "phrase": "a prosperous region",
+      "parts": [
+        [
+          "pro",
+          "顺利"
+        ],
+        [
+          "sper",
+          "希望"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "struggling",
+        "经营艰难的"
+      ],
+      "example": [
+        "The city became prosperous through trade and innovation.",
+        "这座城市通过贸易和创新变得繁荣。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "opulent",
+      "ipa": "ˈɑpjələnt",
+      "zh": "豪华，财富以奢丽陈设显露",
+      "en": "displaying great wealth or luxury",
+      "phrase": "an opulent palace",
+      "parts": [
+        [
+          "opul",
+          "丰饶"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "austere",
+        "简朴的"
+      ],
+      "example": [
+        "The opulent palace was adorned with gold and marble.",
+        "这座豪华宫殿装饰着黄金和大理石。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "well-heeled",
+      "ipa": "ˌwelˈhiːld",
+      "zh": "富有，较口语，常指有钱的顾客",
+      "en": "comfortably wealthy",
+      "phrase": "well-heeled clients",
+      "parts": [
+        [
+          "well",
+          "充分"
+        ],
+        [
+          "heel",
+          "鞋跟"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "destitute",
+        "赤贫的"
+      ],
+      "example": [
+        "The resort caters to well-heeled travelers.",
+        "这家度假村接待经济宽裕的游客。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "affluent",
+  "distinction": "affluent 侧重资源充足，prosperous 常写事业兴旺，opulent 着眼于外在奢华，well-heeled 较口语。"
+}

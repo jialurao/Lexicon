@@ -1,0 +1,197 @@
+{
+  "category": "学术",
+  "topic": "造成损害",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "pernicious",
+      "ipa": "pərˈnɪʃəs",
+      "zh": "危害深重，后果往往逐步显现",
+      "en": "causing serious and often subtle harm",
+      "phrase": "a pernicious influence",
+      "parts": [
+        [
+          "per",
+          "彻底"
+        ],
+        [
+          "nic",
+          "死亡或毁灭"
+        ],
+        [
+          "ious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "拉丁语 perniciosus，来自 pernicies（毁灭），与 nex（死亡）相关。",
+      "contrast": [
+        "beneficial",
+        "有益的"
+      ],
+      "example": [
+        "The feedback loop had a pernicious effect on market stability.",
+        "这一反馈循环对市场稳定产生了潜在的严重危害。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "salutary",
+          "有益于纠正问题的"
+        ]
+      ]
+    },
+    {
+      "word": "deleterious",
+      "ipa": "ˌdeləˈtɪriəs",
+      "zh": "有损健康或功能，常见于研究报告",
+      "en": "injurious to health or functioning",
+      "phrase": "deleterious effects",
+      "parts": [
+        [
+          "dēlētēr",
+          "希腊语，破坏者、伤害者"
+        ],
+        [
+          "ious",
+          "构成形容词，表示具有相应性质"
+        ]
+      ],
+      "note": "希腊语 dēlētērios 指有破坏作用的。常见搭配为 have a deleterious effect on。",
+      "contrast": [
+        "salutary",
+        "有益的"
+      ],
+      "example": [
+        "Uncertainty can have deleterious effects on investment.",
+        "不确定性可能对投资产生有害影响。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "beneficial",
+          "有益的"
+        ]
+      ]
+    },
+    {
+      "word": "insidious",
+      "ipa": "ɪnˈsɪdiəs",
+      "zh": "隐蔽危险，初期不易察觉",
+      "en": "gradually causing harm without being noticed",
+      "phrase": "an insidious disease",
+      "parts": [
+        [
+          "in",
+          "在内"
+        ],
+        [
+          "sid",
+          "坐守或埋伏"
+        ],
+        [
+          "ious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "源于拉丁语 insidiae（伏击、圈套），与 insidere（坐在里面）有关。",
+      "contrast": [
+        "overt",
+        "公开明显的"
+      ],
+      "example": [
+        "Selection bias can have insidious effects on inference.",
+        "选择偏误可能对推断产生隐蔽的有害影响。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "detrimental",
+      "ipa": "ˌdɛtrəˈmɛnəl",
+      "zh": "对特定对象不利，常接 to",
+      "en": "damaging to a particular interest or outcome",
+      "phrase": "detrimental to growth",
+      "parts": [
+        [
+          "detriment",
+          "损耗"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "beneficial",
+        "有益的"
+      ],
+      "example": [
+        "Smoking is detrimental to your health.",
+        "吸烟对健康有害。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "inimical",
+      "ipa": "ɪˈnɪmɪkəl",
+      "zh": "有碍某项目标，语气可带敌意",
+      "en": "hostile or harmful to a purpose",
+      "phrase": "inimical to liberty",
+      "parts": [
+        [
+          "in",
+          "非"
+        ],
+        [
+          "amic",
+          "友爱"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "拉丁语 inimicus（敌人）：in-（非）+ amicus（朋友）。",
+      "contrast": [
+        "conducive",
+        "有助于…的"
+      ],
+      "example": [
+        "Such restrictions are inimical to intellectual inquiry.",
+        "此类限制不利于学术探究。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "pernicious",
+  "distinction": "pernicious 侧重危害严重且常逐渐显现，insidious 侧重隐蔽，detrimental to 是较中性的负面影响。"
+}

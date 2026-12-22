@@ -1,0 +1,140 @@
+{
+  "category": "学术",
+  "topic": "初现与未成形",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "inchoate",
+      "ipa": "ɪnˈkoʊət",
+      "zh": "尚未成形的，刚有轮廓，还缺乏清楚的组织",
+      "en": "not yet fully formed or organized",
+      "phrase": "an inchoate theory",
+      "parts": [
+        [
+          "incho",
+          "开始"
+        ],
+        [
+          "ate",
+          "源自分词，表示已经开始的状态"
+        ]
+      ],
+      "note": "拉丁语 inchoare 的分词 inchoatus 表示“刚开始的”。这里的 in- 没有否定作用。写作中，inchoate 常暗含想法还欠条理。",
+      "contrast": [
+        "fully formed",
+        "已成形的"
+      ],
+      "example": [
+        "The theory remained inchoate despite several promising empirical findings.",
+        "尽管已有几项有希望的实证发现，该理论仍未成形。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "nascent",
+      "ipa": "ˈneɪsənt",
+      "zh": "新兴的，关注刚出现的生命力",
+      "en": "just coming into existence",
+      "phrase": "a nascent industry",
+      "parts": [
+        [
+          "nasc",
+          "出生"
+        ],
+        [
+          "ent",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "来自拉丁语 nasci 的现在分词。词根突出出生或形成，常用于行业、运动或技术。",
+      "contrast": [
+        "mature",
+        "成熟的"
+      ],
+      "example": [
+        "The nascent democracy faced many challenges.",
+        "这个新生的民主政体面临诸多挑战。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "incipient",
+      "ipa": "ˌɪnˈsɪpiənt",
+      "zh": "初露端倪的，尤指问题或病变",
+      "en": "beginning to appear or develop",
+      "phrase": "incipient inflation",
+      "parts": [
+        [
+          "in",
+          "入手"
+        ],
+        [
+          "cip",
+          "拿取"
+        ],
+        [
+          "ient",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "full-blown",
+        "充分发展的"
+      ],
+      "example": [
+        "The incipient stages of the disease are often hard to detect.",
+        "这种疾病的初期阶段通常难以察觉。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "rudimentary",
+      "ipa": "ˌrudəˈmɛntɝi",
+      "zh": "初步的，只具备最基本的部分",
+      "en": "limited to the most basic elements",
+      "phrase": "rudimentary knowledge",
+      "parts": [
+        [
+          "rudiment",
+          "基础"
+        ],
+        [
+          "ary",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "拉丁语 rudis 指尚未加工的状态，rudimentum 引出最初训练或基础知识的含义。",
+      "contrast": [
+        "advanced",
+        "高级的"
+      ],
+      "example": [
+        "The tribe had only rudimentary tools made of stone.",
+        "该部落只有石头制成的原始工具。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "inchoate",
+  "distinction": "nascent 强调刚刚诞生，incipient 强调已有苗头，inchoate 还暗示尚未成形，rudimentary 则着眼于基础程度。"
+}

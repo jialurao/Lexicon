@@ -1,0 +1,158 @@
+{
+  "category": "通识",
+  "topic": "使人不安",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "disconcert",
+      "ipa": "ˌdɪskənˈsɝt",
+      "zh": "使窘迫，扰乱原有镇定",
+      "en": "disturb someone's composure",
+      "phrase": "disconcert a speaker",
+      "parts": [
+        [
+          "dis",
+          "打乱"
+        ],
+        [
+          "concert",
+          "协调"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reassure",
+        "使安心"
+      ],
+      "example": [
+        "His sudden outburst disconcerted everyone in the meeting room.",
+        "他的突然发怒让会议室里的每个人都感到不安。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "perturb",
+      "ipa": "pɝˈtɝb",
+      "zh": "使不安，正式语体也指扰动系统",
+      "en": "disturb a settled state",
+      "phrase": "perturb an equilibrium",
+      "parts": [
+        [
+          "per",
+          "彻底"
+        ],
+        [
+          "turb",
+          "搅动"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "calm",
+        "使平静"
+      ],
+      "example": [
+        "The unexpected news did not seem to perturb her in the slightest.",
+        "这个意外的消息似乎一点也没有让她感到不安。"
+      ],
+      "source": "OE/tem",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "unnerve",
+      "ipa": "əˈnɝv",
+      "zh": "使失去勇气或自信",
+      "en": "cause someone to lose confidence",
+      "phrase": "unnerve investors",
+      "parts": [
+        [
+          "un",
+          "去掉"
+        ],
+        [
+          "nerve",
+          "勇气"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "embolden",
+        "使有勇气"
+      ],
+      "example": [
+        "The sudden noise unnerved the speaker during the presentation.",
+        "突如其来的噪音让演讲者在台上慌了神。"
+      ],
+      "source": "OE/tem",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "rattle",
+      "ipa": "ˈrætəl",
+      "zh": "使慌乱，口语中强调突然失去镇定",
+      "en": "make someone nervous or confused",
+      "phrase": "rattle the markets",
+      "parts": [
+        [
+          "rattle",
+          "拟声·咔嗒作响"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reassure",
+        "使安心"
+      ],
+      "example": [
+        "A surprise resignation could rattle investors.",
+        "一次出人意料的辞职可能引发投资者不安。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "disquiet",
+      "ipa": "dɪsˈkwaɪət",
+      "zh": "使忧虑，通常是不易消散的隐忧",
+      "en": "cause unease or worry",
+      "phrase": "disquiet the public",
+      "parts": [
+        [
+          "dis",
+          "去除"
+        ],
+        [
+          "quiet",
+          "安静"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reassure",
+        "使安心"
+      ],
+      "example": [
+        "The discrepancies began to disquiet the auditors.",
+        "这些出入开始让审计人员担忧。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "disconcert",
+  "distinction": "disconcert 常指令人一时不知所措，unnerve 使人失去信心，rattle 是更口语的说法。"
+}

@@ -1,0 +1,170 @@
+{
+  "category": "学术",
+  "topic": "后果和影响",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "ramification",
+      "ipa": "ˌræməfəˈkeɪʃən",
+      "zh": "连带后果，强调如树枝般延伸的复杂影响",
+      "en": "a branching or complicated consequence",
+      "phrase": "legal ramifications",
+      "parts": [
+        [
+          "ram",
+          "枝条"
+        ],
+        [
+          "ific",
+          "使产生"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "cause",
+        "起因"
+      ],
+      "example": [
+        "The new policy had unexpected ramifications for small businesses.",
+        "这项新政策对小企业产生了意想不到的连锁影响。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "repercussion",
+      "ipa": "ˌripɝˈkəʃən",
+      "zh": "反响，多指随后出现的负面后果",
+      "en": "an indirect and often harmful consequence",
+      "phrase": "political repercussions",
+      "parts": [
+        [
+          "re",
+          "回"
+        ],
+        [
+          "per",
+          "穿透"
+        ],
+        [
+          "cuss",
+          "击打"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "cause",
+        "起因"
+      ],
+      "example": [
+        "The scandal had serious repercussions for his career.",
+        "这一丑闻对他的职业生涯产生了严重后果。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "aftermath",
+      "ipa": "ˈæftɝˌmæθ",
+      "zh": "余波，灾难之后的整体局面",
+      "en": "the period of consequences after a major event",
+      "phrase": "in the aftermath of a crisis",
+      "parts": [
+        [
+          "after",
+          "之后"
+        ],
+        [
+          "math",
+          "古英语·割草或再生草"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "lead-up",
+        "事前过程"
+      ],
+      "example": [
+        "The government struggled to deal with the aftermath of the earthquake.",
+        "政府艰难应对地震后的余波。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "fallout",
+      "ipa": "ˈfɔˌlaʊt",
+      "zh": "不良后果，常指丑闻或事件引发的麻烦",
+      "en": "unwelcome consequences of an event",
+      "phrase": "diplomatic fallout",
+      "parts": [
+        [
+          "fall",
+          "落下"
+        ],
+        [
+          "out",
+          "向外"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "cause",
+        "起因"
+      ],
+      "example": [
+        "The government struggled to contain the political fallout.",
+        "政府竭力控制事态带来的政治后果。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    },
+    {
+      "word": "spillover",
+      "ipa": "ˈspɪˌloʊvɝ",
+      "zh": "溢出效应，影响传到其他群体或市场",
+      "en": "an effect spreading beyond its original setting",
+      "phrase": "a cross-border spillover",
+      "parts": [
+        [
+          "spill",
+          "溢出"
+        ],
+        [
+          "over",
+          "越过"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "direct effect",
+        "直接影响"
+      ],
+      "example": [
+        "The study identifies a spillover from banking to housing.",
+        "研究发现了从银行业传至房地产市场的溢出效应。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "ramification",
+  "distinction": "ramification 强调牵连出的后果，repercussion 常带负面意味。spillover 指影响越过原来的对象或边界。"
+}

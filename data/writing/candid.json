@@ -1,0 +1,176 @@
+{
+  "category": "论述",
+  "topic": "态度坦率",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "candid",
+      "ipa": "ˈkændəd",
+      "zh": "坦诚，愿谈敏感事实",
+      "en": "frank about difficult matters",
+      "phrase": "a candid assessment",
+      "parts": [
+        [
+          "cand",
+          "明亮洁白"
+        ],
+        [
+          "id",
+          "形容词尾，表示处于某种状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "evasive",
+        "闪烁其词的"
+      ],
+      "example": [
+        "She gave a candid answer about her mistakes.",
+        "她坦率地回答了自己的错误。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "forthright",
+      "ipa": "ˈfɔrˈθraɪt",
+      "zh": "直截了当，不绕弯表态",
+      "en": "direct and outspoken",
+      "phrase": "a forthright answer",
+      "parts": [
+        [
+          "forth",
+          "向前"
+        ],
+        [
+          "right",
+          "直"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "evasive",
+        "闪烁其词的"
+      ],
+      "example": [
+        "She appreciated his forthright opinion during the meeting.",
+        "她在会议上很欣赏他直率的意见。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "outspoken",
+      "ipa": "ˈaʊtˈspoʊkən",
+      "zh": "直言不讳，敢公开发表争议意见",
+      "en": "openly expressing strong opinions",
+      "phrase": "an outspoken critic",
+      "parts": [
+        [
+          "out",
+          "公开"
+        ],
+        [
+          "spok",
+          "说话"
+        ],
+        [
+          "en",
+          "过去分词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reticent",
+        "不愿多言的"
+      ],
+      "example": [
+        "She is known for her outspoken criticism of social injustice.",
+        "她以对社会不公的直言批评而闻名。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "guileless",
+      "ipa": "ˈɡaɪlləs",
+      "zh": "单纯坦荡，不耍心机",
+      "en": "free from cunning or deceit",
+      "phrase": "a guileless smile",
+      "parts": [
+        [
+          "guile",
+          "诡计"
+        ],
+        [
+          "less",
+          "毫无…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "deceitful",
+        "狡诈的"
+      ],
+      "example": [
+        "His guileless smile immediately put everyone at ease.",
+        "他天真无邪的微笑立刻让每个人都放松下来。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "ingenuous",
+      "ipa": "ˌɪnˈdʒɛnjuəs",
+      "zh": "天真坦率，有时暗含轻信",
+      "en": "innocently frank and trusting",
+      "phrase": "an ingenuous admission",
+      "parts": [
+        [
+          "in",
+          "生于"
+        ],
+        [
+          "gen",
+          "出身"
+        ],
+        [
+          "uous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "disingenuous",
+        "不坦诚的"
+      ],
+      "example": [
+        "His ingenuous smile made it impossible to doubt his sincerity.",
+        "他天真无邪的笑容让人无法怀疑他的真诚。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "candid",
+  "distinction": "candid 说实话，forthright 直截了当，outspoken 公开表达强烈观点，guileless 着重没有心机。"
+}

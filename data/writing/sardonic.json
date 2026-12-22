@@ -1,0 +1,164 @@
+{
+  "category": "论述",
+  "topic": "嘲讽意味",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "sardonic",
+      "ipa": "sɑrˈdɑnɪk",
+      "zh": "冷嘲，常带愤世嫉俗的苦味",
+      "en": "mocking in a grimly amused way",
+      "phrase": "a sardonic smile",
+      "parts": [
+        [
+          "sardon",
+          "希腊语词干·冷笑"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "earnest",
+        "认真的"
+      ],
+      "example": [
+        "She gave a sardonic smile when he mentioned his \"brilliant\" plan.",
+        "当他提到自己“绝妙”的计划时，她露出了讥讽的笑容。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "sarcastic",
+      "ipa": "sɑrˈkæstɪk",
+      "zh": "挖苦，用反话伤人或取笑",
+      "en": "using irony to mock or hurt",
+      "phrase": "a sarcastic reply",
+      "parts": [
+        [
+          "sarc",
+          "肉"
+        ],
+        [
+          "as",
+          "撕咬或讥刺"
+        ],
+        [
+          "tic",
+          "形容词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "earnest",
+        "认真的"
+      ],
+      "example": [
+        "Her sarcastic remark made everyone uncomfortable.",
+        "她的讽刺言论让所有人都不自在。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "satirical",
+      "ipa": "səˈtɪrəkəl",
+      "zh": "讽刺，通过幽默揭露社会荒谬",
+      "en": "using humor to expose folly",
+      "phrase": "a satirical novel",
+      "parts": [
+        [
+          "satir",
+          "讽刺作品"
+        ],
+        [
+          "ical",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "earnest",
+        "认真的"
+      ],
+      "example": [
+        "The paper published a satirical portrait of city politics.",
+        "报纸刊登了一幅讽刺市政的群像。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "facetious",
+      "ipa": "fəˈsiʃəs",
+      "zh": "不当回事，在严肃场合开玩笑",
+      "en": "treating a serious issue with inappropriate humor",
+      "phrase": "a facetious remark",
+      "parts": [
+        [
+          "facet",
+          "机智"
+        ],
+        [
+          "ious",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "serious",
+        "严肃的"
+      ],
+      "example": [
+        "His facetious remarks during the meeting undermined the seriousness of the discussion.",
+        "他在会议中的戏谑言论削弱了讨论的严肃性。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "wry",
+      "ipa": "ˈraɪ",
+      "zh": "苦笑式幽默，常含自嘲和无奈",
+      "en": "dryly humorous about a difficulty",
+      "phrase": "a wry observation",
+      "parts": [
+        [
+          "wry",
+          "古义·扭转"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "earnest",
+        "认真的"
+      ],
+      "example": [
+        "She gave a wry smile when she heard the ironic compliment.",
+        "她听到那句讽刺的恭维时，露出一个苦笑。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "sardonic",
+  "distinction": "sarcastic 常用反话刺人，sardonic 带冷峻嘲弄，satirical 通过讽刺批评，wry 带无奈的幽默。"
+}

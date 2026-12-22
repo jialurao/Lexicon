@@ -1,0 +1,142 @@
+{
+  "category": "通识",
+  "topic": "胆怯畏缩",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "timorous",
+      "ipa": "ˈtɪmɝəs",
+      "zh": "胆小，缺少勇气采取行动",
+      "en": "showing fear or lack of confidence",
+      "phrase": "a timorous approach",
+      "parts": [
+        [
+          "timor",
+          "恐惧"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "intrepid",
+        "无畏的"
+      ],
+      "example": [
+        "She gave a timorous reply when questioned by the authority.",
+        "面对权威的质问，她给出了一个胆怯的回应。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "timid",
+      "ipa": "ˈtɪmɪd",
+      "zh": "羞怯或胆怯，通用于人和举动",
+      "en": "lacking confidence or courage",
+      "phrase": "a timid child",
+      "parts": [
+        [
+          "tim",
+          "害怕"
+        ],
+        [
+          "id",
+          "形容词尾，表示处于某种状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "bold",
+        "大胆的"
+      ],
+      "example": [
+        "The timid kitten hid under the sofa when guests arrived.",
+        "客人到来时，那只胆怯的小猫躲到了沙发底下。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "fainthearted",
+      "ipa": "ˈfeɪntˈhɑrtɪd",
+      "zh": "怯懦，遇困难容易退缩",
+      "en": "lacking courage when faced with difficulty",
+      "phrase": "a fainthearted attempt",
+      "parts": [
+        [
+          "faint",
+          "微弱"
+        ],
+        [
+          "heart",
+          "心或勇气"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "intrepid",
+        "无畏的"
+      ],
+      "example": [
+        "The fainthearted soldier hesitated before the battle.",
+        "那名胆怯的士兵在战前犹豫不决。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "pusillanimous",
+      "ipa": "pjusəˈlænəməs",
+      "zh": "懦弱，正式且有明显谴责意味",
+      "en": "contemptibly lacking courage",
+      "phrase": "a pusillanimous response",
+      "parts": [
+        [
+          "pusill",
+          "微小"
+        ],
+        [
+          "anim",
+          "心灵或勇气"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "courageous",
+        "勇敢的"
+      ],
+      "example": [
+        "His pusillanimous response to the crisis disappointed his supporters.",
+        "他对危机的怯懦反应让他的支持者们感到失望。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "timorous",
+  "distinction": "timid 是常用的胆小，timorous 更书面，fainthearted 指遇到困难就退缩，pusillanimous 谴责意味很强。"
+}

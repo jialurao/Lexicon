@@ -1,0 +1,144 @@
+{
+  "category": "政经",
+  "topic": "特权待遇",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "prerogative",
+      "ipa": "ˈpɝˈɑɡətɪv",
+      "zh": "专有权力，由职位或身份赋予",
+      "en": "a right reserved to a particular office or person",
+      "phrase": "a royal prerogative",
+      "parts": [
+        [
+          "pre",
+          "在先"
+        ],
+        [
+          "rog",
+          "询问或提议"
+        ],
+        [
+          "ative",
+          "源自首先受询的群体，引申为特权"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obligation",
+        "义务"
+      ],
+      "example": [
+        "Education is not a prerogative of the rich; it should be accessible to all.",
+        "教育并非富人的特权，而应人人享有。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "privilege",
+      "ipa": "ˈprɪvɪlədʒ",
+      "zh": "特权，少数人享有的便利或豁免",
+      "en": "a special advantage granted to some",
+      "phrase": "a legal privilege",
+      "parts": [
+        [
+          "priv",
+          "个人"
+        ],
+        [
+          "leg",
+          "法律"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obligation",
+        "义务"
+      ],
+      "example": [
+        "Education should be a right, not a privilege.",
+        "教育应是权利，而非特权。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "perquisite",
+      "ipa": "ˈpɝkwəzɪt",
+      "zh": "额外待遇，工作薪金以外的好处",
+      "en": "a benefit attached to a position",
+      "phrase": "a perquisite of office",
+      "parts": [
+        [
+          "per",
+          "彻底"
+        ],
+        [
+          "quis",
+          "寻求或获得"
+        ],
+        [
+          "ite",
+          "所得之物"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "job requirement",
+        "岗位要求"
+      ],
+      "example": [
+        "A company car is a perquisite of the job.",
+        "公司配车是这份工作的额外福利。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "entitlement",
+      "ipa": "ɛnˈtaɪtəlmənt",
+      "zh": "应得权益，按规则有权领取",
+      "en": "a benefit due under established rules",
+      "phrase": "a statutory entitlement",
+      "parts": [
+        [
+          "en",
+          "使"
+        ],
+        [
+          "title",
+          "权利依据"
+        ],
+        [
+          "ment",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "obligation",
+        "义务"
+      ],
+      "example": [
+        "The change does not affect your entitlement to paid leave.",
+        "这一变化不影响你享受带薪休假的权利。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "prerogative",
+  "distinction": "prerogative 强调某职位独有的决定权，perquisite 常指职位附带福利，entitlement 指依规定可主张的权利。"
+}

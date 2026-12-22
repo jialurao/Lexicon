@@ -1,0 +1,164 @@
+{
+  "category": "政经",
+  "topic": "延后执行",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "defer",
+      "ipa": "dɪˈfɝ",
+      "zh": "推迟到以后处理，常指付款或决定",
+      "en": "put off until a later time",
+      "phrase": "defer payment",
+      "parts": [
+        [
+          "de",
+          "离开"
+        ],
+        [
+          "fer",
+          "带去"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "expedite",
+        "加速"
+      ],
+      "example": [
+        "The committee decided to defer the vote until next month.",
+        "委员会决定将投票推迟到下个月。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "postpone",
+      "ipa": "poʊˈspoʊn",
+      "zh": "延期，把事件移到较晚日期",
+      "en": "reschedule for a later date",
+      "phrase": "postpone a vote",
+      "parts": [
+        [
+          "post",
+          "之后"
+        ],
+        [
+          "pone",
+          "放置"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "expedite",
+        "加速"
+      ],
+      "example": [
+        "The meeting was postponed due to the heavy snow.",
+        "会议因大雪被推迟。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "suspend",
+      "ipa": "səˈspɛnd",
+      "zh": "暂停已在进行的活动或已生效的规定",
+      "en": "temporarily stop an ongoing activity",
+      "phrase": "suspend trading",
+      "parts": [
+        [
+          "sus",
+          "在下"
+        ],
+        [
+          "pend",
+          "悬挂"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "resume",
+        "恢复"
+      ],
+      "example": [
+        "The construction project was suspended due to budget cuts.",
+        "该建设项目因预算削减被暂停。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "adjourn",
+      "ipa": "əˈdʒɝn",
+      "zh": "休会，会议或审理暂停至下次",
+      "en": "pause formal proceedings until later",
+      "phrase": "adjourn a hearing",
+      "parts": [
+        [
+          "ad",
+          "朝向、接近"
+        ],
+        [
+          "jour",
+          "法语·日"
+        ]
+      ],
+      "note": "从法语中约定日期的含义演变而来，常指暂时结束正式会议，改日再议。",
+      "contrast": [
+        "convene",
+        "召开"
+      ],
+      "example": [
+        "The committee decided to adjourn the meeting until next week.",
+        "委员会决定休会，下周继续。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "reprieve",
+      "ipa": "riˈpriv",
+      "zh": "缓刑或使暂免即将到来的不利结果",
+      "en": "grant temporary relief from a penalty",
+      "phrase": "reprieve a prisoner",
+      "parts": [
+        [
+          "re",
+          "回、向后"
+        ],
+        [
+          "prendre",
+          "法语动词，意为拿取"
+        ]
+      ],
+      "note": "一种词源解释将它与法语 reprendre 的分词 repris 联系起来。先把人押回拘所，原定的刑罚便暂不执行。",
+      "contrast": [
+        "carry out a sentence",
+        "执行判决"
+      ],
+      "example": [
+        "The governor agreed to reprieve the prisoner.",
+        "州长同意暂缓对犯人执行刑罚。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "defer",
+  "distinction": "defer 常指暂缓决定或付款，adjourn 是宣布休会，suspend 是暂停正在进行的活动，reprieve 可指暂缓执行刑罚。"
+}

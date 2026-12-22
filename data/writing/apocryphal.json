@@ -1,0 +1,153 @@
+{
+  "category": "论述",
+  "topic": "真伪存疑",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "apocryphal",
+      "ipa": "əˈpɑːkrəfəl",
+      "zh": "真伪可疑，常形容广为流传的故事",
+      "en": "widely circulated but of doubtful authenticity",
+      "phrase": "an apocryphal anecdote",
+      "parts": [
+        [
+          "apo",
+          "离开"
+        ],
+        [
+          "cryph",
+          "隐藏"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "希腊语 apokryphos（隐藏的），apo-（离开）+ kryptein（隐藏），后来用于真实性存疑的记载。",
+      "contrast": [
+        "authentic",
+        "真实的"
+      ],
+      "example": [
+        "The famous quotation appears to be apocryphal.",
+        "这句著名引语似乎缺乏可靠出处。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "verified",
+          "经验证的"
+        ]
+      ]
+    },
+    {
+      "word": "spurious",
+      "ipa": "ˈspjʊriəs",
+      "zh": "虚假的，统计中常指看似有联系却缺乏实质依据",
+      "en": "not genuine or not causally grounded",
+      "phrase": "a spurious correlation",
+      "parts": [
+        [
+          "spuri",
+          "非正统出身"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "拉丁语 spurius（非婚生的），引申为来源不真。",
+      "contrast": [
+        "genuine",
+        "真实的"
+      ],
+      "example": [
+        "A common trend may induce a spurious correlation.",
+        "共同趋势可能导致伪相关。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "valid",
+          "有效的"
+        ]
+      ]
+    },
+    {
+      "word": "dubious",
+      "ipa": "ˈdubiəs",
+      "zh": "可信度或正当性令人怀疑",
+      "en": "giving reason for doubt",
+      "phrase": "a dubious claim",
+      "parts": [
+        [
+          "dubi",
+          "犹疑"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "reliable",
+        "可靠的"
+      ],
+      "example": [
+        "The evidence supporting his claim is dubious at best.",
+        "支持他主张的证据充其量是可疑的。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "counterfeit",
+      "ipa": "ˈkaʊntɝˌfɪt",
+      "zh": "伪造以冒充真品，强调有意仿制",
+      "en": "made to pass for the real thing",
+      "phrase": "counterfeit currency",
+      "parts": [
+        [
+          "contre",
+          "法语·对应"
+        ],
+        [
+          "feit",
+          "法语·制作"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "authentic",
+        "真实的"
+      ],
+      "example": [
+        "The museum discovered the painting was a counterfeit.",
+        "博物馆发现这幅画是赝品。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "apocryphal",
+  "distinction": "apocryphal 常说故事出处不可靠，spurious 可指虚假相关，counterfeit 多指有意仿造的实物。"
+}

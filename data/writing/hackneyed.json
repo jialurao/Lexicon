@@ -1,0 +1,125 @@
+{
+  "category": "论述",
+  "topic": "老套陈腐",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "hackneyed",
+      "ipa": "ˈhæknid",
+      "zh": "用滥而乏味，常批评比喻和措辞",
+      "en": "worn out through overuse",
+      "phrase": "a hackneyed phrase",
+      "parts": [
+        [
+          "hackney",
+          "出租马匹"
+        ],
+        [
+          "ed",
+          "分词形式，表示所处状态或具有的特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "original",
+        "有新意的"
+      ],
+      "example": [
+        "The speech was full of hackneyed phrases and empty promises.",
+        "这篇演讲充满了陈词滥调和空洞的承诺。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "trite",
+      "ipa": "ˈtraɪt",
+      "zh": "老生常谈，毫无新见",
+      "en": "lacking freshness through repetition",
+      "phrase": "a trite observation",
+      "parts": [
+        [
+          "tritus",
+          "拉丁语分词，磨旧的"
+        ]
+      ],
+      "note": "来自拉丁语 terere，意为磨损。比喻一句话用的次数太多，已经失去新鲜感。",
+      "contrast": [
+        "original",
+        "有新意的"
+      ],
+      "example": [
+        "The speaker's argument was dismissed as a trite oversimplification of a complex issue.",
+        "演讲者的论点被认为是对复杂问题陈腐的过度简化，因而被驳回。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "stale",
+      "ipa": "ˈsteɪl",
+      "zh": "失去新鲜感，方法或笑话都可用",
+      "en": "no longer fresh or interesting",
+      "phrase": "a stale joke",
+      "parts": [
+        [
+          "stale",
+          "陈旧"
+        ]
+      ],
+      "note": "由食物不再新鲜引申为笑话和主意因反复出现而失去吸引力。",
+      "contrast": [
+        "fresh",
+        "新鲜的"
+      ],
+      "example": [
+        "The joke had gone stale by the third telling.",
+        "这个笑话讲到第三遍就没意思了。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "clichéd",
+      "ipa": "kliːˈʃeɪd",
+      "zh": "套用陈词或俗套情节",
+      "en": "full of overused expressions or devices",
+      "phrase": "a clichéd ending",
+      "parts": [
+        [
+          "cliché",
+          "法语·印版或套语"
+        ],
+        [
+          "d",
+          "形容词化"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "original",
+        "有新意的"
+      ],
+      "example": [
+        "The ending felt clichéd even to young readers.",
+        "连年轻读者都觉得这个结局落入俗套。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "hackneyed",
+  "distinction": "hackneyed 和 trite 都嫌说法用滥，stale 强调失去新鲜感，clichéd 常指情节或措辞落入俗套。"
+}

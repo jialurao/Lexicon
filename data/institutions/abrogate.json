@@ -1,0 +1,169 @@
+{
+  "category": "政经",
+  "topic": "撤销效力",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "abrogate",
+      "ipa": "ˈæbrəɡeɪt",
+      "zh": "正式废止条约、法律或义务，语体庄重",
+      "en": "formally put an end to a law or agreement",
+      "phrase": "abrogate a treaty",
+      "parts": [
+        [
+          "ab",
+          "离开或取消"
+        ],
+        [
+          "rog",
+          "提议立法"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "拉丁语 ab-（离开）+ rogare（询问、提议），在法律语境中引申为撤销。",
+      "contrast": [
+        "ratify",
+        "批准条约"
+      ],
+      "example": [
+        "The new administration sought to abrogate the treaty.",
+        "新政府试图废除该条约。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "repeal",
+      "ipa": "riˈpil",
+      "zh": "由立法机关废除已生效的法律",
+      "en": "remove a law through legislative action",
+      "phrase": "repeal a statute",
+      "parts": [
+        [
+          "re",
+          "回"
+        ],
+        [
+          "appeler",
+          "古法语·呼唤或召回"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "enact",
+        "颁布法律"
+      ],
+      "example": [
+        "The government decided to repeal the controversial tax law.",
+        "政府决定废除这项有争议的税法。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "rescind",
+      "ipa": "riˈsɪnd",
+      "zh": "撤回已作出的决定、合同或要约",
+      "en": "officially cancel an earlier decision or agreement",
+      "phrase": "rescind an offer",
+      "parts": [
+        [
+          "re",
+          "回"
+        ],
+        [
+          "scind",
+          "切断"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "confirm",
+        "确认决定"
+      ],
+      "example": [
+        "The employer agreed to rescind the dismissal.",
+        "雇主同意撤销解雇决定。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "annul",
+      "ipa": "ˈænəl",
+      "zh": "宣告法律行为无效，常涉及婚姻",
+      "en": "declare an act legally invalid",
+      "phrase": "annul a marriage",
+      "parts": [
+        [
+          "an",
+          "使成为"
+        ],
+        [
+          "null",
+          "无效"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "uphold",
+        "维持效力"
+      ],
+      "example": [
+        "The court decided to annul the contract due to fraud.",
+        "法院因欺诈行为裁定撤销该合同。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "revoke",
+      "ipa": "riˈvoʊk",
+      "zh": "收回先前授予的许可或资格",
+      "en": "withdraw permission or legal authority",
+      "phrase": "revoke a license",
+      "parts": [
+        [
+          "re",
+          "回"
+        ],
+        [
+          "voke",
+          "呼唤"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "grant",
+        "授予"
+      ],
+      "example": [
+        "The government decided to revoke his passport for security reasons.",
+        "出于安全考虑，政府决定吊销他的护照。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    }
+  ],
+  "id": "abrogate",
+  "distinction": "repeal 常用于废除法律，rescind 常接决定或要约，annul 使法律行为失效，revoke 常指收回许可。"
+}

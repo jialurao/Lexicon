@@ -1,0 +1,156 @@
+{
+  "category": "政经",
+  "topic": "严重挫败",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "debacle",
+      "ipa": "dəˈbɑkəl",
+      "zh": "惨败，计划突然崩溃且令人难堪",
+      "en": "a sudden humiliating failure",
+      "phrase": "an electoral debacle",
+      "parts": [
+        [
+          "dé",
+          "去除、解开"
+        ],
+        [
+          "bâcler",
+          "法语旧义为拦住、闩上"
+        ]
+      ],
+      "note": "法语 débâcle 曾指解冻时河冰崩裂。想象阻挡突然瓦解，便容易记住“一场溃败”。",
+      "contrast": [
+        "triumph",
+        "大获成功"
+      ],
+      "example": [
+        "The product launch was a complete debacle, with protests from consumers.",
+        "这次产品发布彻底失败，引发了消费者抗议。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "fiasco",
+      "ipa": "fiˈæskoʊ",
+      "zh": "彻底失败，常带荒唐可笑的意味",
+      "en": "a conspicuous and embarrassing failure",
+      "phrase": "a diplomatic fiasco",
+      "parts": [
+        [
+          "fiasco",
+          "意大利语·瓶子"
+        ]
+      ],
+      "note": "意大利语 fare fiasco 有演出失败之意。从“瓶子”到失败的确切故事缺乏定论。",
+      "contrast": [
+        "triumph",
+        "大获成功"
+      ],
+      "example": [
+        "The product launch turned into a complete fiasco due to technical glitches.",
+        "由于技术故障，产品发布会彻底搞砸了。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "calamity",
+      "ipa": "kəˈlæməti",
+      "zh": "灾祸，强调带来的深重苦难",
+      "en": "an event causing great distress",
+      "phrase": "a natural calamity",
+      "parts": [
+        [
+          "calamitas",
+          "拉丁语·灾祸"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "good fortune",
+        "好运"
+      ],
+      "example": [
+        "The earthquake was a calamity that destroyed the entire village.",
+        "这场地震是一场毁灭整个村庄的灾难。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "catastrophe",
+      "ipa": "kəˈtæstrəfi",
+      "zh": "灾难，突发且后果严重",
+      "en": "a sudden disastrous event",
+      "phrase": "an economic catastrophe",
+      "parts": [
+        [
+          "cata",
+          "向下"
+        ],
+        [
+          "strophe",
+          "转折"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "good fortune",
+        "幸运"
+      ],
+      "example": [
+        "The earthquake was a catastrophe that left thousands homeless.",
+        "这场地震是一场灾难，导致数千人无家可归。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "collapse",
+      "ipa": "kəˈlæps",
+      "zh": "崩溃，系统失去维持运转的能力",
+      "en": "a sudden breakdown of a system",
+      "phrase": "a market collapse",
+      "parts": [
+        [
+          "col",
+          "一起"
+        ],
+        [
+          "lapse",
+          "滑落"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "recovery",
+        "复苏"
+      ],
+      "example": [
+        "The collapse of demand left warehouses full.",
+        "需求骤降导致仓库里积满了货物。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "debacle",
+  "distinction": "debacle 常指一场惨败，fiasco 带有难堪或荒唐意味，catastrophe 强调损失极其严重。"
+}

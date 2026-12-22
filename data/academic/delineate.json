@@ -1,0 +1,151 @@
+{
+  "category": "学术",
+  "topic": "界定范围",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "delineate",
+      "ipa": "dɪˈlɪnieɪt",
+      "zh": "清楚勾画主要特征或适用范围",
+      "en": "describe or trace precisely",
+      "phrase": "delineate the scope",
+      "parts": [
+        [
+          "de",
+          "画出"
+        ],
+        [
+          "line",
+          "线"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "拉丁语 de-（描出）+ linea（线），与 line 同源，表示划线勾画。",
+      "contrast": [
+        "blur",
+        "使模糊"
+      ],
+      "example": [
+        "The paper delineates the conditions under which the result holds.",
+        "论文明确了结论成立的条件。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "obscure",
+          "使不清晰"
+        ]
+      ]
+    },
+    {
+      "word": "demarcate",
+      "ipa": "dɪˈmɑːrkeɪt",
+      "zh": "划界，指出一方在哪里结束、另一方在哪里开始",
+      "en": "mark a boundary between two things",
+      "phrase": "demarcate a border",
+      "parts": [
+        [
+          "de",
+          "划出"
+        ],
+        [
+          "marc",
+          "标记"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "经西班牙语 demarcar 传入。边界可以是地理上的线，也可以是职权或概念之间的界线。",
+      "contrast": [
+        "blur",
+        "使模糊"
+      ],
+      "example": [
+        "The regulation demarcates the responsibilities of the two agencies.",
+        "该法规明确划分了两个机构的责任。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "delimit",
+      "ipa": "diˈlɪmɪt",
+      "zh": "限定研究或权限可以覆盖到哪里",
+      "en": "fix the limits of something",
+      "phrase": "delimit a sample area",
+      "parts": [
+        [
+          "de",
+          "限定"
+        ],
+        [
+          "limit",
+          "边界"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "blur",
+        "使模糊"
+      ],
+      "example": [
+        "The treaty was used to delimit the maritime boundaries between the two countries.",
+        "该条约被用来划定两国之间的海上边界。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "circumscribe",
+      "ipa": "ˌsɝkəmsˈkraɪb",
+      "zh": "限制权力或行动空间，强调不能越界",
+      "en": "restrict something within defined limits",
+      "phrase": "circumscribe executive power",
+      "parts": [
+        [
+          "circum",
+          "四周"
+        ],
+        [
+          "scribe",
+          "书写或画线"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "expand",
+        "扩大"
+      ],
+      "example": [
+        "The law circumscribes the power of the government.",
+        "法律限制了政府的权力。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "delineate",
+  "distinction": "delineate 可以描绘特征，demarcate 着重划出分界线。circumscribe 常表达权力或自由受到限制。"
+}

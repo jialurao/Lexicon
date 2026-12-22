@@ -1,0 +1,177 @@
+{
+  "category": "学术",
+  "topic": "多余不必要",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "superfluous",
+      "ipa": "ˈsupɝflˌwəs",
+      "zh": "多余，去掉也不影响作用",
+      "en": "beyond what is required",
+      "phrase": "superfluous detail",
+      "parts": [
+        [
+          "super",
+          "超过"
+        ],
+        [
+          "flu",
+          "流动"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "拉丁语 fluere 是流动。想象水流过了容器上沿，于是多出超过所需的部分。",
+      "contrast": [
+        "essential",
+        "必要的"
+      ],
+      "example": [
+        "The report was filled with superfluous details that obscured the main points.",
+        "报告中充斥着掩盖重点的多余细节。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "redundant",
+      "ipa": "rɪˈdəndənt",
+      "zh": "冗余，已有别的部分承担相同作用",
+      "en": "unnecessary because already supplied",
+      "phrase": "a redundant clause",
+      "parts": [
+        [
+          "red",
+          "回"
+        ],
+        [
+          "und",
+          "波浪"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "essential",
+        "必要的"
+      ],
+      "example": [
+        "The report was full of redundant information.",
+        "这份报告充斥着冗余信息。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "gratuitous",
+      "ipa": "ɡrəˈtuətəs",
+      "zh": "无端或无必要，常批评冒犯性内容",
+      "en": "uncalled for or lacking justification",
+      "phrase": "a gratuitous insult",
+      "parts": [
+        [
+          "gratuit",
+          "无偿的、无缘由的"
+        ],
+        [
+          "ous",
+          "表示“具有这种特性的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "justified",
+        "有正当理由的"
+      ],
+      "example": [
+        "The film was criticized for its gratuitous use of special effects.",
+        "这部电影因滥用特效而受到批评。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "extraneous",
+      "ipa": "ɛkˈstreɪniəs",
+      "zh": "无关，来自主题范围之外",
+      "en": "unrelated to the matter at hand",
+      "phrase": "extraneous information",
+      "parts": [
+        [
+          "extra",
+          "在外"
+        ],
+        [
+          "aneous",
+          "来自…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "relevant",
+        "相关的"
+      ],
+      "example": [
+        "The report contained extraneous details that distracted from the main argument.",
+        "报告中夹杂了与核心论点无关的细节，分散了注意力。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "dispensable",
+      "ipa": "dɪˈspɛnsəbəl",
+      "zh": "可有可无，可以省去或舍弃",
+      "en": "able to be done without",
+      "phrase": "a dispensable step",
+      "parts": [
+        [
+          "dis",
+          "分开"
+        ],
+        [
+          "pens",
+          "称量或分配"
+        ],
+        [
+          "able",
+          "表示“能够…的”或“可被…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "indispensable",
+        "不可或缺的"
+      ],
+      "example": [
+        "Many considered these formalities dispensable in the crisis.",
+        "许多人认为这些礼节在危机中是可有可无的。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "superfluous",
+  "distinction": "superfluous 是超出需要，redundant 常因重复而多余，extraneous 是与问题无关，dispensable 是少了也行。"
+}

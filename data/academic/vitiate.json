@@ -1,0 +1,143 @@
+{
+  "category": "学术",
+  "topic": "损害效力",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "vitiate",
+      "ipa": "ˈvɪʃieɪt",
+      "zh": "损害有效性，常使结论或程序失效",
+      "en": "impair the soundness or validity of something",
+      "phrase": "vitiate an inference",
+      "parts": [
+        [
+          "viti",
+          "缺陷"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "拉丁语 vitiare（使有缺陷），来自 vitium（缺陷、过错）。",
+      "contrast": [
+        "strengthen",
+        "加强"
+      ],
+      "example": [
+        "Omitted variables may vitiate the causal interpretation.",
+        "遗漏变量可能使因果解释失去有效性。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "validate",
+          "使有效"
+        ]
+      ]
+    },
+    {
+      "word": "invalidate",
+      "ipa": "ˌɪnˈvælɪˌdeɪt",
+      "zh": "使无效，明确否定原结论或资格",
+      "en": "show or make something invalid",
+      "phrase": "invalidate a result",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "valid",
+          "有效"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "validate",
+        "确认有效"
+      ],
+      "example": [
+        "The court ruling could invalidate the entire contract.",
+        "法庭裁决可能使整份合同失效。"
+      ],
+      "source": "OE/tem",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "undermine",
+      "ipa": "ˈəndɝˌmaɪn",
+      "zh": "逐渐动摇根基，常搭配信任或权威",
+      "en": "weaken gradually or indirectly",
+      "phrase": "undermine confidence",
+      "parts": [
+        [
+          "under",
+          "在下"
+        ],
+        [
+          "mine",
+          "挖掘"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "bolster",
+        "加强支持"
+      ],
+      "example": [
+        "Constant criticism can undermine a person's confidence.",
+        "持续的批评会削弱一个人的自信心。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "compromise",
+      "ipa": "ˈkɑmprəˌmaɪz",
+      "zh": "损害完整性或独立性，使标准打折扣",
+      "en": "put integrity or effectiveness at risk",
+      "phrase": "compromise data quality",
+      "parts": [
+        [
+          "com",
+          "共同"
+        ],
+        [
+          "promiss",
+          "承诺"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "safeguard",
+        "维护"
+      ],
+      "example": [
+        "Selective reporting can compromise the study's integrity.",
+        "选择性报告可能损害研究的完整性。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "vitiate",
+  "distinction": "vitiate 多用于根本缺陷损害效力，invalidate 明确宣告不再有效，undermine 常表示逐渐削弱。"
+}

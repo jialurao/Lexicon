@@ -1,0 +1,163 @@
+{
+  "category": "政经",
+  "topic": "公道正直",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "probity",
+      "ipa": "ˈproʊbəti",
+      "zh": "正直，正式赞许公共或财务操守",
+      "en": "strong honesty and moral principles",
+      "phrase": "financial probity",
+      "parts": [
+        [
+          "prob",
+          "正直或良好"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "corruption",
+        "腐败"
+      ],
+      "example": [
+        "The judge's probity was never questioned throughout his career.",
+        "这位法官的正直在其职业生涯中从未受到质疑。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "integrity",
+      "ipa": "ˌɪnˈtɛɡrəti",
+      "zh": "操守，即使受压仍遵循原则",
+      "en": "consistency in following moral principles",
+      "phrase": "academic integrity",
+      "parts": [
+        [
+          "integr",
+          "完整"
+        ],
+        [
+          "ity",
+          "表示性质或状态，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dishonesty",
+        "不诚实"
+      ],
+      "example": [
+        "She refused to compromise her integrity even under pressure.",
+        "她在压力下仍拒绝违背自己的正直原则。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "rectitude",
+      "ipa": "ˈrɛktɪˌtud",
+      "zh": "正直，突出行为符合道德准则",
+      "en": "morally correct conduct",
+      "phrase": "moral rectitude",
+      "parts": [
+        [
+          "rect",
+          "正直"
+        ],
+        [
+          "itude",
+          "性质"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dishonesty",
+        "不诚实"
+      ],
+      "example": [
+        "His rectitude in business dealings earned him widespread respect.",
+        "他在商业交易中的正直赢得了广泛尊重。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "candor",
+      "ipa": "ˈkændɝ",
+      "zh": "坦率，直言自己真实所想",
+      "en": "openness and honesty in expression",
+      "phrase": "speak with candor",
+      "parts": [
+        [
+          "cand",
+          "明亮或洁白"
+        ],
+        [
+          "or",
+          "性质"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "evasiveness",
+        "闪烁其词"
+      ],
+      "example": [
+        "Her candor about the challenges impressed the interviewers.",
+        "她坦率地谈论挑战，给面试官留下深刻印象。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "good faith",
+      "ipa": "ˌɡʊd ˈfeɪθ",
+      "zh": "善意诚信，强调合作中无欺诈意图",
+      "en": "honest intention in a transaction",
+      "phrase": "act in good faith",
+      "parts": [
+        [
+          "good",
+          "良好"
+        ],
+        [
+          "faith",
+          "信义"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "bad faith",
+        "恶意、不诚信"
+      ],
+      "example": [
+        "Both parties negotiated in good faith.",
+        "双方本着诚意进行谈判。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "probity",
+  "distinction": "probity 多用于公职操守，integrity 强调原则一致，candor 是坦诚直言，good faith 常说履约时的善意。"
+}

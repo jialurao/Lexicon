@@ -1,0 +1,177 @@
+{
+  "category": "论述",
+  "topic": "夸大修饰",
+  "pos": "v.",
+  "words": [
+    {
+      "word": "exaggerate",
+      "ipa": "ɪɡˈzædʒɝˌeɪt",
+      "zh": "夸张，把程度说得高于事实",
+      "en": "represent as greater than is true",
+      "phrase": "exaggerate a risk",
+      "parts": [
+        [
+          "ex",
+          "向上"
+        ],
+        [
+          "agger",
+          "土堆"
+        ],
+        [
+          "ate",
+          "动词尾，表示实行或使成为"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "understate",
+        "轻描淡写"
+      ],
+      "example": [
+        "Don't exaggerate the difficulties; they're manageable.",
+        "别夸大困难，它们是可以解决的。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "overstate",
+      "ipa": "ˈoʊvɝˌsteɪt",
+      "zh": "言过其实，常批评论文结论超出证据",
+      "en": "state too strongly",
+      "phrase": "overstate the case",
+      "parts": [
+        [
+          "over",
+          "过度"
+        ],
+        [
+          "state",
+          "陈述"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "understate",
+        "轻描淡写"
+      ],
+      "example": [
+        "Politicians often overstate their achievements to gain public support.",
+        "政客常夸大成就以获取公众支持。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "embellish",
+      "ipa": "ɪmˈbɛlɪʃ",
+      "zh": "添油加醋，加入吸引人的细节",
+      "en": "add colorful, sometimes invented details",
+      "phrase": "embellish a story",
+      "parts": [
+        [
+          "em",
+          "使"
+        ],
+        [
+          "bell",
+          "美"
+        ],
+        [
+          "ish",
+          "动词尾"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "understate",
+        "轻描淡写"
+      ],
+      "example": [
+        "He liked to embellish stories about his youth.",
+        "他喜欢给自己年轻时的故事添油加醋。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "inflate",
+      "ipa": "ɪnˈfleɪt",
+      "zh": "抬高，使数字或评价虚高",
+      "en": "increase beyond a justified level",
+      "phrase": "inflate an estimate",
+      "parts": [
+        [
+          "in",
+          "向内"
+        ],
+        [
+          "flate",
+          "吹气"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "deflate",
+        "使缩减"
+      ],
+      "example": [
+        "Double counting can inflate the estimate.",
+        "重复计算可能导致估计值虚高。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "aggrandize",
+      "ipa": "əˈɡrænˌdaɪz",
+      "zh": "扩大权势或声望，常含自我抬高",
+      "en": "increase power, status, or importance",
+      "phrase": "aggrandize oneself",
+      "parts": [
+        [
+          "ag",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "grand",
+          "大"
+        ],
+        [
+          "ize",
+          "表示“使成为”或“进行某一动作”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "diminish",
+        "削弱地位"
+      ],
+      "example": [
+        "The king sought to aggrandize his territory through military conquest.",
+        "国王试图通过军事征服来扩大他的领土。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "exaggerate",
+  "distinction": "overstate 常批评结论说得太满，embellish 指添油加醋，inflate 常说夸大数字，aggrandize 常涉及抬高地位。"
+}

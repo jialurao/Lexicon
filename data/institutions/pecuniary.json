@@ -1,0 +1,167 @@
+{
+  "category": "政经",
+  "topic": "与钱财相关",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "pecuniary",
+      "ipa": "pɪˈkjuːnieri",
+      "zh": "金钱上的，常修饰可用金额衡量的损益",
+      "en": "relating specifically to money",
+      "phrase": "pecuniary loss",
+      "parts": [
+        [
+          "pecuni",
+          "金钱"
+        ],
+        [
+          "ary",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "拉丁语 pecunia 表示金钱，与 pecus（牲畜）有词源联系。pecuniary loss 直接指金钱上的损失。",
+      "contrast": [
+        "nonpecuniary",
+        "非金钱的"
+      ],
+      "example": [
+        "A pecuniary incentive is not always sufficient to change behavior.",
+        "金钱激励并不总能改变行为。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "additional": [
+        [
+          "money-related",
+          "直白通俗，指与金钱有关，不限于直接的金钱利益",
+          "money-related disputes"
+        ]
+      ],
+      "extraContrasts": [
+        [
+          "nonmonetary",
+          "非货币的"
+        ]
+      ]
+    },
+    {
+      "word": "monetary",
+      "ipa": "ˈmɑnəˌtɛri",
+      "zh": "货币的，涉及货币供应、政策或金额",
+      "en": "relating to money or currency",
+      "phrase": "monetary policy",
+      "parts": [
+        [
+          "monet",
+          "钱币"
+        ],
+        [
+          "ary",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "nonmonetary",
+        "非货币的"
+      ],
+      "example": [
+        "The government introduced new monetary policies to stabilize the economy.",
+        "政府推出新货币政策以稳定经济。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "additional": [
+        [
+          "cash",
+          "强调直接给付现金，与实物给付相对",
+          "a cash payment"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "fiscal",
+      "ipa": "ˈfɪskəl",
+      "zh": "财政的，强调政府收支与税收",
+      "en": "relating to public revenue and spending",
+      "phrase": "fiscal stimulus",
+      "parts": [
+        [
+          "fisc",
+          "国库"
+        ],
+        [
+          "al",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "拉丁语 fiscus 原指钱篮，后指国库。fiscal policy 常围绕税收和公共支出，monetary policy 则常围绕货币与利率。",
+      "contrast": [
+        "monetary",
+        "货币政策方面的"
+      ],
+      "example": [
+        "The government announced new fiscal policies to boost the economy.",
+        "政府宣布了新财政政策以提振经济。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "additional": [
+        [
+          "budgetary",
+          "特指预算编制与分配，范围比财政政策窄",
+          "budgetary constraints"
+        ]
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "financial",
+      "ipa": "ˌfaɪˈnænʃəl",
+      "zh": "财务或金融的，覆盖资产、债务和融资",
+      "en": "concerning the management of money",
+      "phrase": "financial distress",
+      "parts": [
+        [
+          "finance",
+          "金融"
+        ],
+        [
+          "ial",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "nonfinancial",
+        "非财务的"
+      ],
+      "example": [
+        "The company is facing financial difficulties due to the economic downturn.",
+        "该公司因经济衰退面临财务困难。"
+      ],
+      "source": "OE/cet6",
+      "tags": [],
+      "additional": [
+        [
+          "economic",
+          "范围包含资源配置、就业与生产，超出资金本身",
+          "economic activity"
+        ]
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "pecuniary",
+  "distinction": "pecuniary 常修饰可折成钱的损失或利益。央行调利率用 monetary，政府调税收与支出用 fiscal，金融体系用 financial。"
+}

@@ -1,0 +1,169 @@
+{
+  "category": "通识",
+  "topic": "生动迷人",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "vivid",
+      "ipa": "ˈvɪvəd",
+      "zh": "鲜明，细节使画面如在眼前",
+      "en": "producing a clear and powerful image",
+      "phrase": "a vivid account",
+      "parts": [
+        [
+          "viv",
+          "活"
+        ],
+        [
+          "id",
+          "形容词尾，表示处于某种状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "faint",
+        "模糊的"
+      ],
+      "example": [
+        "She gave a vivid description of her journey through the rainforest.",
+        "她生动地描述了穿越雨林的旅程。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "vibrant",
+      "ipa": "ˈvaɪbrənt",
+      "zh": "充满活力，常写城市、色彩或文化",
+      "en": "full of energy or rich color",
+      "phrase": "a vibrant community",
+      "parts": [
+        [
+          "vibr",
+          "振动"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "lifeless",
+        "无生气的"
+      ],
+      "example": [
+        "The vibrant colors of the sunset filled the sky.",
+        "夕阳的鲜艳色彩布满了天空。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "scintillating",
+      "ipa": "ˈsɪntɪleɪtɪŋ",
+      "zh": "妙趣横生，言谈中机智闪现",
+      "en": "brilliantly lively and witty",
+      "phrase": "scintillating conversation",
+      "parts": [
+        [
+          "scintill",
+          "火花或闪耀"
+        ],
+        [
+          "ate",
+          "使呈现动作"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dull",
+        "沉闷的"
+      ],
+      "example": [
+        "Dinner turned into a scintillating conversation about art.",
+        "晚餐演变成了一场妙趣横生的艺术畅谈。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "riveting",
+      "ipa": "ˈrɪvətɪŋ",
+      "zh": "扣人心弦，牢牢吸住注意力",
+      "en": "holding attention completely",
+      "phrase": "a riveting narrative",
+      "parts": [
+        [
+          "rivet",
+          "铆钉"
+        ],
+        [
+          "ing",
+          "分词形式，表示作用或持续状态"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "dull",
+        "沉闷的"
+      ],
+      "example": [
+        "The documentary was so riveting that I forgot to check my phone.",
+        "这部纪录片如此引人入胜，我甚至忘了看手机。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "poignant",
+      "ipa": "ˈpɔɪnjənt",
+      "zh": "深切动人，多带伤感",
+      "en": "deeply moving, often with sadness",
+      "phrase": "a poignant reminder",
+      "parts": [
+        [
+          "poign",
+          "刺痛"
+        ],
+        [
+          "ant",
+          "表示“正在…的”或“具有这种倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "unmoving",
+        "不动人的"
+      ],
+      "example": [
+        "The empty chair was a poignant reminder of her absence.",
+        "那把空椅子让人想起她不在了，令人心酸。"
+      ],
+      "source": "Lexicon",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "vivid",
+  "distinction": "vivid 画面清晰，vibrant 色彩明快或充满生气，riveting 牢牢吸引注意，poignant 令人心酸动容。"
+}

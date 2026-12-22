@@ -1,0 +1,167 @@
+{
+  "category": "学术",
+  "topic": "无效徒劳",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "futile",
+      "ipa": "ˈfjutəl",
+      "zh": "徒劳，付出努力也难有结果",
+      "en": "incapable of producing a useful result",
+      "phrase": "a futile attempt",
+      "parts": [
+        [
+          "futilis",
+          "拉丁语，易漏的、无用的"
+        ]
+      ],
+      "note": "可以想象一个漏水的容器，怎么添水都留不住。常用句式是 it is futile to do something。",
+      "contrast": [
+        "effective",
+        "奏效的"
+      ],
+      "example": [
+        "All his attempts to change her mind were futile.",
+        "他试图改变她想法的努力全是徒劳。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "fruitless",
+      "ipa": "ˈfrutləs",
+      "zh": "无果，侧重努力结束仍无收获",
+      "en": "yielding no worthwhile result",
+      "phrase": "a fruitless search",
+      "parts": [
+        [
+          "fruit",
+          "成果"
+        ],
+        [
+          "less",
+          "没有…的"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "fruitful",
+        "有成果的"
+      ],
+      "example": [
+        "The search for a signed copy proved fruitless.",
+        "寻找签字副本的努力毫无结果。"
+      ],
+      "source": "Lexicon",
+      "tags": [],
+      "kind": "opposite"
+    },
+    {
+      "word": "ineffectual",
+      "ipa": "ˌɪnəˈfɛktʃuəl",
+      "zh": "软弱无效，往往指人或措施缺乏力量",
+      "en": "too weak to achieve an aim",
+      "phrase": "an ineffectual leader",
+      "parts": [
+        [
+          "in",
+          "否定"
+        ],
+        [
+          "effect",
+          "效果"
+        ],
+        [
+          "ual",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "effective",
+        "奏效的"
+      ],
+      "example": [
+        "His ineffectual attempts to fix the leak only made it worse.",
+        "他试图修补漏水的徒劳努力反而让情况更糟。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "abortive",
+      "ipa": "əˈbɔrtɪv",
+      "zh": "夭折，中途失败未能完成",
+      "en": "failing before completion",
+      "phrase": "an abortive coup",
+      "parts": [
+        [
+          "abort",
+          "中途终止"
+        ],
+        [
+          "ive",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "successful",
+        "成功的"
+      ],
+      "example": [
+        "The rebel forces made an abortive attempt to overthrow the government.",
+        "叛军进行了一次推翻政府的失败尝试。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "counterproductive",
+      "ipa": "ˈkaʊntɝprəˌdəktɪv",
+      "zh": "适得其反，实际效果背离目标",
+      "en": "working against the intended result",
+      "phrase": "a counterproductive strategy",
+      "parts": [
+        [
+          "counter",
+          "反向"
+        ],
+        [
+          "product",
+          "产出"
+        ],
+        [
+          "ive",
+          "表示“具有某种性质或倾向的”"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "productive",
+        "富有成效的"
+      ],
+      "example": [
+        "Strict punishments can be counterproductive in education.",
+        "过度惩罚在教育中可能适得其反。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "futile",
+  "distinction": "ineffectual 表示手段不起作用，abortive 表示尝试未能完成，counterproductive 更进一步，结果适得其反。"
+}

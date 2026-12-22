@@ -1,0 +1,163 @@
+{
+  "category": "通识",
+  "topic": "惊恐不安",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "trepidation",
+      "ipa": "ˌtrɛpɪˈdeɪʃən",
+      "zh": "忐忑，面对将做之事感到害怕",
+      "en": "fear about an approaching event",
+      "phrase": "with some trepidation",
+      "parts": [
+        [
+          "trepid",
+          "发抖"
+        ],
+        [
+          "ation",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "composure",
+        "镇定"
+      ],
+      "example": [
+        "She felt a surge of trepidation before stepping onto the stage.",
+        "登台前，她感到一阵恐慌。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "apprehension",
+      "ipa": "ˌæprɪˈhɛnʃən",
+      "zh": "忧虑，预感某事可能出错",
+      "en": "anxiety about a future possibility",
+      "phrase": "growing apprehension",
+      "parts": [
+        [
+          "ap",
+          "ad- 的同化形式，表示朝向或加强"
+        ],
+        [
+          "prehens",
+          "抓住"
+        ],
+        [
+          "ion",
+          "表示动作、过程或结果，构成名词"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "composure",
+        "镇定"
+      ],
+      "example": [
+        "She felt a growing apprehension about the upcoming exam.",
+        "她对即将到来的考试感到越来越忧虑。"
+      ],
+      "source": "OE/tem",
+      "tags": [
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "misgiving",
+      "ipa": "mɪsˈɡɪvɪŋ",
+      "zh": "疑虑，对计划是否明智缺乏信心",
+      "en": "a doubt about the wisdom of a course",
+      "phrase": "have misgivings about a plan",
+      "parts": [
+        [
+          "mis",
+          "不好、不妥"
+        ],
+        [
+          "give",
+          "这里保留“暗示”的旧义"
+        ],
+        [
+          "ing",
+          "把动作或感受变成名词"
+        ]
+      ],
+      "note": "misgive 的旧用法可说内心暗示事情或有不妥。今天更常见复数 have misgivings about。",
+      "contrast": [
+        "confidence",
+        "信心"
+      ],
+      "example": [
+        "She agreed to the plan despite some misgivings.",
+        "尽管有些疑虑，她还是同意了该计划。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "qualm",
+      "ipa": "kwɑːm",
+      "zh": "不安，尤其是良心或道德上的顾虑",
+      "en": "an uneasy doubt about what is right",
+      "phrase": "moral qualms",
+      "parts": [
+        [
+          "qualm",
+          "词义曾指身体不适"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "clear conscience",
+        "问心无愧"
+      ],
+      "example": [
+        "She had no qualms about reporting the fraud to the authorities.",
+        "她毫不犹豫地向当局举报了欺诈行为。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "dread",
+      "ipa": "ˈdrɛd",
+      "zh": "恐惧，想到未来之事便深感害怕",
+      "en": "intense fear of something anticipated",
+      "phrase": "a sense of dread",
+      "parts": [
+        [
+          "dread",
+          "古英语·惧怕"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "eager anticipation",
+        "热切期待"
+      ],
+      "example": [
+        "She lives in constant dread of losing her job.",
+        "她始终生活在失去工作的恐惧中。"
+      ],
+      "source": "OE/toefl",
+      "tags": [],
+      "kind": "context"
+    }
+  ],
+  "id": "trepidation",
+  "distinction": "trepidation 是面对未知时的忐忑，misgiving 是对决定有疑虑，qualm 常涉及良心，dread 更强烈。"
+}

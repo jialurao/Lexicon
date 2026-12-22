@@ -1,0 +1,162 @@
+{
+  "category": "学术",
+  "topic": "难题困境",
+  "pos": "n.",
+  "words": [
+    {
+      "word": "dilemma",
+      "ipa": "dɪˈlɛmə",
+      "zh": "两难，几个选择各有代价",
+      "en": "a choice between difficult alternatives",
+      "phrase": "a moral dilemma",
+      "parts": [
+        [
+          "di",
+          "二、双"
+        ],
+        [
+          "lemma",
+          "希腊语，命题或前提"
+        ]
+      ],
+      "note": "早期逻辑用语涉及两个备选命题。现在常形容两种方案各有代价的处境。",
+      "contrast": [
+        "solution",
+        "解决方案"
+      ],
+      "example": [
+        "She faced the dilemma of choosing between career and family.",
+        "她面临事业与家庭之间的两难抉择。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "quandary",
+      "ipa": "ˈkwɑndɝi",
+      "zh": "困窘，强调当事人不知如何决定",
+      "en": "uncertainty about what to do",
+      "phrase": "in a quandary",
+      "parts": [
+        [
+          "quandary",
+          "来源未定·困惑"
+        ]
+      ],
+      "note": "更早的来源尚无定论，固定搭配 in a quandary over sth. 指面对某件事拿不定主意。",
+      "contrast": [
+        "certainty",
+        "确定"
+      ],
+      "example": [
+        "She found herself in a quandary over whether to accept the job offer.",
+        "她陷入是否接受工作邀请的两难境地。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "conundrum",
+      "ipa": "kəˈnəndrəm",
+      "zh": "难题，复杂得如同谜语",
+      "en": "a particularly puzzling problem",
+      "phrase": "a policy conundrum",
+      "parts": [
+        [
+          "conundrum",
+          "来源未定·谜题"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "solution",
+        "解决方案"
+      ],
+      "example": [
+        "The origin of this word remains a conundrum for linguists.",
+        "这个词的起源对语言学家来说仍是个谜。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "predicament",
+      "ipa": "priˈdɪkəmənt",
+      "zh": "困境，处境尴尬或难以脱身",
+      "en": "a difficult or awkward situation",
+      "phrase": "a financial predicament",
+      "parts": [
+        [
+          "pre",
+          "在前"
+        ],
+        [
+          "dic",
+          "说出或判定"
+        ],
+        [
+          "ament",
+          "结果"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "way out",
+        "脱困办法"
+      ],
+      "example": [
+        "The company faced a financial predicament after the market crash.",
+        "公司在市场崩盘后陷入财务困境。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    },
+    {
+      "word": "impasse",
+      "ipa": "ˈɪmˌpæs",
+      "zh": "僵局，谈判或行动无法再进展",
+      "en": "a situation in which progress is blocked",
+      "phrase": "reach an impasse",
+      "parts": [
+        [
+          "im",
+          "无法"
+        ],
+        [
+          "passe",
+          "法语·通道"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "breakthrough",
+        "突破"
+      ],
+      "example": [
+        "The negotiations reached an impasse over funding issues.",
+        "谈判因资金问题陷入僵局。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "context"
+    }
+  ],
+  "id": "dilemma",
+  "distinction": "两个选项各有代价是 dilemma，难以作决定是 quandary，各方谈不下去是 impasse。"
+}

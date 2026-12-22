@@ -1,0 +1,169 @@
+{
+  "category": "论述",
+  "topic": "表达简短",
+  "pos": "adj.",
+  "words": [
+    {
+      "word": "laconic",
+      "ipa": "ləˈkɑːnɪk",
+      "zh": "简短，寥寥数语且神态克制",
+      "en": "deliberately economical with words",
+      "phrase": "a laconic reply",
+      "parts": [
+        [
+          "Lacon",
+          "拉科尼亚人"
+        ],
+        [
+          "ic",
+          "表示“属于或涉及…的”"
+        ]
+      ],
+      "note": "来自 Laconia（拉科尼亚，斯巴达所在地区），斯巴达人以寡言闻名。",
+      "contrast": [
+        "loquacious",
+        "多话的"
+      ],
+      "example": [
+        "His laconic reply left little room for further discussion.",
+        "他言简意赅的回复几乎没留出继续讨论的空间。"
+      ],
+      "source": "Lexicon 1",
+      "tags": [
+        "GRE8000",
+        "Magoosh",
+        "原版"
+      ],
+      "kind": "opposite",
+      "extraContrasts": [
+        [
+          "verbose",
+          "冗长的"
+        ]
+      ]
+    },
+    {
+      "word": "terse",
+      "ipa": "ˈtɝs",
+      "zh": "简短生硬，可能使人感到不悦",
+      "en": "brief to the point of abruptness",
+      "phrase": "a terse email",
+      "parts": [
+        [
+          "tersus",
+          "拉丁语分词，擦净的、打磨过的"
+        ]
+      ],
+      "note": "可以想象删净多余的话。形容回信时有时暗示短得过于生硬。",
+      "contrast": [
+        "wordy",
+        "啰嗦的"
+      ],
+      "example": [
+        "His reply was terse but perfectly clear.",
+        "他的回复简短却非常清晰。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "succinct",
+      "ipa": "səkˈsɪŋkt",
+      "zh": "简明扼要，短而信息完整",
+      "en": "brief and clearly expressed",
+      "phrase": "a succinct summary",
+      "parts": [
+        [
+          "suc",
+          "在下"
+        ],
+        [
+          "cinct",
+          "束紧"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "verbose",
+        "啰嗦的"
+      ],
+      "example": [
+        "His instructions were succinct and clear, leaving no room for misunderstanding.",
+        "他的指示简洁明了，没有留下任何误解的空间。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "pithy",
+      "ipa": "ˈpɪθi",
+      "zh": "精辟，短句中见力量和智慧",
+      "en": "brief but full of meaning",
+      "phrase": "a pithy maxim",
+      "parts": [
+        [
+          "pith",
+          "核心或精髓"
+        ],
+        [
+          "y",
+          "表示具有某种特征"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "verbose",
+        "啰嗦的"
+      ],
+      "example": [
+        "The professor is known for his pithy and insightful comments.",
+        "这位教授以他精辟而富有洞见的评论而闻名。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000",
+        "Magoosh"
+      ],
+      "kind": "opposite"
+    },
+    {
+      "word": "concise",
+      "ipa": "kənˈsaɪs",
+      "zh": "简洁，删去一切不必要的部分",
+      "en": "expressed without unnecessary words",
+      "phrase": "a concise description",
+      "parts": [
+        [
+          "con",
+          "加强"
+        ],
+        [
+          "cise",
+          "切除"
+        ]
+      ],
+      "note": "",
+      "contrast": [
+        "verbose",
+        "啰嗦的"
+      ],
+      "example": [
+        "Her report was concise and to the point.",
+        "她的报告简洁扼要。"
+      ],
+      "source": "OE/gre",
+      "tags": [
+        "GRE8000"
+      ],
+      "kind": "opposite"
+    }
+  ],
+  "id": "laconic",
+  "distinction": "laconic 常描写人说话简短，terse 可能短到显得不客气，succinct 赞简明，pithy 还强调精辟。"
+}
